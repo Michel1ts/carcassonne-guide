@@ -12,7 +12,7 @@
 ## Нове місто
 1. Скопіювати `src/carcassonne.json` у `src/<id>.json`, заповнити: `bbox` (захід, південь, схід, північ), `origin` (центр), зупинки, історії, поради.
 2. `python3 tools/map.py <id>` — офлайн-мапа.
-3. Заповнити `src/<id>.photos.json`, потім `python3 tools/photos.py <id>`.
+3. За бажання додати `views`: місця для фото (`see`, `when`, `how`; `far: true`, якщо поза мапою). Заповнити `src/<id>.photos.json`, потім `python3 tools/photos.py <id>`.
 4. Озвучка: `cities/<id>/audio/<id зупинки>.mp3` і `hello.mp3`.
 5. `python3 tools/build.py` — збирає місто, рахує розмір і попереджає, чого бракує.
 

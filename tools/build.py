@@ -18,9 +18,15 @@ for p in sorted(x for x in (R/'src').glob('*.json') if '.photos' not in x.name):
             s['photos']=ph.get(s['id'],[])
             if not s['photos']:bad.append(f"{c['id']}: немає фото {s['id']}")
             if not(x0<s['lon']<x1 and y0<s['lat']<y1):bad.append(f"{c['id']}: {s['id']} поза мапою")
-    out={k:c[k] for k in('id','name','core','origin','stops','extras','tips') if k in c}
+    vs=c.get('views',[])
+    if len({s['id'] for s in vs}|set(ids))!=len(vs)+len(ids):bad.append(f"{c['id']}: повторюються id фототочок")
+    for s in vs:
+        s['photos']=ph.get(s['id'],[])
+        if not s['photos']:bad.append(f"{c['id']}: немає фото {s['id']}")
+        if not s.get('far') and not(x0<s['lon']<x1 and y0<s['lat']<y1):bad.append(f"{c['id']}: фототочка {s['id']} поза мапою, додайте far")
+    out={k:c[k] for k in('id','name','core','origin','stops','views','extras','tips') if k in c}
     (D/'city.json').write_text(json.dumps(out,ensure_ascii=False,indent=0))
-    want=['city.json','map.json','audio/hello.mp3']+[f'audio/{i}.mp3' for i in ids]+[f"photos/{q['f']}" for s in c['stops'] for q in s['photos']]
+    want=['city.json','map.json','audio/hello.mp3']+[f'audio/{i}.mp3' for i in ids]+[f"photos/{q['f']}" for s in c['stops']+vs for q in s['photos']]
     files=[]
     for w in want:
         f=D/w

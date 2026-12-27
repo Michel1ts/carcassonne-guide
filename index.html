@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="uk"><head><meta charset="utf-8">
 <title>Мої аудіогіди</title>
-<meta name="claude:search" content="Аудіогіди містами українською для телефону: список міст, фото та опис кожної зупинки, вибір цікавого, мапа й озвучені історії. Кожне місто завантажується окремо. На сайті історії вмикаються за геолокацією. Жовті концентричні кола на мапі. Audio guide, walking tour, offline city guide.">
+<meta name="claude:search" content="Аудіогіди містами українською для телефону: список міст, фото та опис кожної зупинки, вибір цікавого, місця для фото, мапа й озвучені історії. Кожне місто завантажується окремо. На сайті історії вмикаються за геолокацією. Жовті концентричні кола на мапі. Audio guide, walking tour, offline city guide.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#ffd21f"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Аудіогіди">
@@ -14,10 +14,10 @@
 <a id="osm" href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a>
 </div>
 <div id="ask" role="alertdialog" aria-live="assertive" hidden><b id="askt"></b><div><button class="main" id="asky">Слухати</button><button id="askn">Пропустити</button></div></div>
-<main><nav role="tablist"><button role="tab" data-t="look">Огляд</button><button role="tab" data-t="route">Маршрут</button><button role="tab" data-t="more">Історії</button><button role="tab" data-t="tips">Поради</button><button role="tab" data-t="set">Режим</button></nav>
+<main><nav role="tablist"><button role="tab" data-t="route">Маршрут</button><button role="tab" data-t="photo">Фото</button><button role="tab" data-t="more">Історії</button><button role="tab" data-t="tips">Поради</button><button role="tab" data-t="set">Режим</button></nav>
 <p id="status" class="m" role="status"></p>
-<section id="t-look"><p id="plan"></p><ol id="look"></ol></section>
-<section id="t-route" hidden><div id="next"></div><ol id="stops"></ol></section>
+<section id="t-route"><div id="top"><p id="plan"></p><button id="mapt">Показати мапу</button></div><div id="near"></div><div id="next"></div><ol id="stops"></ol></section>
+<section id="t-photo" hidden><p>Самі ці місця не визначні, зате з них гарний вигляд. На мапі вони сині.</p><ul class="st" id="views"></ul></section>
 <section id="t-more" hidden><p>Ці історії не прив'язані до місця. Вмикайте, поки йдете або відпочиваєте.</p><ul class="st" id="extras"></ul></section>
 <section id="t-tips" hidden></section>
 <section id="t-set" hidden>
@@ -29,6 +29,6 @@
 <p class="m">Телефон визначає місце у веб-сторінці лише тоді, коли екран увімкнений. Історія, що вже грає, зазвичай триває й на заблокованому екрані.</p>
 <div id="dl"></div><button id="reset">Скинути пройдене</button></section></main>
 <div id="player"><div id="pt">Оберіть зупинку або натисніть «Почати»</div><div id="pc"><button id="back" aria-label="Назад на 15 секунд">−15</button><button id="pp" class="main" aria-label="Слухати">▶</button><button id="fwd" aria-label="Вперед на 15 секунд">+15</button><input type="range" id="seek" min="0" max="1000" value="0" aria-label="Позиція"><button id="rate" aria-label="Швидкість">1×</button></div></div>
-<dialog id="big"><img id="bigi" alt=""><p id="bigc" class="m"></p><button id="bigx">Закрити</button></dialog>
+<dialog id="big"><img id="bigi" alt=""><p id="bigc" class="m"></p><div class="row"><button id="bigp" aria-label="Попереднє фото">‹</button><button id="bigx">Закрити</button><button id="bign" aria-label="Наступне фото">›</button></div></dialog>
 <audio id="au" preload="auto"></audio>
 <script src="app.js"></script></body></html>

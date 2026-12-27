@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Фото з Wikimedia Commons: src/<id>.photos.json -> cities/<id>/photos/*.jpg і cities/<id>/photos.json
 Запуск: python3 tools/photos.py <id> [тека-з-уже-завантаженими]
-У src/<id>.photos.json для кожної зупинки: file (назва на Commons), c (підпис), a (автор), l (ліцензія).
+У src/<id>.photos.json для кожної зупинки: file (назва на Commons), c (підпис), a (автор), l (ліцензія), за потреби crop (частки: ліво, верх, право, низ).
 Автора й ліцензію беріть із картки файлу, не з низу сторінки."""
 import json,sys,re,time,io,subprocess,pathlib,urllib.parse
 from PIL import Image
@@ -16,6 +16,8 @@ for k,l in json.loads((R/'src'/f'{cid}.photos.json').read_text()).items():
             if c and c.exists():b=c.read_bytes()
             else:
                 b=subprocess.run(['curl','-sfL','-m','30','-A','audioguide-build/1.0',f'https://commons.wikimedia.org/wiki/Special:FilePath/{q}?width=960'],capture_output=True,check=True).stdout;time.sleep(2)
-            m=Image.open(io.BytesIO(b)).convert('RGB');m.thumbnail((960,960));m.save(t,quality=76,optimize=True,progressive=True)
+            m=Image.open(io.BytesIO(b)).convert('RGB')
+            if 'crop' in p:m=m.crop([round(k*(m.width,m.height)[i%2]) for i,k in enumerate(p['crop'])])
+            m.thumbnail((960,960));m.save(t,quality=76,optimize=True,progressive=True)
         out[k].append(dict(f=f,c=p['c'],a=p['a'],l=p['l'],u='https://commons.wikimedia.org/wiki/File:'+q))
 (D/'photos.json').write_text(json.dumps(out,ensure_ascii=False,indent=1));print(sum(map(len,out.values())),'фото')

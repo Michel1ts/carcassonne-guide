@@ -220,5 +220,85 @@
    "a": "Krzysztof Golik",
    "l": "CC BY-SA 4.0"
   }
+ ],
+ "v-vines": [
+  {
+   "file": "Carcassonne_-_View_over_Fields_-_panoramio.jpg",
+   "c": "Фортеця за виноградниками",
+   "a": "agracier",
+   "l": "CC BY-SA 3.0",
+   "crop": [
+    0.045,
+    0.07,
+    0.955,
+    0.93
+   ]
+  },
+  {
+   "file": "Carcassonne_21.jpg",
+   "c": "Схожий вид із виноградників зблизька",
+   "a": "Ad Meskens",
+   "l": "CC BY-SA 3.0"
+  }
+ ],
+ "v-jean": [
+  {
+   "file": "Ciudadela,_Carcasona,_Francia,_2023-01-08,_DD_07-09_HDR.jpg",
+   "c": "Замок, рів і міст із площі Сен-Жан",
+   "a": "Diego Delso",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "v-slope": [
+  {
+   "file": "Cité_de_Carcassonne_et_Église_Saint-Gimer_(1).jpg",
+   "c": "Замок над схилом, праворуч церква Сен-Жімер",
+   "a": "Lynx1211",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "v-dadaud": [
+  {
+   "file": "Carcassonne_-_Rue_Gustave_Dadaud_-_View_SE_towards_the_Citadel.jpg",
+   "c": "Римські вежі над дахами",
+   "a": "Txllxt TxllxT",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "v-neuf": [
+  {
+   "file": "Cité_de_Carcassonne_depuis_Pont_Neuf.jpg",
+   "c": "Фортеця і Старий міст у сутінках",
+   "a": "Lesueur André",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Cité_de_Carcassonne_from_the_Pont_Neuf.JPG",
+   "c": "Той самий вид удень",
+   "a": "Draupnir3",
+   "l": "CC BY-SA 3.0"
+  }
+ ],
+ "v-vincent": [
+  {
+   "file": "Carcassonne_-_Vue_du_clocher_Saint-Vincent_38.jpg",
+   "c": "Замок із дзвіниці, знято зі збільшенням",
+   "a": "Tylwyth Eldar",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Carcassonne_-_Vue_du_clocher_Saint-Vincent_05.jpg",
+   "c": "Дахи нижнього міста",
+   "a": "Tylwyth Eldar",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "v-auriac": [
+  {
+   "file": "Carcassone-Vue_du_Belvédère_d'Auriac-20120215.jpg",
+   "c": "Фортеця з майданчика біля автостради",
+   "a": "Daniel Villafruela",
+   "l": "CC BY-SA 4.0"
+  }
  ]
 }
