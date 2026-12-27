@@ -1,0 +1,256 @@
+{
+ "dame": [
+  {
+   "f": "dame-1.jpg",
+   "c": "Бюст Дами Каркас",
+   "a": "José Luiz",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Lady_of_Carcas_-_Carcassonne_2014.jpg"
+  },
+  {
+   "f": "dame-2.jpg",
+   "c": "Бюст біля входу до фортеці",
+   "a": "Dennis G. Jarvis",
+   "l": "CC BY-SA 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:France-002118_-_Legend_of_Carcassonne_%2815805594775%29.jpg"
+  }
+ ],
+ "narb": [
+  {
+   "f": "narb-1.jpg",
+   "c": "Нарбоннська брама взимку",
+   "a": "Diego Delso",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Ciudadela%2C_Carcasona%2C_Francia%2C_2023-01-08%2C_DD_22-24_HDR.jpg"
+  },
+  {
+   "f": "narb-2.jpg",
+   "c": "Вежі-кораблі та Діва Марія між ними",
+   "a": "Diego Delso",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Ciudadela%2C_Carcasona%2C_Francia%2C_2023-01-07%2C_DD_155-157_HDR.jpg"
+  },
+  {
+   "f": "narb-3.jpg",
+   "c": "Брама вночі",
+   "a": "Diego Delso",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Ciudadela%2C_Carcasona%2C_Francia%2C_2023-01-07%2C_DD_225-227_HDR.jpg"
+  }
+ ],
+ "lices": [
+  {
+   "f": "lices-1.jpg",
+   "c": "Прохід між двома мурами",
+   "a": "Gzen92",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Cit%C3%A9_-_remparts_et_lice_%28Carcassonne%29_%285%29.jpg"
+  },
+  {
+   "f": "lices-2.jpg",
+   "c": "Лиці з південного боку",
+   "a": "Krzysztof Golik",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Ramparts_of_the_historic_fortified_city_of_Carcassone_05.jpg"
+  }
+ ],
+ "roman": [
+  {
+   "f": "roman-1.jpg",
+   "c": "Римська вежа",
+   "a": "Pinpin",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:2005-08-24-Carcassonne-Tours_gallo-romaines.jpg"
+  }
+ ],
+ "well": [
+  {
+   "f": "well-1.jpg",
+   "c": "Площа Великого колодязя",
+   "a": "Joe Mabel",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Carcassonne_-_Place_du_Grands_Puits_01.jpg"
+  }
+ ],
+ "castle": [
+  {
+   "f": "castle-1.jpg",
+   "c": "Замок, рів і міст",
+   "a": "Diego Delso",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Ciudadela%2C_Carcasona%2C_Francia%2C_2023-01-08%2C_DD_07-09_HDR.jpg"
+  },
+  {
+   "f": "castle-2.jpg",
+   "c": "Дерев'яна бойова галерея",
+   "a": "Pinpin",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:France_carcassonne_hourds.jpg"
+  },
+  {
+   "f": "castle-3.jpg",
+   "c": "Внутрішній двір",
+   "a": "Krzysztof Golik",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Court_of_the_Ch%C3%A2teau_de_Carcassonne009.JPG"
+  }
+ ],
+ "basil": [
+  {
+   "f": "basil-1.jpg",
+   "c": "Готична частина базиліки",
+   "a": "Diego Delso",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_San_Nazario%2C_Carcasona%2C_Francia%2C_2023-01-08%2C_DD_37-39_HDR.jpg"
+  },
+  {
+   "f": "basil-2.jpg",
+   "c": "Романська нава",
+   "a": "Diego Delso",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_San_Nazario%2C_Carcasona%2C_Francia%2C_2023-01-08%2C_DD_46-48_HDR.jpg"
+  },
+  {
+   "f": "basil-3.jpg",
+   "c": "Вітражі над вівтарем",
+   "a": "Diego Delso",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_San_Nazario%2C_Carcasona%2C_Francia%2C_2023-01-08%2C_DD_61-63_HDR.jpg"
+  }
+ ],
+ "theatre": [
+  {
+   "f": "theatre-1.jpg",
+   "c": "Театр без глядачів",
+   "a": "Duch",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Carcassonne_-_Th%C3%A9%C3%A2tre.jpg"
+  }
+ ],
+ "aude": [
+  {
+   "f": "aude-1.jpg",
+   "c": "Підйом до Одської брами",
+   "a": "Diego Delso",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Ciudadela%2C_Carcasona%2C_Francia%2C_2023-01-08%2C_DD_13-15_HDR.jpg"
+  },
+  {
+   "f": "aude-2.jpg",
+   "c": "Усередині оборонного лабіринту",
+   "a": "Diego Delso",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Ciudadela%2C_Carcasona%2C_Francia%2C_2023-01-08%2C_DD_10-12_HDR.jpg"
+  },
+  {
+   "f": "aude-3.jpg",
+   "c": "Краєвид на замок і місто",
+   "a": "Diego Delso",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Ciudadela%2C_Carcasona%2C_Francia%2C_2023-01-07%2C_DD_170-172_HDR.jpg"
+  }
+ ],
+ "inquis": [
+  {
+   "f": "inquis-1.jpg",
+   "c": "Західний бік фортеці, де стоїть вежа",
+   "a": "Diego Delso",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Ciudadela%2C_Carcasona%2C_Francia%2C_2023-01-07%2C_DD_201-203_HDR.jpg"
+  }
+ ],
+ "gimer": [
+  {
+   "f": "gimer-1.jpg",
+   "c": "Церква під схилом фортеці",
+   "a": "John Samuel",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Gimer%2C_Carcassonne_05.jpg"
+  },
+  {
+   "f": "gimer-2.jpg",
+   "c": "Церква згори, з мурів",
+   "a": "Falk2",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:S01_655_%C3%89glise_Saint-Gimer.jpg"
+  }
+ ],
+ "pont": [
+  {
+   "f": "pont-1.jpg",
+   "c": "Старий міст",
+   "a": "Diego Delso",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Puente_Viejo%2C_Carcasona%2C_Francia%2C_2023-01-07%2C_DD_213-215_HDR.jpg"
+  },
+  {
+   "f": "pont-2.jpg",
+   "c": "Міст і фортеця ввечері",
+   "a": "Diego Delso",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Ciudadela_y_puente_Viejo%2C_Carcasona%2C_Francia%2C_2023-01-07%2C_DD_208-209_HDR.jpg"
+  },
+  {
+   "f": "pont-3.jpg",
+   "c": "Фортеця вночі",
+   "a": "Diego Delso",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Ciudadela%2C_Carcasona%2C_Francia%2C_2023-01-07%2C_DD_216-218_HDR.jpg"
+  }
+ ],
+ "michel": [
+  {
+   "f": "michel-1.jpg",
+   "c": "Брама Якобінців",
+   "a": "Krzysztof Golik",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Portail_des_Jacobins_in_Carcassonne_%281%29.jpg"
+  },
+  {
+   "f": "michel-2.jpg",
+   "c": "Собор Сен-Мішель",
+   "a": "Diego Delso",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Catedral%2C_Carcasona%2C_Francia%2C_2023-01-08%2C_DD_104-106_HDR.jpg"
+  }
+ ],
+ "carnot": [
+  {
+   "f": "carnot-1.jpg",
+   "c": "Фонтан Нептуна",
+   "a": "Diego Delso",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Fuente_de_Neptuno%2C_plaza_de_Carnot%2C_Carcasona%2C_Francia%2C_2023-01-08%2C_DD_115.jpg"
+  },
+  {
+   "f": "carnot-2.jpg",
+   "c": "Площа Карно",
+   "a": "Jondu11",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Place_Carnot_avec_la_Fontaine_de_Neptune.jpg"
+  }
+ ],
+ "canal": [
+  {
+   "f": "canal-1.jpg",
+   "c": "Шлюз",
+   "a": "Didier Descouens",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Carcassonne_-_L%27%C3%A9cluse_de_Carcassonne_vue_du_Pont_Marengo.jpg"
+  },
+  {
+   "f": "canal-2.jpg",
+   "c": "Порт",
+   "a": "Didier Descouens",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Carcassonne_-_Le_port_de_Carcassonne_vu_du_pont_Marengo.jpg"
+  },
+  {
+   "f": "canal-3.jpg",
+   "c": "Берег каналу",
+   "a": "Krzysztof Golik",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Canal_du_Midi_in_Carcassonne_01.jpg"
+  }
+ ]
+}
