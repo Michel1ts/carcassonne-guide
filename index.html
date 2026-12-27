@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8">
+<title>Аудіогід Каркассоном</title>
+<meta name="claude:search" content="Аудіогід Каркассоном українською для телефону: мапа, 15 зупинок маршруту, озвучені історії та поради. Людина йде маршрутом, слухає розповіді, позначає пройдене; на окремому сайті історії вмикаються за геолокацією. Жовті концентричні кола на мапі. Audio guide, walking tour, Carcassonne.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffd21f"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Каркассон">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&family=Unbounded:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15191f);--ink:light-dark(#171b21,#f3f1ea);--mute:light-dark(#565e69,#a9b1bb);--line:light-dark(#dcdfe3,#323943);--soft:light-dark(#f2f3f4,#20262e);--sun:#ffd21f;--red:light-dark(#b3261e,#ff8a7a);
+--m-bg:light-dark(#eceae4,#1b2027);--m-road:light-dark(#fff,#39424d);--m-bld:light-dark(#dcd7cc,#262d36);--m-wall:light-dark(#4b4f57,#aeb6c0);--m-water:light-dark(#9cc7dd,#234a60);--m-green:light-dark(#d3dfc3,#223027)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Golos Text",system-ui,sans-serif;display:grid;grid-template:auto minmax(0,46fr) minmax(0,54fr) auto/minmax(0,1fr);overflow:hidden}
+button,a.btn{font:inherit;font-weight:500;min-height:44px;border:0;border-radius:10px;padding:8px 14px;background:var(--soft);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button.main{background:var(--sun);color:#171b21;font-weight:700}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+header{background:var(--sun);color:#171b21;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+h1{font:600 18px/1.1 Unbounded,"Golos Text",sans-serif;margin:0}
+#gps{background:#171b21;color:#fff;font-size:14px;flex:none}
+#gps.on{background:#fff;color:#171b21}
+#mapbox{position:relative;background:var(--m-bg);overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+.mapbtns{position:absolute;right:10px;top:10px;display:grid;gap:8px}.mapbtns button{width:44px;padding:0;background:var(--bg);box-shadow:0 1px 4px #0005}
+#osm{position:absolute;left:6px;bottom:4px;font-size:13px;color:var(--ink);background:var(--m-bg);padding:0 4px;border-radius:4px}
+#ask{position:absolute;left:10px;right:10px;bottom:10px;background:var(--bg);border-radius:14px;padding:12px 14px;box-shadow:0 4px 20px #0006;z-index:2}
+#ask b{display:block;margin-bottom:8px}#ask div{display:flex;gap:8px}#ask button{flex:1}
+main{overflow-y:auto;padding:0 16px 20px}
+nav{display:flex;gap:4px;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:1}
+nav button{flex:1;background:none;border-radius:0;border-bottom:3px solid transparent;padding:8px 2px}nav button[aria-selected=true]{border-color:var(--sun);font-weight:700}
+#next{padding:8px 0 14px}#next h2{font:600 20px/1.2 Unbounded,"Golos Text",sans-serif;margin:2px 0 6px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1 1 auto}
+p{margin:6px 0}.m{color:var(--mute);font-size:14px}
+ol,ul.st{list-style:none;margin:0;padding:0}
+.stop{border-top:1px solid var(--line);padding:10px 0}
+.stop>.h{display:grid;grid-template-columns:40px minmax(0,1fr) 48px;gap:10px;align-items:center}
+.num{width:36px;height:36px;border-radius:50%;background:var(--sun);color:#171b21;display:grid;place-items:center;font-weight:700}
+.done .num{background:var(--soft);color:var(--mute)}
+.h b{display:block;line-height:1.25}
+.play{width:48px;padding:0;background:var(--ink);color:var(--bg);border-radius:50%;height:48px}
+details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--mute);font-size:14px;margin-left:50px}
+details .row{margin-top:10px}
+section h3{margin:18px 0 4px;font-size:18px}
+fieldset{border:0;padding:0;margin:10px 0}legend{font-weight:700;padding:0}
+label.opt{display:flex;gap:10px;align-items:center;min-height:44px}input[type=radio],input[type=checkbox]{width:20px;height:20px;accent-color:#171b21}
+#player{background:#171b21;color:#fff;padding:8px 16px calc(8px + env(safe-area-inset-bottom,0px));display:grid;gap:4px}
+#player button{background:#2c333d;color:#fff}#player button.main{background:var(--sun);color:#171b21}
+#pt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:500}
+#pc{display:grid;grid-template-columns:52px 60px 52px minmax(0,1fr) 60px;gap:8px;align-items:center}#pc button{padding:0}
+#seek{width:100%;accent-color:var(--sun);height:44px}
+[hidden]{display:none!important}
+@media(min-width:820px){body{grid-template:auto minmax(0,1fr) auto/minmax(0,1fr) 420px}header,#player{grid-column:1/-1}}
+@media(max-height:480px) and (min-width:600px){body{grid-template:auto minmax(0,1fr) auto/minmax(0,1fr) minmax(0,1fr)}header,#player{grid-column:1/-1}}
+</style></head><body>
+<header><h1>Аудіогід Каркассоном</h1><button id="gps">Почати</button></header>
+<div id="mapbox"><canvas id="map" aria-label="Мапа маршруту"></canvas>
+<div class="mapbtns"><button id="zin" aria-label="Наблизити">+</button><button id="zout" aria-label="Віддалити">−</button><button id="me" aria-label="Показати, де я">◎</button></div>
+<a id="osm" href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a>
+<div id="ask" role="alertdialog" aria-live="assertive" hidden><b id="askt"></b><div><button class="main" id="asky">Слухати</button><button id="askn">Пропустити</button></div></div></div>
+<main><nav role="tablist"><button role="tab" data-t="route">Маршрут</button><button role="tab" data-t="more">У дорогу</button><button role="tab" data-t="tips">Поради</button><button role="tab" data-t="set">Режим</button></nav>
+<p id="status" class="m" role="status"></p>
+<section id="t-route"><div id="next"></div><ol id="stops"></ol></section>
+<section id="t-more" hidden><p>Ці історії не прив'язані до місця. Вмикайте, поки йдете або відпочиваєте.</p><ul class="st" id="extras"></ul></section>
+<section id="t-tips" hidden>
+<h3>Скільки це займе</h3><p>Весь маршрут із замком — близько 4 годин. Без замку — близько 3. Лише Сіте, перші 10 зупинок — близько 2 годин 45 хвилин із замком.</p>
+<h3>Коли йти взимку</h3><p>Наприкінці грудня сонце сідає близько 17:20. Виходьте не пізніше 13:00. Тоді Одська брама і Старий міст припадуть на вечірнє світло.</p>
+<h3>Графський замок і мури</h3><p>Узимку орієнтовно 9:30–17:00, каса закривається раніше. Повний квиток близько 13 €, але одне з джерел пише 11,50 €. Закрито 1 січня, 1 травня і 25 грудня. У першу неділю окремих зимових місяців вхід буває безкоштовним. Перевірте на <a href="https://www.remparts-carcassonne.fr/">сайті замку</a> перед виходом.</p>
+<h3>Свята 2026–2027</h3><p>«Магія Різдва» триває з 2 грудня 2026 до 3 січня 2027: ярмарок і атракціони в Бастиді. На замку заявлено світлове шоу о 18:00 і 19:00, 5 €. Розклад може змінитися.</p>
+<h3>Де стати автом</h3><p>Найближче до Нарбоннської брами — платний паркінг P0 Delteil. З боку річки — P2 Porte d'Aude, звідти крутий підйом. Маршрут закінчується в нижньому місті, назад до Сіте 30–35 хвилин пішки.</p>
+<h3>Що кажуть відвідувачі</h3><p>Найчастіше хвалять прохід по мурах і краєвид згори. Скаржаться на натовпи влітку, сувенірні крамниці та посередні ресторани «під середньовіччя». Дехто прямо пише: «середньовічний Діснейленд». Тиші більше зранку, взимку і між мурами.</p>
+<h3>Що взяти</h3><p>Взуття з неслизькою підошвою, павербанк і навушники. GPS та ввімкнений екран помітно садять батарею. На горі часто вітряно.</p>
+<h3>Звідки дані</h3><p class="m">Туристичний офіс Каркассона, Центр національних пам'яток Франції, база Мериме, архів департаменту Од, відгуки Petit Futé і Tripadvisor. Перевірено 27 грудня 2026. Мапа: учасники OpenStreetMap. Озвучено синтетичним голосом.</p></section>
+<section id="t-set" hidden>
+<fieldset><legend>Коли підходимо до місця</legend>
+<label class="opt"><input type="radio" name="mode" id="m-auto" value="auto">Вмикати історію автоматично</label>
+<label class="opt"><input type="radio" name="mode" id="m-ask" value="ask">Спершу запитати</label>
+<label class="opt"><input type="radio" name="mode" id="m-off" value="off">Лише показувати на мапі</label></fieldset>
+<label class="opt"><input type="checkbox" id="wake">Не гасити екран під час прогулянки</label>
+<p class="m">Телефон визначає місце у веб-сторінці лише тоді, коли екран увімкнений. Історія, що вже грає, зазвичай триває й на заблокованому екрані.</p>
+<p id="cache" class="m"></p><button id="reset">Скинути пройдене</button></section></main>
+<div id="player"><div id="pt">Оберіть зупинку або натисніть «Почати»</div><div id="pc"><button id="back" aria-label="Назад на 15 секунд">−15</button><button id="pp" class="main" aria-label="Слухати">▶</button><button id="fwd" aria-label="Вперед на 15 секунд">+15</button><input type="range" id="seek" min="0" max="1000" value="0" aria-label="Позиція"><button id="rate" aria-label="Швидкість">1×</button></div></div>
+<audio id="au" preload="auto"></audio>
+<script src="data.js"></script><script src="app.js"></script></body></html>
