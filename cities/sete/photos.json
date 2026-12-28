@@ -1,0 +1,380 @@
+{
+ "courte": [
+  {
+   "f": "courte-1.jpg",
+   "c": "Рибальські човни Пуант-Курту",
+   "a": "Christian Ferrer",
+   "l": "CC BY 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:La_Pointe-Courte%2C_S%C3%A8te_cf01.jpg"
+  },
+  {
+   "f": "courte-2.jpg",
+   "c": "Табличка на честь Аньєс Варди",
+   "a": "Fagairolles 34",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Pointe-Courte_Agnes_Varda.JPG"
+  },
+  {
+   "f": "courte-3.jpg",
+   "c": "Сіті та рибальське знаряддя на набережній",
+   "a": "Jorge Franganillo",
+   "l": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_La_Pointe_Courte_%2852949841138%29.jpg"
+  }
+ ],
+ "miam": [
+  {
+   "f": "miam-1.jpg",
+   "c": "Фасад Музею скромних мистецтв",
+   "a": "Demeester",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:MIAM.0.jpg"
+  }
+ ],
+ "palais": [
+  {
+   "f": "palais-1.jpg",
+   "c": "Консульський палац",
+   "a": "Vanbasten 23",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Palais_consulaire_de_S%C3%A8te%2C_France.jpg"
+  },
+  {
+   "f": "palais-2.jpg",
+   "c": "Консульський палац з боку каналу",
+   "a": "GFreihalter",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_%2834%29_Palais_consulaire_de_S%C3%A8te_264.jpg"
+  }
+ ],
+ "royal": [
+  {
+   "f": "royal-1.jpg",
+   "c": "Човнові турніри на Королівському каналі",
+   "a": "Jorge Franganillo",
+   "l": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_water_jousting_joute_nautique_%2852222049980%29.jpg"
+  },
+  {
+   "f": "royal-2.jpg",
+   "c": "Королівський канал у сутінках",
+   "a": "Jorge Franganillo",
+   "l": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_Canal_Royal_%2852949841153%29.jpg"
+  },
+  {
+   "f": "royal-3.jpg",
+   "c": "Королівський канал удень",
+   "a": "GFreihalter",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_%2834%29_Canal_Royal_263.jpg"
+  }
+ ],
+ "halles": [
+  {
+   "f": "halles-1.jpg",
+   "c": "Тьєлі, місцеві пиріжки з восьминогом",
+   "a": "Assassas77",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Tielle_s%C3%A9toise.jpg"
+  },
+  {
+   "f": "halles-2.jpg",
+   "c": "Прилавок із тьєлями",
+   "a": "TCY",
+   "l": "CC BY 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Vente_de_tielles_%C3%A0_S%C3%A8te.jpg"
+  },
+  {
+   "f": "halles-3.jpg",
+   "c": "Ринковий день на вулиці Гамбетта",
+   "a": "Jorge Franganillo",
+   "l": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_rue_Gambetta_%2852415103750%29.jpg"
+  }
+ ],
+ "pouffre": [
+  {
+   "f": "pouffre-1.jpg",
+   "c": "Фонтан із восьминогом",
+   "a": "Houss 2020",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Fontain_de_poulpe.jpg"
+  },
+  {
+   "f": "pouffre-2.jpg",
+   "c": "Квітковий ринок на площі",
+   "a": "Jorge Franganillo",
+   "l": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_Place_du_Pouffre_%2852414146182%29.jpg"
+  },
+  {
+   "f": "pouffre-3.jpg",
+   "c": "Квітковий ринок на площі",
+   "a": "Jorge Franganillo",
+   "l": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_Place_du_Pouffre_%2852414146077%29.jpg"
+  }
+ ],
+ "louis": [
+  {
+   "f": "louis-1.jpg",
+   "c": "Дзвіниця Сен-Луї зі статуєю Діви Марії",
+   "a": "Raimond Spekking",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Louis_de_S%C3%A8te-6050.jpg"
+  },
+  {
+   "f": "louis-2.jpg",
+   "c": "Усередині церкви",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:%C3%89glise_d%C3%A9canale_Saint-Louis_de_S%C3%A8te%2C_H%C3%A9rault_02.jpg"
+  },
+  {
+   "f": "louis-3.jpg",
+   "c": "Церква над дахами Верхнього кварталу",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Louis_au_dessus_des_toits.jpg"
+  }
+ ],
+ "mama": [
+  {
+   "f": "mama-1.jpg",
+   "c": "Верхня Велика вулиця в рідкісний сніг",
+   "a": "Christian Ferrer",
+   "l": "CC BY 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Grande_Rue_Haute_et_rue_des_3_Journ%C3%A9es%2C_S%C3%A8te.jpg"
+  },
+  {
+   "f": "mama-2.jpg",
+   "c": "Верхній квартал над портом",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Quai_Aspirant_Herber%2C_S%C3%A8te_cf01.jpg"
+  },
+  {
+   "f": "mama-3.jpg",
+   "c": "Вуличне мистецтво в Сеті",
+   "a": "Houss 2020",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Art_urbain_S%C3%A8te_France_01.jpg"
+  }
+ ],
+ "criee": [
+  {
+   "f": "criee-1.jpg",
+   "c": "Рибний порт",
+   "a": "Raimond Spekking",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Port_de_P%C3%AAche%2C_S%C3%A8te%2C_France-6058.jpg"
+  },
+  {
+   "f": "criee-2.jpg",
+   "c": "Траулери на березі під час ремонту",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Trawlers_in_S%C3%A8te_cf01.jpg"
+  }
+ ],
+ "phare": [
+  {
+   "f": "phare-1.jpg",
+   "c": "Маяк і яхти біля молу Сен-Луї",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Phare_de_S%C3%A8te_%282%29.jpg"
+  },
+  {
+   "f": "phare-2.jpg",
+   "c": "Маяк на молі",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:M%C3%B4le_Saint_Louis_Lighthouse_cf01.jpg"
+  },
+  {
+   "f": "phare-3.jpg",
+   "c": "Двері маяка",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:M%C3%B4le_Saint_Louis_Lighthouse%2C_S%C3%A8te%2C_H%C3%A9rault_01.jpg"
+  }
+ ],
+ "mer": [
+  {
+   "f": "mer-1.jpg",
+   "c": "Форт над скелями, у ньому театр",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Th%C3%A9atre_de_la_Mer%2C_S%C3%A8te%2C_H%C3%A9rault_04.jpg"
+  },
+  {
+   "f": "mer-2.jpg",
+   "c": "Мури старого форту",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Th%C3%A9atre_de_la_Mer_%C3%A0_S%C3%A8te_02.jpg"
+  },
+  {
+   "f": "mer-3.jpg",
+   "c": "Шторм біля театру",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Vagues_sur_le_Th%C3%A9%C3%A2tre_de_la_Mer_cf01.jpg"
+  }
+ ],
+ "marin": [
+  {
+   "f": "marin-1.jpg",
+   "c": "Морський цвинтар",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Cimeti%C3%A8re_marin%2C_S%C3%A8te%2C_H%C3%A9rault_01.jpg"
+  },
+  {
+   "f": "marin-2.jpg",
+   "c": "Надгробок із янголом",
+   "a": "Daniel CULSAN",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Cimeti%C3%A8re_marin_de_S%C3%A8te.jpg"
+  },
+  {
+   "f": "marin-3.jpg",
+   "c": "Могила Жана Вілара",
+   "a": "ΛΦΠ",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Tombe_de_Jean_Vilar.JPG"
+  }
+ ],
+ "valery": [
+  {
+   "f": "valery-1.jpg",
+   "c": "Зала музею під час виставки",
+   "a": "Aviwater",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Exposition_au_mus%C3%A9e_Paul_Val%C3%A9ry_%C3%A0_S%C3%A8te.jpg"
+  },
+  {
+   "f": "valery-2.jpg",
+   "c": "Альбер Марке, «Вітрильники в Сеті», 1924",
+   "a": "Albert Marquet",
+   "l": "Public domain",
+   "u": "https://commons.wikimedia.org/wiki/File:Albert_Marquet%2C_1924_-_Voiliers_%C3%A0_S%C3%A8te.jpg"
+  }
+ ],
+ "clair": [
+  {
+   "f": "clair-1.jpg",
+   "c": "Хрест і каплиця на вершині",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Croix_du_Mont_Saint-Clair%2C_S%C3%A8te%2C_H%C3%A9rault.jpg"
+  },
+  {
+   "f": "clair-2.jpg",
+   "c": "Розписана каплиця Нотр-Дам-де-ла-Салетт",
+   "a": "Daniel VILLAFRUELA",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te-Chapelle_Notre_Dame_de_la_Salette-Int%C3%A9rieur-20150605.jpg"
+  },
+  {
+   "f": "clair-3.jpg",
+   "c": "Маяк гори Сен-Клер",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Phare_du_Mont-Saint-Clair%2C_S%C3%A8te%2C_H%C3%A9rault_02.jpg"
+  }
+ ],
+ "brassens": [
+  {
+   "f": "brassens-1.jpg",
+   "c": "Човен біля музею Брассенса",
+   "a": "Fagairolles 34",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_espace_Brassens_barque.JPG"
+  },
+  {
+   "f": "brassens-2.jpg",
+   "c": "Могила Брассенса на цвинтарі Ле-Пі",
+   "a": "ΛΦΠ",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Tombe_de_Georges_Brassens.JPG"
+  }
+ ],
+ "v-savon": [
+  {
+   "f": "v-savon-1.jpg",
+   "c": "Канал у сутінках",
+   "a": "Christian Ferrer",
+   "l": "CC BY 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Canal_of_S%C3%A8te_at_dusk_cf01.jpg"
+  },
+  {
+   "f": "v-savon-2.jpg",
+   "c": "Міст Савоннрі",
+   "a": "GFreihalter",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_%2834%29_Pont_de_la_Savonnerie_272.jpg"
+  }
+ ],
+ "v-cabanes": [
+  {
+   "f": "v-cabanes-1.jpg",
+   "c": "Хижі Пуант-Курту над лагуною",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Quartier_de_la_Pointe_Courte%2C_S%C3%A8te_cf01.jpg"
+  }
+ ],
+ "v-belv": [
+  {
+   "f": "v-belv-1.jpg",
+   "c": "Порт увечері з гори",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_from_Mount_Saint-Clair_at_evening_01.jpg"
+  },
+  {
+   "f": "v-belv-2.jpg",
+   "c": "Місто й канали з гори",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_from_Mount_Saint-Clair%2C_H%C3%A9rault_01.jpg"
+  }
+ ],
+ "v-thau": [
+  {
+   "f": "v-thau-1.jpg",
+   "c": "Балярук і Бузіг за лагуною",
+   "a": "Daniel VILLAFRUELA",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Balaruc_et_Bouzigues_vus_du_Mont_Saint_Clair-20150605.jpg"
+  },
+  {
+   "f": "v-thau-2.jpg",
+   "c": "Лагуна То з гори",
+   "a": "Fagairolles 34",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Sete_vue_sur_etang.JPG"
+  }
+ ],
+ "v-marin": [
+  {
+   "f": "v-marin-1.jpg",
+   "c": "Цвинтар і море",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Marine_Graveyard%2C_S%C3%A8te%2C_H%C3%A9rault.jpg"
+  }
+ ],
+ "v-corniche": [
+  {
+   "f": "v-corniche-1.jpg",
+   "c": "Скелі й бухти Корнішу",
+   "a": "Fagairolles 34",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Sete_criques_Corniche.JPG"
+  }
+ ]
+}
