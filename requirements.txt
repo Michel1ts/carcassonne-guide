@@ -1,0 +1,6 @@
+pillow
+pyarrow
+shapely
+numpy
+onnxruntime
+ukrainian-word-stress

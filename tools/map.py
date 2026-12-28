@@ -5,7 +5,7 @@ import json,sys,os,math,re,pathlib
 import pyarrow.fs as fs,pyarrow.dataset as ds,pyarrow.compute as pc
 from shapely import from_wkb
 from shapely.ops import transform
-R=pathlib.Path(__file__).resolve().parent.parent;C=json.loads((R/'src'/f'{sys.argv[1]}.json').read_text())
+R=pathlib.Path(__file__).resolve().parent.parent;C=json.loads((R/'src'/f'{sys.argv[1]}.json').read_text('utf-8'))
 x0,y0,x1,y1=C['bbox'];O=C['origin'];kx=111320*math.cos(math.radians(O[0]));ky=110574;B='overturemaps-us-west-2/release/'
 S3=fs.S3FileSystem(anonymous=True,region='us-west-2',proxy_options=os.environ.get('HTTPS_PROXY') or None)
 rel=sys.argv[2] if len(sys.argv)>2 else sorted(i.base_name for i in S3.get_file_info(fs.FileSelector(B.rstrip('/'))) if i.type==fs.FileType.Directory)[-1]
@@ -45,5 +45,5 @@ for x,g in L('base','water'):
     elif x['c'] in('canal','river'):M['river']+=flat(loc(g,2))
 for x,g in L('base','land_use'):
     if x['c'] in('grass','park','garden','meadow','vineyard','cemetery') and 'Polygon' in g.geom_type:M['green']+=flat(loc(g,2))
-D=R/'cities'/C['id'];D.mkdir(parents=True,exist_ok=True);(D/'map.json').write_text(json.dumps(M,ensure_ascii=False,separators=(',',':')))
+D=R/'cities'/C['id'];D.mkdir(parents=True,exist_ok=True);(D/'map.json').write_text(json.dumps(M,ensure_ascii=False,separators=(',',':')),encoding='utf-8',newline='\n')
 print(rel,{k:len(v) for k,v in M.items()})

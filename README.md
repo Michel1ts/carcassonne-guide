@@ -10,10 +10,8 @@
 - `cities/index.json` — список міст.
 
 ## Нове місто
-1. Скопіювати `src/carcassonne.json` у `src/<id>.json`, заповнити: `bbox` (захід, південь, схід, північ), `origin` (центр), зупинки, історії, поради.
-2. `python3 tools/map.py <id>` — офлайн-мапа.
-3. За бажання додати `views`: місця для фото (`see`, `when`, `how`; `far: true`, якщо поза мапою). Заповнити `src/<id>.photos.json`, потім `python3 tools/photos.py <id>`.
-4. Озвучка: `cities/<id>/audio/<id зупинки>.mp3` і `hello.mp3`.
-5. `python3 tools/build.py` — збирає місто, рахує розмір і попереджає, чого бракує.
+Повний порядок дій у `CLAUDE.md`: Claude Code читає його сам. Досить написати: «Додай місто Тулуза, їду 10 січня, 4 години пішки».
+
+Інструменти в `tools/`: `map.py` мапа, `find.py` і `photos.py` фото, `voice.py` озвучка, `build.py` складання, `test.js` перевірка.
 
 Мапа: © учасники OpenStreetMap, Overture Maps Foundation (ODbL). Фото: Wikimedia Commons, автор і ліцензія вказані біля кожного. Голос синтетичний.

@@ -7,7 +7,7 @@ import json,sys,re,time,io,subprocess,pathlib,urllib.parse
 from PIL import Image
 R=pathlib.Path(__file__).resolve().parent.parent;cid=sys.argv[1];old=pathlib.Path(sys.argv[2]) if len(sys.argv)>2 else None
 D=R/'cities'/cid;(D/'photos').mkdir(parents=True,exist_ok=True);out={}
-for k,l in json.loads((R/'src'/f'{cid}.photos.json').read_text()).items():
+for k,l in json.loads((R/'src'/f'{cid}.photos.json').read_text('utf-8')).items():
     out[k]=[]
     for i,p in enumerate(l,1):
         f=f'{k}-{i}.jpg';q=urllib.parse.quote(p['file']);t=D/'photos'/f
@@ -20,4 +20,4 @@ for k,l in json.loads((R/'src'/f'{cid}.photos.json').read_text()).items():
             if 'crop' in p:m=m.crop([round(k*(m.width,m.height)[i%2]) for i,k in enumerate(p['crop'])])
             m.thumbnail((960,960));m.save(t,quality=76,optimize=True,progressive=True)
         out[k].append(dict(f=f,c=p['c'],a=p['a'],l=p['l'],u='https://commons.wikimedia.org/wiki/File:'+q))
-(D/'photos.json').write_text(json.dumps(out,ensure_ascii=False,indent=1));print(sum(map(len,out.values())),'фото')
+(D/'photos.json').write_text(json.dumps(out,ensure_ascii=False,indent=1),encoding='utf-8',newline='\n');print(sum(map(len,out.values())),'фото')

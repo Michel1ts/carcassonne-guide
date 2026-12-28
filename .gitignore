@@ -1,1 +1,4 @@
 carcassonne-guide.zip
+.work/
+node_modules/
+__pycache__/
