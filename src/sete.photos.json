@@ -1,0 +1,332 @@
+{
+ "courte": [
+  {
+   "file": "La_Pointe-Courte,_Sète_cf01.jpg",
+   "c": "Рибальські човни Пуант-Курту",
+   "a": "Christian Ferrer",
+   "l": "CC BY 4.0"
+  },
+  {
+   "file": "Pointe-Courte_Agnes_Varda.JPG",
+   "c": "Табличка на честь Аньєс Варди",
+   "a": "Fagairolles 34",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Sète_La_Pointe_Courte_(52949841138).jpg",
+   "c": "Сіті та рибальське знаряддя на набережній",
+   "a": "Jorge Franganillo",
+   "l": "CC BY 2.0"
+  }
+ ],
+ "miam": [
+  {
+   "file": "MIAM.0.jpg",
+   "c": "Фасад Музею скромних мистецтв",
+   "a": "Demeester",
+   "l": "CC BY-SA 3.0"
+  }
+ ],
+ "palais": [
+  {
+   "file": "Palais_consulaire_de_Sète,_France.jpg",
+   "c": "Консульський палац",
+   "a": "Vanbasten 23",
+   "l": "CC BY-SA 3.0"
+  },
+  {
+   "file": "Sète_(34)_Palais_consulaire_de_Sète_264.jpg",
+   "c": "Консульський палац з боку каналу",
+   "a": "GFreihalter",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "royal": [
+  {
+   "file": "Sète_water_jousting_joute_nautique_(52222049980).jpg",
+   "c": "Човнові турніри на Королівському каналі",
+   "a": "Jorge Franganillo",
+   "l": "CC BY 2.0"
+  },
+  {
+   "file": "Sète_Canal_Royal_(52949841153).jpg",
+   "c": "Королівський канал у сутінках",
+   "a": "Jorge Franganillo",
+   "l": "CC BY 2.0"
+  },
+  {
+   "file": "Sète_(34)_Canal_Royal_263.jpg",
+   "c": "Королівський канал удень",
+   "a": "GFreihalter",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "halles": [
+  {
+   "file": "Tielle_sétoise.jpg",
+   "c": "Тьєлі, місцеві пиріжки з восьминогом",
+   "a": "Assassas77",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Vente_de_tielles_à_Sète.jpg",
+   "c": "Прилавок із тьєлями",
+   "a": "TCY",
+   "l": "CC BY 3.0"
+  },
+  {
+   "file": "Sète_rue_Gambetta_(52415103750).jpg",
+   "c": "Ринковий день на вулиці Гамбетта",
+   "a": "Jorge Franganillo",
+   "l": "CC BY 2.0"
+  }
+ ],
+ "pouffre": [
+  {
+   "file": "Fontain_de_poulpe.jpg",
+   "c": "Фонтан із восьминогом",
+   "a": "Houss 2020",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Sète_Place_du_Pouffre_(52414146182).jpg",
+   "c": "Квітковий ринок на площі",
+   "a": "Jorge Franganillo",
+   "l": "CC BY 2.0"
+  },
+  {
+   "file": "Sète_Place_du_Pouffre_(52414146077).jpg",
+   "c": "Квітковий ринок на площі",
+   "a": "Jorge Franganillo",
+   "l": "CC BY 2.0"
+  }
+ ],
+ "louis": [
+  {
+   "file": "Église_Saint-Louis_de_Sète-6050.jpg",
+   "c": "Дзвіниця Сен-Луї зі статуєю Діви Марії",
+   "a": "Raimond Spekking",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Église_décanale_Saint-Louis_de_Sète,_Hérault_02.jpg",
+   "c": "Усередині церкви",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Église_Saint-Louis_au_dessus_des_toits.jpg",
+   "c": "Церква над дахами Верхнього кварталу",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "mama": [
+  {
+   "file": "Grande_Rue_Haute_et_rue_des_3_Journées,_Sète.jpg",
+   "c": "Верхня Велика вулиця в рідкісний сніг",
+   "a": "Christian Ferrer",
+   "l": "CC BY 4.0"
+  },
+  {
+   "file": "Quai_Aspirant_Herber,_Sète_cf01.jpg",
+   "c": "Верхній квартал над портом",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Art_urbain_Sète_France_01.jpg",
+   "c": "Вуличне мистецтво в Сеті",
+   "a": "Houss 2020",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "criee": [
+  {
+   "file": "Port_de_Pêche,_Sète,_France-6058.jpg",
+   "c": "Рибний порт",
+   "a": "Raimond Spekking",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Trawlers_in_Sète_cf01.jpg",
+   "c": "Траулери на березі під час ремонту",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "phare": [
+  {
+   "file": "Phare_de_Sète_(2).jpg",
+   "c": "Маяк і яхти біля молу Сен-Луї",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 3.0"
+  },
+  {
+   "file": "Môle_Saint_Louis_Lighthouse_cf01.jpg",
+   "c": "Маяк на молі",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Môle_Saint_Louis_Lighthouse,_Sète,_Hérault_01.jpg",
+   "c": "Двері маяка",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 3.0"
+  }
+ ],
+ "mer": [
+  {
+   "file": "Théatre_de_la_Mer,_Sète,_Hérault_04.jpg",
+   "c": "Форт над скелями, у ньому театр",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 3.0"
+  },
+  {
+   "file": "Théatre_de_la_Mer_à_Sète_02.jpg",
+   "c": "Мури старого форту",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 3.0"
+  },
+  {
+   "file": "Vagues_sur_le_Théâtre_de_la_Mer_cf01.jpg",
+   "c": "Шторм біля театру",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "marin": [
+  {
+   "file": "Cimetière_marin,_Sète,_Hérault_01.jpg",
+   "c": "Морський цвинтар",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 3.0"
+  },
+  {
+   "file": "Cimetière_marin_de_Sète.jpg",
+   "c": "Надгробок із янголом",
+   "a": "Daniel CULSAN",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Tombe_de_Jean_Vilar.JPG",
+   "c": "Могила Жана Вілара",
+   "a": "ΛΦΠ",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "valery": [
+  {
+   "file": "Exposition_au_musée_Paul_Valéry_à_Sète.jpg",
+   "c": "Зала музею під час виставки",
+   "a": "Aviwater",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Albert_Marquet,_1924_-_Voiliers_à_Sète.jpg",
+   "c": "Альбер Марке, «Вітрильники в Сеті», 1924",
+   "a": "Albert Marquet",
+   "l": "Public domain"
+  }
+ ],
+ "clair": [
+  {
+   "file": "Croix_du_Mont_Saint-Clair,_Sète,_Hérault.jpg",
+   "c": "Хрест і каплиця на вершині",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 3.0"
+  },
+  {
+   "file": "Sète-Chapelle_Notre_Dame_de_la_Salette-Intérieur-20150605.jpg",
+   "c": "Розписана каплиця Нотр-Дам-де-ла-Салетт",
+   "a": "Daniel VILLAFRUELA",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Phare_du_Mont-Saint-Clair,_Sète,_Hérault_02.jpg",
+   "c": "Маяк гори Сен-Клер",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 3.0"
+  }
+ ],
+ "brassens": [
+  {
+   "file": "Sète_espace_Brassens_barque.JPG",
+   "c": "Човен біля музею Брассенса",
+   "a": "Fagairolles 34",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Tombe_de_Georges_Brassens.JPG",
+   "c": "Могила Брассенса на цвинтарі Ле-Пі",
+   "a": "ΛΦΠ",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "v-savon": [
+  {
+   "file": "Canal_of_Sète_at_dusk_cf01.jpg",
+   "c": "Канал у сутінках",
+   "a": "Christian Ferrer",
+   "l": "CC BY 4.0"
+  },
+  {
+   "file": "Sète_(34)_Pont_de_la_Savonnerie_272.jpg",
+   "c": "Міст Савоннрі",
+   "a": "GFreihalter",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "v-cabanes": [
+  {
+   "file": "Quartier_de_la_Pointe_Courte,_Sète_cf01.jpg",
+   "c": "Хижі Пуант-Курту над лагуною",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "v-belv": [
+  {
+   "file": "Sète_from_Mount_Saint-Clair_at_evening_01.jpg",
+   "c": "Порт увечері з гори",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Sète_from_Mount_Saint-Clair,_Hérault_01.jpg",
+   "c": "Місто й канали з гори",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 3.0"
+  }
+ ],
+ "v-thau": [
+  {
+   "file": "Balaruc_et_Bouzigues_vus_du_Mont_Saint_Clair-20150605.jpg",
+   "c": "Балярук і Бузіг за лагуною",
+   "a": "Daniel VILLAFRUELA",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Sete_vue_sur_etang.JPG",
+   "c": "Лагуна То з гори",
+   "a": "Fagairolles 34",
+   "l": "CC BY-SA 3.0"
+  }
+ ],
+ "v-marin": [
+  {
+   "file": "Marine_Graveyard,_Sète,_Hérault.jpg",
+   "c": "Цвинтар і море",
+   "a": "Christian Ferrer",
+   "l": "CC BY-SA 3.0"
+  }
+ ],
+ "v-corniche": [
+  {
+   "file": "Sete_criques_Corniche.JPG",
+   "c": "Скелі й бухти Корнішу",
+   "a": "Fagairolles 34",
+   "l": "CC BY-SA 4.0"
+  }
+ ]
+}
