@@ -1,10 +1,11 @@
 // Перевірка застосунку на Каркассоні: npm i --no-save playwright && npx playwright install chromium && node tools/test.js
-// Знімки екрана: .work/k1.png … k5.png
+// Знімки екрана: .work/k0.png … k5.png
 const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),p=require('path');const R=p.join(__dirname,'..'),K=p.join(R,'.work');
 const T={'.html':'text/html','.js':'text/javascript','.css':'text/css','.mp3':'audio/mpeg','.png':'image/png','.jpg':'image/jpeg'};
 const s=http.createServer((q,r)=>{let u=decodeURI(q.url.split('?')[0]);if(u.endsWith('/'))u+='index.html';fs.readFile(p.join(R,u),(e,b)=>{r.writeHead(e?404:200,{'content-type':T[p.extname(u)]||'application/json'});r.end(b)})}).listen(8126);
 (async()=>{fs.mkdirSync(K,{recursive:true});const b=await chromium.launch(),c=await b.newContext({viewport:{width:390,height:780},geolocation:{latitude:43.2110,longitude:2.3592,accuracy:8},permissions:['geolocation']}),g=await c.newPage();
 g.on('pageerror',e=>console.log('ERR',e.message));const U='http://localhost:8126/',W=n=>g.waitForTimeout(n),ev=f=>g.evaluate(f),ok=(n,v)=>console.log(v?'ok  ':'FAIL',n);
+await g.goto(U);await W(700);ok('картки міст не обрізані',await ev(()=>{const c=[...document.querySelectorAll('.city')];return c.length>0&&c.every(e=>e.scrollHeight<=e.clientHeight)}));await g.screenshot({path:p.join(K,'k0.png')});
 await g.goto(U+'#carcassonne');await W(900);await g.screenshot({path:p.join(K,'k1.png')});
 ok('15 мініатюр',await ev(()=>document.querySelectorAll('#stops .th').length)===15);ok('вужче екрана',await ev(()=>document.documentElement.scrollWidth)<=390);
 await g.click('#s-theatre [data-k]');ok('пропуск рахується',(await g.textContent('#plan')).includes('14 із 15'));

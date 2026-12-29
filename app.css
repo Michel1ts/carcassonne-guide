@@ -17,7 +17,7 @@ h1{font:600 18px/1.1 Unbounded,"Golos Text",sans-serif;margin:0;flex:1}
 #home{background:none;color:#171b21;font-size:28px;width:44px;padding:0 0 4px;margin-left:-10px}
 #gps{background:#171b21;color:#fff;font-size:14px;flex:none}
 #gps.on{background:#fff;color:#171b21}
-#cities{overflow-y:auto;padding:16px max(16px,calc(50% - 600px)) 32px;display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));align-content:start}
+#cities{overflow-y:auto;padding:16px max(16px,calc(50% - 600px)) 32px;display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));align-content:start;grid-auto-rows:max-content}
 .city{background:var(--soft);border-radius:16px;overflow:hidden}
 .city>button.cov{all:unset;cursor:pointer;display:block;width:100%;aspect-ratio:16/10;background:var(--sun) center/cover}
 .city>button.cov:focus-visible{outline:3px solid var(--red);outline-offset:-3px}
