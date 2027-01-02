@@ -7,28 +7,28 @@
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Аудіогіди">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&family=Unbounded:wght@600&display=swap">
 <link rel="stylesheet" href="app.css"></head><body class="home">
-<header><button id="home" aria-label="До списку міст" hidden>‹</button><h1 id="title">Мої аудіогіди</h1><button id="gps" hidden>Почати</button></header>
+<header><button id="home" data-a="home" aria-label="До списку міст" hidden>‹</button><h1 id="title">Мої аудіогіди</h1><button id="lang"></button><button id="gps" hidden>Почати</button></header>
 <div id="cities"></div>
-<div id="mapbox"><canvas id="map" aria-label="Мапа маршруту"></canvas>
-<div class="mapbtns"><button id="zin" aria-label="Наблизити">+</button><button id="zout" aria-label="Віддалити">−</button><button id="me" aria-label="Показати, де я">◎</button></div>
+<div id="mapbox"><canvas id="map" data-a="mapAria" aria-label="Мапа маршруту"></canvas>
+<div class="mapbtns"><button id="zin" data-a="zin" aria-label="Наблизити">+</button><button id="zout" data-a="zout" aria-label="Віддалити">−</button><button id="me" data-a="me" aria-label="Показати, де я">◎</button></div>
 <a id="osm" href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a>
 </div>
-<div id="ask" role="alertdialog" aria-live="assertive" hidden><b id="askt"></b><div><button class="main" id="asky">Слухати</button><button id="askn">Пропустити</button></div></div>
-<main><nav role="tablist"><button role="tab" data-t="route">Маршрут</button><button role="tab" data-t="photo">Фото</button><button role="tab" data-t="more">Історії</button><button role="tab" data-t="tips">Поради</button><button role="tab" data-t="set">Режим</button></nav>
+<div id="ask" role="alertdialog" aria-live="assertive" hidden><b id="askt"></b><div><button class="main" id="asky" data-i="listen">Слухати</button><button id="askn" data-i="skip">Пропустити</button></div></div>
+<main><nav role="tablist"><button role="tab" data-t="route" data-i="tRoute">Маршрут</button><button role="tab" data-t="photo" data-i="tPhoto">Фото</button><button role="tab" data-t="more" data-i="tMore">Історії</button><button role="tab" data-t="tips" data-i="tTips">Поради</button><button role="tab" data-t="set" data-i="tSet">Режим</button></nav>
 <p id="status" class="m" role="status"></p>
 <section id="t-route"><div id="top"><p id="plan"></p><button id="mapt">Показати мапу</button></div><div id="near"></div><div id="next"></div><ol id="stops"></ol></section>
-<section id="t-photo" hidden><p>Самі ці місця не визначні, зате з них гарний вигляд. На мапі вони сині.</p><ul class="st" id="views"></ul></section>
-<section id="t-more" hidden><p>Ці історії не прив'язані до місця. Вмикайте, поки йдете або відпочиваєте.</p><ul class="st" id="extras"></ul></section>
+<section id="t-photo" hidden><p data-i="photoIntro">Самі ці місця не визначні, зате з них гарний вигляд. На мапі вони сині.</p><ul class="st" id="views"></ul></section>
+<section id="t-more" hidden><p data-i="moreIntro">Ці історії не прив'язані до місця. Вмикайте, поки йдете або відпочиваєте.</p><ul class="st" id="extras"></ul></section>
 <section id="t-tips" hidden></section>
 <section id="t-set" hidden>
-<fieldset><legend>Коли підходимо до місця</legend>
-<label class="opt"><input type="radio" name="mode" id="m-auto" value="auto">Вмикати історію автоматично</label>
-<label class="opt"><input type="radio" name="mode" id="m-ask" value="ask">Спершу запитати</label>
-<label class="opt"><input type="radio" name="mode" id="m-off" value="off">Лише показувати на мапі</label></fieldset>
-<label class="opt"><input type="checkbox" id="wake">Не гасити екран під час прогулянки</label>
-<p class="m">Телефон визначає місце у веб-сторінці лише тоді, коли екран увімкнений. Історія, що вже грає, зазвичай триває й на заблокованому екрані.</p>
-<div id="dl"></div><button id="reset">Скинути пройдене</button></section></main>
-<div id="player"><div id="pt">Оберіть зупинку або натисніть «Почати»</div><div id="pc"><button id="back" aria-label="Назад на 15 секунд">−15</button><button id="pp" class="main" aria-label="Слухати">▶</button><button id="fwd" aria-label="Вперед на 15 секунд">+15</button><input type="range" id="seek" min="0" max="1000" value="0" aria-label="Позиція"><button id="rate" aria-label="Швидкість">1×</button></div></div>
-<dialog id="big"><img id="bigi" alt=""><p id="bigc" class="m"></p><div class="row"><button id="bigp" aria-label="Попереднє фото">‹</button><button id="bigx">Закрити</button><button id="bign" aria-label="Наступне фото">›</button></div></dialog>
+<fieldset><legend data-i="arrive">Коли підходимо до місця</legend>
+<label class="opt"><input type="radio" name="mode" id="m-auto" value="auto"><span data-i="mAuto">Вмикати історію автоматично</span></label>
+<label class="opt"><input type="radio" name="mode" id="m-ask" value="ask"><span data-i="mAsk">Спершу запитати</span></label>
+<label class="opt"><input type="radio" name="mode" id="m-off" value="off"><span data-i="mOff">Лише показувати на мапі</span></label></fieldset>
+<label class="opt"><input type="checkbox" id="wake"><span data-i="wake">Не гасити екран під час прогулянки</span></label>
+<p class="m" data-i="gpsNote">Телефон визначає місце у веб-сторінці лише тоді, коли екран увімкнений. Історія, що вже грає, зазвичай триває й на заблокованому екрані.</p>
+<div id="dl"></div><button id="reset" data-i="reset">Скинути пройдене</button></section></main>
+<div id="player"><div id="pt">Оберіть зупинку або натисніть «Почати»</div><div id="pc"><button id="back" data-a="back" aria-label="Назад на 15 секунд">−15</button><button id="pp" data-a="listen" class="main" aria-label="Слухати">▶</button><button id="fwd" data-a="fwd" aria-label="Вперед на 15 секунд">+15</button><input type="range" id="seek" data-a="seek" min="0" max="1000" value="0" aria-label="Позиція"><button id="rate" data-a="rate" aria-label="Швидкість">1×</button></div></div>
+<dialog id="big"><img id="bigi" alt=""><p id="bigc" class="m"></p><div class="row"><button id="bigp" data-a="prevPh" aria-label="Попереднє фото">‹</button><button id="bigx" data-i="close">Закрити</button><button id="bign" data-a="nextPh" aria-label="Наступне фото">›</button></div></dialog>
 <audio id="au" preload="auto"></audio>
-<script src="app.js"></script></body></html>
+<script src="lang.js"></script><script src="app.js"></script></body></html>

@@ -1,7 +1,7 @@
 // Оболонка: спершу мережа, без неї збережена копія.
 // Файли міста беремо зі сховища, лише якщо людина сама його завантажила. Самі по собі вони не зберігаються.
-const SHELL='shell-2';
-self.addEventListener('install',e=>e.waitUntil(caches.open(SHELL).then(c=>c.addAll(['./','index.html','app.js','app.css','icon.png','manifest.webmanifest','cities/index.json'])).then(()=>self.skipWaiting())));
+const SHELL='shell-3';
+self.addEventListener('install',e=>e.waitUntil(caches.open(SHELL).then(c=>c.addAll(['./','index.html','app.js','lang.js','app.css','icon.png','manifest.webmanifest','cities/index.json'])).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==SHELL&&!x.startsWith('city-')).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==location.origin||r.headers.has('range'))return;
 const m=u.pathname.match(/\/cities\/([^/]+)\//);

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Озвучка міста голосом Piper (українська, офлайн): src/<id>.json -> cities/<id>/audio/*.mp3
+"""Озвучка міста голосом Piper (офлайн): src/<id>.json -> cities/<id>/audio/*.mp3
+З ключем --fr французькою, голос Siwis: src/<id>.fr.json -> cities/<id>/audio-fr/*.mp3
 Запуск: python3 tools/voice.py <id> [id історій...]     Без списку озвучує все місто.
 Голос береться з поля "voice" у src/<id>.json: lada (типово), mykyta, tetiana.
 Неправильні наголоси виправляємо в tools/stress.json. Модель (близько 80 МБ) сама завантажиться в .work/."""
@@ -50,12 +51,25 @@ def sent(t,sid,ls=1.08):
     ids.append(2)
     a=sess.run(None,{'input':np.array([ids],np.int64),'input_lengths':np.array([len(ids)],np.int64),'scales':np.array([.5,ls,.6],np.float32),'sid':np.array([sid],np.int64)})[0].squeeze()
     return a/max(.01,np.abs(a).max())*.85
+FV=None
+def french():
+    f=K/'fr-siwis.onnx'
+    for e in('','.json'):
+        if not (q:=pathlib.Path(str(f)+e)).exists():
+            K.mkdir(exist_ok=True);urllib.request.urlretrieve('https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx'+e,str(q)+'.part');pathlib.Path(str(q)+'.part').replace(q)
+    return f
+def sent_fr(t):
+    global FV
+    from piper import PiperVoice,SynthesisConfig
+    if not FV:FV=PiperVoice.load(str(french()))
+    a=np.concatenate([c.audio_float_array for c in FV.synthesize(t,SynthesisConfig(length_scale=1.08))]+[np.zeros(1,np.float32)])
+    return a/max(.01,np.abs(a).max())*.85
 def speak(t,sid):
-    load()
+    if sid!='fr':load()
     out=[np.zeros(SR//4)]
     for par in t.strip().split('\n'):
-        for x in re.split(r'(?<=[.!?])\s+',par.strip()):
-            if x: out+=[sent(stress(x),sid),np.zeros(int(SR*.38))]
+        for x in re.split(r'(?<=[.!?])\s+(?=[^\s!?:;»])',par.strip()):
+            if x: out+=[sent_fr(x) if sid=='fr' else sent(stress(x),sid),np.zeros(int(SR*.38))]
         out.append(np.zeros(int(SR*.4)))
     return np.concatenate(out).astype(np.float32)
 def go(x):
@@ -63,9 +77,10 @@ def go(x):
     subprocess.run(['ffmpeg','-loglevel','error','-y','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-af','loudnorm=I=-16:TP=-1.5','-ar','22050','-b:a','48k',o],input=a.tobytes(),check=True)
     return pathlib.Path(o).stem,round(len(a)/SR)
 if __name__=='__main__':
-    cid,only=sys.argv[1],sys.argv[2:];c=json.loads((R/'src'/f'{cid}.json').read_text('utf-8'))
-    D=R/'cities'/cid/'audio';D.mkdir(parents=True,exist_ok=True);sid=SID[c.get('voice','lada')];model()
+    fr='--fr' in sys.argv;cid,*only=[a for a in sys.argv[1:] if a!='--fr'];c=json.loads((R/'src'/f'{cid}.json').read_text('utf-8'))
+    D=R/'cities'/cid/('audio-fr' if fr else 'audio');D.mkdir(parents=True,exist_ok=True);sid='fr' if fr else SID[c.get('voice','lada')];french() if fr else model()
     J=[(s['id'],s['t']) for s in c['stops']+c['extras']]+[('hello',c['hello'])]
+    if fr:f=json.loads((R/'src'/f'{cid}.fr.json').read_text('utf-8'));J=[(i,x['t']) for k in('stops','extras') for i,x in f[k].items()]+[('hello',f['hello'])]
     J=sorted([(str(D/(i+'.mp3')),t,sid) for i,t in J if not only or i in only],key=lambda x:-len(x[1]))
     with mp.get_context('spawn').Pool(min(4,mp.cpu_count(),len(J))) as p:
         for r in p.imap_unordered(go,J,chunksize=1):print(*r,'с',flush=True)

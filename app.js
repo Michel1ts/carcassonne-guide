@@ -2,9 +2,13 @@
 const $=i=>document.getElementById(i),au=$('au');
 let city=null,stops=[],views=[],extras=[],all=[],map=null,index=[];
 // Налаштування спільні, пройдене й пропущене — окремо для кожного міста
-let S={mode:'auto',wake:true,rate:1,c:{}};
+let S={mode:'auto',wake:true,rate:1,lang:/^fr/i.test(navigator.language||'')?'fr':'uk',c:{}};
 try{const old=JSON.parse(localStorage.getItem('carca')||'null');if(old)S={...S,mode:old.mode||'auto',wake:old.wake!==false,rate:old.rate||1,c:{carcassonne:{done:old.done||[],skip:[]}}};
 S={...S,...JSON.parse(localStorage.getItem('guide')||'{}')}}catch{}
+// Посилання з ?lang=fr одразу відкриває французьку: зручно надсилати друзям
+{const q=new URLSearchParams(location.search).get('lang');if(LANG[q])S.lang=q;if(!LANG[S.lang])S.lang='uk'}
+const _=(k,...a)=>{const v=LANG[S.lang][k];return typeof v==='function'?v(...a):v};
+const loc=x=>({...x,...x[S.lang]});
 const save=()=>{try{localStorage.setItem('guide',JSON.stringify(S))}catch{}};
 const P=()=>S.c[city.id]||(S.c[city.id]={done:[],skip:[]});
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -18,7 +22,7 @@ const say=t=>$('status').textContent=t;
 
 // ---------- Міста: перегляд онлайн, завантаження лише на вимогу
 const site=window.top===window.self&&'serviceWorker'in navigator&&'caches'in window&&(location.protocol==='https:'||location.hostname==='localhost');
-const dir=id=>`cities/${id}/`,cn=id=>`city-${id}`,mb=b=>`${Math.max(1,Math.round(b/1048576))} МБ`,busy={},fail={};
+const dir=id=>`cities/${id}/`,cn=id=>`city-${id}`,mb=b=>`${Math.max(1,Math.round(b/1048576))} ${_('mb')}`,busy={},fail={};
 const json=async u=>{const r=await fetch(u);if(!r.ok)throw Error(u+' '+r.status);return r.json()};
 // Версія завантаженого міста або null. Позначку пишемо останньою, тож обірване завантаження не рахується.
 async function local(id){if(!site)return null;try{if(!await caches.has(cn(id)))return null;const m=await(await caches.open(cn(id))).match(dir(id)+'__ok');return m?(await m.json()).version:null}catch{return null}}
@@ -32,42 +36,43 @@ try{await Promise.all([1,2,3,4].map(work))}catch(e){busy[id].stop=1;throw e}fina
 const keep=new Set(man.files.map(f=>f.p));for(const p of Object.keys(now))if(!keep.has(p)){await c.delete(dir(id)+p);delete now[p]}
 await c.put(dir(id)+'__files',new Response(JSON.stringify(now)));await c.put(dir(id)+'__ok',new Response(JSON.stringify({version:man.version})));
 if(city?.id===id)await loadBlobs()}
-catch(e){fail[id]=e.name==='QuotaExceededError'?'Не вистачає місця на телефоні.':'Завантаження перервалося. Натисніть ще раз, і воно продовжиться.'}
+catch(e){fail[id]=e.name==='QuotaExceededError'?'noSpace':'dlBroken'}
 busy[id]=null;redraw()}
 async function removeCity(id){await caches.delete(cn(id));if(city?.id===id)blobs={};redraw()}
-const bars=id=>{const k=busy[id];for(const e of document.querySelectorAll(`[data-bar="${id}"]`)){e.style.width=k.got/k.total*100+'%';e.parentElement.nextElementSibling.textContent=`Завантажено ${mb(k.got)} із ${mb(k.total)}`}};
-function dlHtml(x,v){if(!site)return'<p class="m">Це версія для перегляду. Завантажити місто на телефон можна на сайті.</p>';
-if(busy[x.id])return`<div class="bar"><i data-bar="${x.id}"></i></div><p class="m">Готуємо завантаження…</p>`;
-const err=fail[x.id]?`<p class="err">${fail[x.id]}</p>`:'';
-if(!v)return`${err}<button data-get="${x.id}">Завантажити на телефон, ${mb(x.bytes)}</button>`;
-return`${err}<p class="m">Збережено на телефоні, ${mb(x.bytes)}. Працює без інтернету.</p><div class="row">${v!==x.version?`<button class="main" data-get="${x.id}">Оновити</button>`:''}<button data-del="${x.id}">Видалити з телефону</button></div>`}
+const bars=id=>{const k=busy[id];for(const e of document.querySelectorAll(`[data-bar="${id}"]`)){e.style.width=k.got/k.total*100+'%';e.parentElement.nextElementSibling.textContent=_('dlGot',mb(k.got),mb(k.total))}};
+function dlHtml(x,v){if(!site)return`<p class="m">${_('dlPreview')}</p>`;
+if(busy[x.id])return`<div class="bar"><i data-bar="${x.id}"></i></div><p class="m">${_('dlPrep')}</p>`;
+const err=fail[x.id]?`<p class="err">${_(fail[x.id])}</p>`:'';
+if(!v)return`${err}<button data-get="${x.id}">${_('dlGet',mb(x.bytes))}</button>`;
+return`${err}<p class="m">${_('dlSaved',mb(x.bytes))}</p><div class="row">${v!==x.version?`<button class="main" data-get="${x.id}">${_('update')}</button>`:''}<button data-del="${x.id}">${_('del')}</button></div>`}
 async function homeView(){const v=await Promise.all(index.map(x=>local(x.id)));if(city)return;
-$('cities').innerHTML=index.map((x,i)=>`<article class="city"><button class="cov" data-open="${x.id}" aria-label="Відкрити: ${esc(x.name)}" style="${x.cover?`background-image:url('${dir(x.id)+x.cover}')`:''}"></button><div class="b"><h2>${esc(x.name)}</h2><button class="main" data-open="${x.id}">Відкрити</button>${dlHtml(x,v[i])}</div></article>`).join('')||'<p>Не вдалося завантажити список міст. Перевірте інтернет і оновіть сторінку.</p>'}
+$('cities').innerHTML=index.map(loc).map((x,i)=>`<article class="city"><button class="cov" data-open="${x.id}" aria-label="${esc(_('openA',x.name))}" style="${x.cover?`background-image:url('${dir(x.id)+x.cover}')`:''}"></button><div class="b"><h2>${esc(x.name)}</h2><button class="main" data-open="${x.id}">${_('open')}</button>${dlHtml(x,v[i])}</div></article>`).join('')||`<p>${_('noList')}</p>`}
 async function dlView(){if(!city)return;const x=index.find(i=>i.id===city.id);if(x)$('dl').innerHTML=dlHtml(x,await local(x.id))}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
 if(d.open)location.hash=d.open;else if(d.get){delete fail[d.get];download(d.get)}
-else if(d.del){if(d.sure)removeCity(d.del);else{d.sure=1;b.textContent='Точно видалити?'}}});
+else if(d.del){if(d.sure)removeCity(d.del);else{d.sure=1;b.textContent=_('sure')}}});
 
 // ---------- Аудіо
 let blobs={};
 // Збережене аудіо тримаємо як blob: Safari просить файл частинами, а сховище віддає його цілим
-async function loadBlobs(){const id=city.id;if(!await local(id))return;const c=await caches.open(cn(id)),b={};
-for(const s of [...all,{id:'hello'}]){const r=await c.match(`${dir(id)}audio/${s.id}.mp3`);if(r)b[s.id]=URL.createObjectURL(new Blob([await r.arrayBuffer()],{type:'audio/mpeg'}))}
-if(city?.id===id)blobs=b}
-const src=id=>blobs[id]||`${dir(city.id)}audio/${id}.mp3`;
+const aud=()=>city.lang==='fr'?'audio-fr':'audio';
+async function loadBlobs(){const id=city.id,mine=city;if(!await local(id))return;const c=await caches.open(cn(id)),b={};
+for(const s of [...all,{id:'hello'}]){const r=await c.match(`${dir(id)}${aud()}/${s.id}.mp3`);if(r)b[s.id]=URL.createObjectURL(new Blob([await r.arrayBuffer()],{type:'audio/mpeg'}))}
+if(city===mine)blobs=b}
+const src=id=>blobs[id]||`${dir(city.id)}${aud()}/${id}.mp3`;
 function play(id){const s=all.find(x=>x.id===id);if(!s)return;hideAsk();queue=null;
 if(cur!==s){cur=s;au.src=src(id)}
 seen.add(id);au.playbackRate=S.rate;$('pt').textContent=s.n;
-au.play().catch(()=>say('Телефон не дозволив автозапуск. Натисніть ▶ унизу.'));
-if('mediaSession'in navigator&&window.MediaMetadata)navigator.mediaSession.metadata=new MediaMetadata({title:s.n,artist:`Аудіогід: ${city.name}`});
+au.play().catch(()=>say(_('noAuto')));
+if('mediaSession'in navigator&&window.MediaMetadata)navigator.mediaSession.metadata=new MediaMetadata({title:s.n,artist:_('artist',city.name)});
 render()}
 function toggle(){if(!cur){const n=nextStop()||stops[0];play(n.id)}else if(au.paused)au.play().catch(()=>{});else au.pause()}
 if('mediaSession'in navigator)for(const [a,f]of[['play',()=>au.play()],['pause',()=>au.pause()],['seekbackward',()=>au.currentTime-=15],['seekforward',()=>au.currentTime+=15]])try{navigator.mediaSession.setActionHandler(a,f)}catch{}
-const icons=()=>{$('pp').textContent=au.paused?'▶':'❚❚';$('pp').setAttribute('aria-label',au.paused?'Слухати':'Пауза');render()};
+const icons=()=>{$('pp').textContent=au.paused?'▶':'❚❚';$('pp').setAttribute('aria-label',_(au.paused?'listen':'pause'));render()};
 au.onplay=au.onpause=icons;
 au.ontimeupdate=()=>{if(au.duration)$('seek').value=au.currentTime/au.duration*1000};
-au.onended=()=>{const s=cur;if(s&&s.p&&!isDone(s)){P().done.push(s.id);save()}cur=null;$('seek').value=0;$('pt').textContent=s?`Прослухано: ${s.n}`:'';icons();
-if(s?.p){const n=nextStop();if(n)say('Далі: '+(n.i===s.i+1&&s.nxt?s.nxt:n.n))}
+au.onended=()=>{const s=cur;if(s&&s.p&&!isDone(s)){P().done.push(s.id);save()}cur=null;$('seek').value=0;$('pt').textContent=s?_('done',s.n):'';icons();
+if(s?.p){const n=nextStop();if(n)say(_('next',n.i===s.i+1&&s.nxt?s.nxt:n.n))}
 if(queue){const q=queue;queue=null;arrive(q)}};
 $('pp').onclick=toggle;$('back').onclick=()=>au.currentTime-=15;$('fwd').onclick=()=>au.currentTime+=15;
 $('seek').oninput=e=>{if(au.duration)au.currentTime=e.target.value/1000*au.duration};
@@ -76,33 +81,33 @@ $('rate').onclick=()=>{S.rate={1:1.15,1.15:1.3,1.3:.9,.9:1}[S.rate]||1;au.playba
 
 // ---------- Прибуття
 function arrive(s){if(S.mode==='off'||off(s))return;
-if(cur&&!au.paused){queue=s;seen.add(s.id);say(`Ви біля місця «${s.n}». Увімкнемо після цієї історії.`);return}
+if(cur&&!au.paused){queue=s;seen.add(s.id);say(_('queued',s.n));return}
 seen.add(s.id);navigator.vibrate?.([200,100,200]);
-if(S.mode==='auto')play(s.id);else{asking=s;$('askt').textContent=`Ви біля місця: ${s.n}. Розповісти?`;$('ask').hidden=false}}
+if(S.mode==='auto')play(s.id);else{asking=s;$('askt').textContent=_('askq',s.n);$('ask').hidden=false}}
 function hideAsk(){asking=null;$('ask').hidden=true}
 $('asky').onclick=()=>asking&&play(asking.id);$('askn').onclick=hideAsk;
 function onPos(g){if(!city)return;const c=g.coords;me={p:xy(c.latitude,c.longitude),acc:c.accuracy,h:c.heading};
 const near=stops.map(s=>[dist(s),s]).sort((a,b)=>a[0]-b[0]);
-if(near[0][0]>5000)say(`Ви за ${Math.round(near[0][0]/1000)} км від маршруту. Історії можна слухати вручну.`);
-else if(c.accuracy>70)say(`Сигнал GPS слабкий, похибка ${Math.round(c.accuracy)} м. Автозапуск зачекає.`);
-else{say(`GPS працює, похибка близько ${Math.round(c.accuracy)} м.`);
+if(near[0][0]>5000)say(_('far',Math.round(near[0][0]/1000)));
+else if(c.accuracy>70)say(_('weak',Math.round(c.accuracy)));
+else{say(_('gpsOk',Math.round(c.accuracy)));
 const slack=Math.min(c.accuracy*.4,15);
 const hit=near.find(([d,s])=>d<=s.r+slack&&!off(s)&&!seen.has(s.id));
 if(hit&&!asking&&!queue)arrive(hit[1]);
 for(const [d,s] of near)if(d>s.r*3&&s!==cur&&s!==queue&&s!==asking)seen.delete(s.id)}
 if(follow){if(near[0][0]<5000){if(!zoomed){zoomed=true;z=Math.max(z,1.3)}center(me.p)}else follow=false}draw();nextCard()}
-function stopGps(){if(watch!==null)navigator.geolocation.clearWatch(watch);watch=null;me=null;follow=false;lock?.release?.();lock=null;$('gps').textContent='Почати';$('gps').className=''}
+function stopGps(){if(watch!==null)navigator.geolocation.clearWatch(watch);watch=null;me=null;follow=false;lock?.release?.();lock=null;$('gps').textContent=_('start');$('gps').className=''}
 function start(){
-if(watch!==null){stopGps();say('Геолокацію вимкнено.');render();return}
+if(watch!==null){stopGps();say(_('gpsOff'));render();return}
 bigMap(true);
 // iOS дозволяє подальший автозапуск, лише якщо цей самий <audio> уже грав після дотику
-if(!cur){au.src=src('hello');$('pt').textContent='Вітання';au.play().catch(()=>{})}
-if(!navigator.geolocation){say('Цей браузер не має геолокації. Вмикайте історії вручну.');return}
-say('Шукаємо вас. Дозвольте доступ до геопозиції.');follow=true;
-watch=navigator.geolocation.watchPosition(onPos,e=>{if(e.code===1){navigator.geolocation.clearWatch(watch);watch=null;follow=false;$('gps').textContent='Почати';$('gps').className='';
-say(window.top!==window.self?'Усередині Claude геолокація заблокована. Тут вмикайте історії кнопкою ▶, а автоматичний режим працює у версії на окремому сайті.':'Доступ до геопозиції заборонено. Дозвольте його в налаштуваннях браузера й натисніть «Почати» ще раз.')}
-else say('Поки не бачимо GPS. Вийдіть на відкрите місце.')},{enableHighAccuracy:true,maximumAge:3000,timeout:20000});
-$('gps').textContent='Зупинити';$('gps').className='on';wake()}
+if(!cur){au.src=src('hello');$('pt').textContent=_('hello');au.play().catch(()=>{})}
+if(!navigator.geolocation){say(_('noGeo'));return}
+say(_('seekGps'));follow=true;
+watch=navigator.geolocation.watchPosition(onPos,e=>{if(e.code===1){navigator.geolocation.clearWatch(watch);watch=null;follow=false;$('gps').textContent=_('start');$('gps').className='';
+say(window.top!==window.self?_('inFrame'):_('denied'))}
+else say(_('noFix'))},{enableHighAccuracy:true,maximumAge:3000,timeout:20000});
+$('gps').textContent=_('stop');$('gps').className='on';wake()}
 async function wake(){if(S.wake&&watch!==null)try{lock=await navigator.wakeLock.request('screen')}catch{}}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)wake()});
 $('gps').onclick=start;
@@ -146,23 +151,25 @@ matchMedia('(prefers-color-scheme:dark)').addEventListener('change',colors);new 
 const nav=s=>`https://www.google.com/maps/dir/?api=1&travelmode=${s.far?'driving':'walking'}&destination=${s.lat},${s.lon}`;
 const paras=t=>t.split('\n').map(p=>`<p>${esc(p)}</p>`).join('');
 const img=(s,i)=>`<img loading="lazy" src="${dir(city.id)}photos/${s.photos[i].f}" alt="${esc(s.photos[i].c)}">`;
-const photos=s=>s.photos?.length?`<div class="ph">${s.photos.map((p,i)=>`<button data-ph="${s.id}:${i}" aria-label="Збільшити фото: ${esc(p.c)}">${img(s,i)}</button>`).join('')}</div>`:'';
-const thumb=s=>s.photos?.length?`<button class="th" data-ph="${s.id}:0" aria-label="Фото: ${esc(s.n)}">${img(s,0)}<span class="num">${s.i}</span>${s.photos.length>1?`<span class="cnt">${s.photos.length} фото</span>`:''}</button>`:`<span class="num">${s.i||'♪'}</span>`;
-const item=s=>`<li class="stop${s.photos?.length?' pic':''}" id="s-${s.id}"><div class="h">${thumb(s)}<div><b>${esc(s.n)}</b><span class="m">${esc(s.fr)}${s.p?`. Близько ${s.m} хв. ${esc(s.price||'Безкоштовно')}`:''}</span></div><button class="play" data-p="${s.id}" aria-label="Слухати: ${esc(s.n)}, ${mins(s.dur)}">▶</button></div>${s.tease?`<p class="te">${esc(s.tease)}</p>`:''}<details><summary>${s.p?`Фото, порада і текст (${mins(s.dur)})`:`Текст історії (${mins(s.dur)})`}</summary>${photos(s)}${s.tip?`<p><b>Порада.</b> ${esc(s.tip)}</p>`:''}${paras(s.t)}${s.nxt?`<p><b>Далі.</b> ${esc(s.nxt)}</p>`:''}${s.p?`<div class="row"><a class="btn" href="${nav(s)}" target="_blank" rel="noopener">Google Maps</a><button data-d="${s.id}">Позначити пройденим</button></div>`:''}</details>${s.p?`<button class="skipb" data-k="${s.id}"></button>`:''}</li>`;
-const view=s=>`<li class="card" id="s-${s.id}">${photos(s)}<h3>${esc(s.n)}</h3><span class="m">${esc(s.fr)}</span><p>${esc(s.see)}</p><p><b>Коли.</b> ${esc(s.when)}</p><p><b>Як дійти.</b> ${esc(s.how)}</p><div class="row">${s.far?'':`<button data-m="${s.id}">Показати на мапі</button>`}<a class="btn" href="${nav(s)}" target="_blank" rel="noopener">Google Maps</a></div></li>`;
+const photos=s=>s.photos?.length?`<div class="ph">${s.photos.map((p,i)=>`<button data-ph="${s.id}:${i}" aria-label="${esc(_('zoomPh',p.c))}">${img(s,i)}</button>`).join('')}</div>`:'';
+const thumb=s=>s.photos?.length?`<button class="th" data-ph="${s.id}:0" aria-label="${esc(_('photoOf',s.n))}">${img(s,0)}<span class="num">${s.i}</span>${s.photos.length>1?`<span class="cnt">${_('nPhotos',s.photos.length)}</span>`:''}</button>`:`<span class="num">${s.i||'♪'}</span>`;
+// Французькою підпис під назвою повторював би саму назву
+const sub=s=>s.fr&&s.fr!==s.n?esc(s.fr):'';
+const item=s=>`<li class="stop${s.photos?.length?' pic':''}" id="s-${s.id}"><div class="h">${thumb(s)}<div><b>${esc(s.n)}</b><span class="m">${[sub(s),s.p?`${_('about',s.m)} ${esc(s.price||_('free'))}`:''].filter(Boolean).join('. ')}</span></div><button class="play" data-p="${s.id}" aria-label="${esc(_('listenTo',s.n,mins(s.dur)))}">▶</button></div>${s.tease?`<p class="te">${esc(s.tease)}</p>`:''}<details><summary>${_(s.p?'sumStop':'sumStory',mins(s.dur))}</summary>${photos(s)}${s.tip?`<p><b>${_('tip')}</b> ${esc(s.tip)}</p>`:''}${paras(s.t)}${s.nxt?`<p><b>${_('nxt')}</b> ${esc(s.nxt)}</p>`:''}${s.p?`<div class="row"><a class="btn" href="${nav(s)}" target="_blank" rel="noopener">Google Maps</a><button data-d="${s.id}"></button></div>`:''}</details>${s.p?`<button class="skipb" data-k="${s.id}"></button>`:''}</li>`;
+const view=s=>`<li class="card" id="s-${s.id}">${photos(s)}<h3>${esc(s.n)}</h3><span class="m">${sub(s)}</span><p>${esc(s.see)}</p><p><b>${_('when')}</b> ${esc(s.when)}</p><p><b>${_('how')}</b> ${esc(s.how)}</p><div class="row">${s.far?'':`<button data-m="${s.id}">${_('onMap')}</button>`}<a class="btn" href="${nav(s)}" target="_blank" rel="noopener">Google Maps</a></div></li>`;
 const walk=l=>l.slice(1).reduce((a,s,i)=>a+Math.hypot(s.p[0]-l[i].p[0],s.p[1]-l[i].p[1])*1.35/65,0);
 function plan(){const l=stops.filter(s=>!isSkip(s)),t=Math.round((l.reduce((a,s)=>a+s.m,0)+walk(l))/10)*10;
-$('plan').textContent=l.length?`Обрано ${l.length} із ${stops.length}: приблизно ${t>=60?Math.floor(t/60)+' год ':''}${t%60?t%60+' хв ':''}разом із ходьбою.`:'Нічого не обрано.'}
-const mt=d=>d>=1000?`${(d/1000).toFixed(1).replace('.',',')} км`:`${Math.round(d/5)*5} м`;
+$('plan').textContent=l.length?_('plan',l.length,stops.length,Math.floor(t/60),t%60):_('none')}
+const mt=d=>d>=1000?`${(d/1000).toFixed(1).replace('.',',')} ${_('km')}`:`${Math.round(d/5)*5} ${_('m')}`;
 function nextCard(){const n=nextStop(),d=n&&dist(n),v=me&&views.map(s=>[dist(s),s]).sort((a,b)=>a[0]-b[0])[0];
-$('near').innerHTML=v&&v[0]<200?`<button data-v="${v[1].id}">Місце для фото за ${mt(v[0])}: ${esc(v[1].n)}</button>`:'';
-$('next').innerHTML=n?`<span class="m">Наступна зупинка${d==null?'':`, ${mt(d)} по прямій`}</span><h2>${n.i}. ${esc(n.n)}</h2><div class="row"><button class="main" data-p="${n.id}">Ми тут, розповідай</button><a class="btn" href="${nav(n)}" target="_blank" rel="noopener">Провести</a><button data-k="${n.id}">Пропустити</button></div>`:'<h2>Маршрут пройдено</h2><p>Усі зупинки позначено. Історії можна переслухати.</p>'}
-function render(){if(!city)return;nextCard();plan();for(const s of all){const e=$('s-'+s.id);e.classList.toggle('done',isDone(s));if(s.p){e.classList.toggle('skip',isSkip(s));e.querySelector('[data-k]').textContent=isSkip(s)?'Повернути в маршрут':'Не цікаво';e.querySelector('[data-d]').textContent=isDone(s)?'Ще не пройдено':'Позначити пройденим'}e.querySelector('.play').textContent=cur===s&&!au.paused?'❚❚':'▶'}draw()}
+$('near').innerHTML=v&&v[0]<200?`<button data-v="${v[1].id}">${esc(_('near',mt(v[0]),v[1].n))}</button>`:'';
+$('next').innerHTML=n?`<span class="m">${_('nextStop')}${d==null?'':_('straight',mt(d))}</span><h2>${n.i}. ${esc(n.n)}</h2><div class="row"><button class="main" data-p="${n.id}">${_('here')}</button><a class="btn" href="${nav(n)}" target="_blank" rel="noopener">${_('guide')}</a><button data-k="${n.id}">${_('skip')}</button></div>`:`<h2>${_('over')}</h2><p>${_('overP')}</p>`}
+function render(){if(!city)return;nextCard();plan();for(const s of all){const e=$('s-'+s.id);e.classList.toggle('done',isDone(s));if(s.p){e.classList.toggle('skip',isSkip(s));e.querySelector('[data-k]').textContent=_(isSkip(s)?'restore':'notInt');e.querySelector('[data-d]').textContent=_(isDone(s)?'unmark':'mark')}e.querySelector('.play').textContent=cur===s&&!au.paused?'❚❚':'▶'}draw()}
 function tab(t){for(const b of document.querySelectorAll('nav button')){const on=b.dataset.t===t;b.setAttribute('aria-selected',on);$('t-'+b.dataset.t).hidden=!on}document.querySelector('main').scrollTop=0}
 // Поки обираємо, мапа згорнута; у дорозі розгорнута. На широкому екрані вона видима завжди
-function bigMap(on){document.body.classList.toggle('look',!on);$('mapt').textContent=on?'Сховати мапу':'Показати мапу'}
+function bigMap(on){document.body.classList.toggle('look',!on);$('mapt').textContent=_(on?'mapHide':'mapShow')}
 function open(id){const v=views.some(s=>s.id===id);tab(v?'photo':'route');const e=$('s-'+id);if(!v)e.querySelector('details').open=true;e.scrollIntoView({block:'start'});document.querySelector('main').scrollTop-=70}
-let bg=null;function big(id,n){const s=[...stops,...views].find(x=>x.id===id),l=s.photos;n=(n+l.length)%l.length;bg=[id,n];const p=l[n];$('bigi').src=`${dir(city.id)}photos/${p.f}`;$('bigi').alt=p.c;$('bigc').innerHTML=`${esc(p.c)}. Фото: ${esc(p.a)}, <a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(p.l)}</a>`;$('bigp').hidden=$('bign').hidden=l.length<2;if(!$('big').open)$('big').showModal()}
+let bg=null;function big(id,n){const s=[...stops,...views].find(x=>x.id===id),l=s.photos;n=(n+l.length)%l.length;bg=[id,n];const p=l[n];$('bigi').src=`${dir(city.id)}photos/${p.f}`;$('bigi').alt=p.c;$('bigc').innerHTML=`${esc(p.c)}. ${_('credit')} ${esc(p.a)}, <a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(p.l)}</a>`;$('bigp').hidden=$('bign').hidden=l.length<2;if(!$('big').open)$('big').showModal()}
 $('bigp').onclick=()=>big(bg[0],bg[1]-1);$('bign').onclick=()=>big(bg[0],bg[1]+1);
 $('big').onkeydown=e=>{if(e.key==='ArrowLeft')big(bg[0],bg[1]-1);if(e.key==='ArrowRight')big(bg[0],bg[1]+1)};
 $('mapt').onclick=()=>bigMap(document.body.classList.contains('look'));
@@ -178,23 +185,41 @@ else if(b.dataset.k)flip(P().skip,b.dataset.k);
 else if(b.dataset.d)flip(P().done,b.dataset.d)});
 for(const r of document.querySelectorAll('[name=mode]')){r.checked=r.value===S.mode;r.onchange=()=>{S.mode=r.value;save()}}
 $('wake').checked=S.wake;$('wake').onchange=e=>{S.wake=e.target.checked;save();S.wake?wake():(lock?.release?.(),lock=null)};
-$('reset').onclick=()=>{S.c[city.id]={done:[],skip:[]};seen.clear();save();render();say('Маршрут почато заново.')};
+$('reset').onclick=()=>{S.c[city.id]={done:[],skip:[]};seen.clear();save();render();say(_('again'))};
 // ---------- Відкрити місто або список
 const tips=l=>l.map(x=>`<h3>${esc(x.h)}</h3><p>${esc(x.p)}${x.a?` <a href="${esc(x.a[1])}">${esc(x.a[0])}</a>`:''}</p>`).join('');
+// Текст потрібною мовою. Якщо його немає (стара завантажена копія без інтернету), показуємо український
+async function load(id){if(S.lang==='fr')try{return{...await json(dir(id)+'city.fr.json'),lang:'fr'}}catch{}return{...await json(dir(id)+'city.json'),lang:'uk'}}
+function use(c){city=c;stops=c.stops;extras=c.extras;views=c.views||[];views.forEach(s=>s.p=xy(s.lat,s.lon));all=[...stops,...extras];stops.forEach((s,i)=>{s.p=xy(s.lat,s.lon);s.i=i+1})}
+function fill(){$('title').textContent=city.name;
+$('views').innerHTML=views.map(view).join('');document.querySelector('nav [data-t=photo]').hidden=!views.length;$('stops').innerHTML=stops.map(item).join('');$('extras').innerHTML=extras.map(item).join('');
+$('t-tips').innerHTML=tips(city.tips);$('pt').textContent=_('pick');$('seek').value=0;if(city.lang!==S.lang)say(_('noLang'))}
 async function show(){const id=location.hash.slice(1),x=index.find(i=>i.id===id);
 if(city&&city.id===id)return;
 stopGps();au.pause();cur=queue=null;hideAsk();seen.clear();blobs={};say('');zoomed=false;
-const list=async()=>{city=map=null;document.body.className='home';$('title').textContent='Мої аудіогіди';$('home').hidden=$('gps').hidden=true;await homeView()};
+const list=async()=>{city=map=null;document.body.className='home';$('title').textContent=_('title');$('home').hidden=$('gps').hidden=true;await homeView()};
 if(!x)return list();
-try{const [c,m]=await Promise.all([json(dir(id)+'city.json'),json(dir(id)+'map.json')]);if(location.hash.slice(1)!==id)return;
-city=c;map=m;stops=c.stops;extras=c.extras;views=c.views||[];views.forEach(s=>s.p=xy(s.lat,s.lon));all=[...stops,...extras];stops.forEach((s,i)=>{s.p=xy(s.lat,s.lon);s.i=i+1})}
-catch{history.replaceState(null,'',location.pathname);await list();$('cities').insertAdjacentHTML('afterbegin','<p class="err" style="grid-column:1/-1">Не вдалося відкрити місто. Немає інтернету, а місто не завантажене на телефон.</p>');return}
-document.body.className='';$('title').textContent=x.name;$('home').hidden=$('gps').hidden=false;first=true;
-$('views').innerHTML=views.map(view).join('');document.querySelector('nav [data-t=photo]').hidden=!views.length;$('stops').innerHTML=stops.map(item).join('');$('extras').innerHTML=extras.map(item).join('');
-$('t-tips').innerHTML=tips(city.tips);$('pt').textContent='Оберіть зупинку або натисніть «Почати»';$('seek').value=0;
+try{const [c,m]=await Promise.all([load(id),json(dir(id)+'map.json')]);if(location.hash.slice(1)!==id)return;
+map=m;use(c)}
+catch{history.replaceState(null,'',location.pathname+location.search);await list();$('cities').insertAdjacentHTML('afterbegin',`<p class="err" style="grid-column:1/-1">${_('noCity')}</p>`);return}
+document.body.className='';$('home').hidden=$('gps').hidden=false;first=true;fill();
 tab('route');bigMap(!!P().done.length);resize();render();dlView();loadBlobs()}
+// ---------- Мова: написи сторінки, а у відкритому місті ще й тексти та голос. GPS, мапа і пройдене лишаються
+function words(){document.documentElement.lang=S.lang;document.title=_('title');
+for(const e of document.querySelectorAll('[data-i]'))e.textContent=_(e.dataset.i);
+for(const e of document.querySelectorAll('[data-a]'))e.setAttribute('aria-label',_(e.dataset.a));
+$('lang').textContent=_('other');$('lang').lang=S.lang==='fr'?'uk':'fr';$('lang').setAttribute('aria-label',_('otherName'));
+$('gps').textContent=_(watch===null?'start':'stop')}
+let turn=0;
+async function setLang(l){const n=++turn;S.lang=l;save();words();
+if(location.search)history.replaceState(null,'',location.pathname+location.hash);
+if(!city){$('title').textContent=_('title');return homeView()}
+const id=city.id;let c;try{c=await load(id)}catch{return say(_('noCity'))}
+if(n!==turn||city?.id!==id)return;
+au.pause();cur=queue=null;hideAsk();blobs={};seen.clear();$('big').open&&$('big').close();say('');use(c);fill();bigMap(!document.body.classList.contains('look'));icons();dlView();loadBlobs()}
+$('lang').onclick=()=>setLang(S.lang==='fr'?'uk':'fr');
 $('home').onclick=()=>{location.hash=''};addEventListener('hashchange',show);
-rt();colors();
+words();rt();colors();
 if(site)navigator.serviceWorker.register('sw.js').catch(()=>{});
 json('cities/index.json').then(l=>index=l).catch(()=>{}).then(show);
 }
