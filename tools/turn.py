@@ -9,3 +9,5 @@ def turn():
     with open(K/'commons.lock','w') as f:
         fcntl.flock(f,fcntl.LOCK_EX)
         yield
+# Правила Wikimedia для роботів вимагають контакт. Власник дозволив вказувати адресу сайту, і нічого більше.
+UA='audioguide-build/1.0 (https://michel1ts.github.io/carcassonne-guide/)'

@@ -4,14 +4,14 @@
 Результат: .work/find.jpg (номери на фото) і .work/find.json; --out міняє назву, щоб шукати для кількох міст одночасно. Commons обмежує частоту, тому працюємо повільно."""
 import sys,re,html,json,time,io,subprocess,pathlib,urllib.parse
 from PIL import Image,ImageDraw
-from turn import turn
+from turn import turn,UA
 R=pathlib.Path(__file__).resolve().parent.parent;K=R/'.work';K.mkdir(exist_ok=True)
 a=sys.argv[1:];mx=24;name='find'
 if '--out' in a:i=a.index('--out');name=a[i+1];del a[i:i+2]
 if '--max' in a:i=a.index('--max');mx=int(a[i+1]);del a[i:i+2]
 def get(u):
     for k in range(3):
-        with turn():b,_,c=subprocess.run(['curl','-sL','-m','25','-A','audioguide-build/1.0','-w','\n%{http_code}',u],capture_output=True).stdout.rpartition(b'\n')
+        with turn():b,_,c=subprocess.run(['curl','-sL','-m','25','-A',UA,'-w','\n%{http_code}',u],capture_output=True).stdout.rpartition(b'\n')
         if c==b'200':return b
         time.sleep(8)
     print('не вдалося',c.decode(),u,file=sys.stderr);return b''
