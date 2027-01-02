@@ -75,7 +75,7 @@
   },
   {
    "f": "mikve-2.jpg",
-   "c": "Мікве зсередини",
+   "c": "Табличка біля входу до мікве",
    "a": "GFreihalter",
    "l": "CC BY-SA 4.0",
    "u": "https://commons.wikimedia.org/wiki/File:Montpellier_%2834%29_Mikv%C3%A9_998.jpg"
@@ -97,8 +97,31 @@
    "u": "https://commons.wikimedia.org/wiki/File:Montpellier_%2834%29_Place_de_la_Canourgue_074.jpg"
   }
  ],
- "cath": [],
- "jardin": [],
+ "cath": [
+  {
+   "f": "cath-1.jpg",
+   "c": "Собор усередині",
+   "a": "Wolfgang Staudt",
+   "l": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Montpellier_Cathedral_%282401755540%29.jpg"
+  },
+  {
+   "f": "cath-2.jpg",
+   "c": "Портал собору",
+   "a": "Chabe01",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Saint_Pierre_-_Montpellier_%28FR34%29_-_2021-07-12_-_5.jpg"
+  }
+ ],
+ "jardin": [
+  {
+   "f": "jardin-1.jpg",
+   "c": "Вежа Сосен із Ботанічного саду",
+   "a": "Hypercrate",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:La_Tour_des_Pins_vue_du_jardin_des_plantes_de_Montpellier.jpg"
+  }
+ ],
  "arc": [
   {
    "f": "arc-1.jpg",
@@ -117,6 +140,13 @@
    "u": "https://commons.wikimedia.org/wiki/File:235_Montpellier_L%27aqueduc_Saint-Cl%C3%A9ment_vu_depuis_la_promenade_du_Peyrou.JPG"
   },
   {
+   "f": "peyrou-2.jpg",
+   "c": "Людовік Чотирнадцятий, позаду водяний павільйон",
+   "a": "Ayush Jain",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Chateau_d%27eau%2C_Montpellier.JPG"
+  },
+  {
    "f": "peyrou-3.jpg",
    "c": "Статуя короля",
    "a": "Daniel Villafruela",
@@ -124,8 +154,31 @@
    "u": "https://commons.wikimedia.org/wiki/File:Montpellier-Peyrou-Statue_%C3%A9questre_de_Louis_XIV-2012_07_02.jpg"
   }
  ],
- "fabre": [],
- "comedie": [],
+ "fabre": [
+  {
+   "f": "fabre-2.jpg",
+   "c": "Музей Фабра з боку Еспланади",
+   "a": "Björn S.",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Fabre_-_panoramio.jpg"
+  }
+ ],
+ "comedie": [
+  {
+   "f": "comedie-1.jpg",
+   "c": "Оперний театр на площі Комеді",
+   "a": "Christophe.Finot",
+   "l": "CC BY-SA 2.5",
+   "u": "https://commons.wikimedia.org/wiki/File:Montpellier_-_Op%C3%A9ra_Com%C3%A9die.jpg"
+  },
+  {
+   "f": "comedie-2.jpg",
+   "c": "Фонтан Трьох грацій",
+   "a": "Antimuonium",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Fontaine_des_Trois_Gr%C3%A2ces%2C_Montpellier%2C_2025.jpg"
+  }
+ ],
  "v-arceaux": [
   {
    "f": "v-arceaux-1.jpg",
@@ -136,7 +189,23 @@
   }
  ],
  "v-terrasse": [],
- "v-foch": [],
+ "v-foch": [
+  {
+   "f": "v-foch-1.jpg",
+   "c": "Арка з боку міста",
+   "a": "Henk Monster",
+   "l": "CC BY 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_anno_1715_as_honour_of_King_Louis_XIV_from_the_cityside_-_panoramio.jpg"
+  }
+ ],
  "v-canourgue": [],
- "v-graces": []
+ "v-graces": [
+  {
+   "f": "v-graces-1.jpg",
+   "c": "Вечірня площа й освітлена опера",
+   "a": "Peter",
+   "l": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Comedie%2C_Montpellier_with_fountain_%2814080865470%29.jpg"
+  }
+ ]
 }

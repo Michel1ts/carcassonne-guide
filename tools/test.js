@@ -19,7 +19,7 @@ await g.click('#gps');await W(900);await g.click('[data-t=route]');ok('пору�
 await g.click('[data-t=set]');await g.click('#dl [data-get]');await W(3500);ok('завантажено',/Збережено/.test(await g.textContent('#dl')));
 await g.click('#lang');await W(900);ok('французька',/Carcassonne/.test(await g.textContent('#title'))&&/étapes sur 15/.test(await g.textContent('#plan')));
 ok('французькою без кирилиці',await ev(()=>{const n=[];for(const s of['#stops','#views','#extras','#t-tips','#t-set','nav','#next'])if(/[а-яіїєґ]/i.test(document.querySelector(s).innerHTML))n.push(s);return n.length===0}));
-await g.click('[data-t=route]');await g.click('#s-dame .play');await W(600);ok('французький голос',await ev(()=>{const a=document.getElementById('au');return !a.error&&a.duration>30}));
+await g.click('[data-t=route]');await g.click('#s-dame .play');ok('французький голос',await g.waitForFunction(()=>{const a=document.getElementById('au');return !a.error&&a.duration>30},null,{timeout:5000}).then(()=>true,()=>false));
 await g.click('#lang');await W(900);ok('назад українською',(await g.textContent('#title'))==='Каркассон');
 s.close();s.closeAllConnections();await g.reload();await W(1200);await g.click('[data-t=photo]');await W(600);ok('офлайн фото',await ev(()=>{const i=document.querySelector('#views img');return i&&i.naturalWidth>0}));
 await b.close();process.exit()})().catch(e=>{console.log(e.message);process.exit(1)})
