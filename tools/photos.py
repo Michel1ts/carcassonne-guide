@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Фото з Wikimedia Commons: src/<id>.photos.json -> cities/<id>/photos/*.jpg і cities/<id>/photos.json
-Запуск: python3 tools/photos.py <id> [тека-з-уже-завантаженими]
+Запуск: python3 tools/photos.py <id> [тека-з-уже-завантаженими] [--have]     --have: нічого не завантажувати, зібрати лише готові
 У src/<id>.photos.json для кожної зупинки: file (назва на Commons), c (підпис), a (автор), l (ліцензія), за потреби crop (частки: ліво, верх, право, низ).
 Автора й ліцензію беріть із картки файлу, не з низу сторінки."""
 import json,sys,re,time,io,hashlib,subprocess,pathlib,urllib.parse
 from PIL import Image
 from turn import turn
-R=pathlib.Path(__file__).resolve().parent.parent;cid=sys.argv[1];old=pathlib.Path(sys.argv[2]) if len(sys.argv)>2 else None
+R=pathlib.Path(__file__).resolve().parent.parent;have='--have' in sys.argv;A=[a for a in sys.argv[1:] if a!='--have'];cid=A[0];old=pathlib.Path(A[1]) if len(A)>1 else None
 def fetch(name):
     """Пряма адреса мініатюри: один запит замість кількох переспрямувань. На 429 чекаємо дедалі довше й пробуємо ще."""
     n=name.replace(' ','_');h=hashlib.md5(n.encode()).hexdigest();q=urllib.parse.quote(n);B='https://upload.wikimedia.org/wikipedia/commons/'
@@ -25,6 +25,7 @@ for k,l in json.loads((R/'src'/f'{cid}.photos.json').read_text('utf-8')).items()
     for i,p in enumerate(l,1):
         f=f'{k}-{i}.jpg';q=urllib.parse.quote(p['file']);t=D/'photos'/f
         if not t.exists():
+            if have:print('ще немає',f);continue
             c=old and old/(re.sub(r'[^A-Za-z0-9]+','_',p['file'])[-90:]+'.jpg')
             if c and c.exists():b=c.read_bytes()
             else:

@@ -1,0 +1,742 @@
+{
+"id": "sete",
+"name": "Sète",
+"core": 14,
+"origin": [
+43.403,
+3.69
+],
+"stops": [
+{
+"id": "courte",
+"n": "La Pointe Courte",
+"fr": "La Pointe Courte",
+"lat": 43.4138,
+"lon": 3.6915,
+"r": 60,
+"m": 25,
+"tease": "Un village de pêcheurs dans la ville : des filets, des barques et une lagune à la place de la mer. On y a tourné le film qui, pour beaucoup, annonce la Nouvelle Vague.",
+"tip": "Des gens vivent ici, et il n'y a presque ni boutiques ni cafés. Restez discrets et ne photographiez pas les habitants de près sans leur accord.",
+"nxt": "Revenez au canal et suivez l'eau vers le centre, au sud. Le musée des arts modestes est à environ 20 minutes.",
+"t": "Bienvenue à Sète ! Nous commençons par le bord, là où la ville ressemble encore à un village. Devant vous, ce n'est pas la mer, mais une lagune : l'étang de Thau. La mer est de l'autre côté de la colline.\nCe bout de terre a été fait par les hommes. En dix-huit cent trente-neuf, le chemin de fer est arrivé, et le chantier a chassé les pêcheurs de leur rive. On a décidé de déverser dans l'eau la terre retirée. Cela a donné une pointe, où les expulsés ont monté des cabanes, étendu leurs filets et tiré leurs barques. Ainsi est née la Pointe Courte.\nLes gens d'ici s'appellent les Pointus. Ils pêchaient dans l'étang l'anguille et la daurade. Les pêcheurs de la mer, pour la plupart italiens, vivaient à l'autre bout de la ville. Longtemps, ces deux mondes se sont à peine remarqués.\nRegardez les noms des traverses : la traverse des Rameurs, la rue de la Pétanque. Il y a aussi une traverse Agnès Varda. Dans les années cinquante, c'était une jeune photographe qui ne connaissait presque rien au cinéma. Elle a pourtant écrit un scénario et tourné ici son premier film. Il y avait deux acteurs, dont Philippe Noiret, et les pêcheurs jouaient les autres rôles. Alain Resnais a fait le montage. Le film s'appelle simplement La Pointe Courte. Il a été montré à Cannes en dix-neuf cent cinquante-cinq, quelques années avant la fameuse Nouvelle Vague.\nVarda disait elle-même qu'elle n'avait pas vu de grands films, et que cela lui avait permis d'être naïve et culottée. Un bon conseil pour n'importe quel métier.\nAllez jusqu'à l'eau. Des filets, des barques, le silence. Ensuite, nous irons en ville, et elle deviendra de plus en plus bruyante.",
+"photos": [
+{
+"f": "courte-1.jpg",
+"c": "Des barques de pêche à la Pointe Courte",
+"a": "Christian Ferrer",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:La_Pointe-Courte%2C_S%C3%A8te_cf01.jpg"
+},
+{
+"f": "courte-2.jpg",
+"c": "La plaque en l'honneur d'Agnès Varda",
+"a": "Fagairolles 34",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Pointe-Courte_Agnes_Varda.JPG"
+},
+{
+"f": "courte-3.jpg",
+"c": "Des filets et du matériel de pêche sur le quai",
+"a": "Jorge Franganillo",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_La_Pointe_Courte_%2852949841138%29.jpg"
+}
+],
+"dur": 124
+},
+{
+"id": "miam",
+"n": "Le musée des arts modestes (MIAM)",
+"fr": "MIAM",
+"lat": 43.40607,
+"lon": 3.69619,
+"r": 30,
+"m": 45,
+"tease": "Un musée de jouets, de porte-clés et de babioles qu'on jette d'habitude. Deux artistes l'ont imaginé dans un ancien chai.",
+"tip": "Ouvert 9h30-12h et 14h-18h, sauf le lundi. Venez avant 11h15, sinon vous tomberez sur la pause de midi. Fermé le 1er janvier.",
+"nxt": "Passez sur l'autre rive du canal. Cherchez une haute tour qui ressemble à un minaret.",
+"price": "5,60 € ; gratuit le premier dimanche du mois, le 3 janvier",
+"t": "Le nom de ce musée se lit comme un cri de gourmandise. Miam. C'est ce que disent les enfants quand c'est bon. Le nom complet est plus sérieux : Musée international des arts modestes.\nQu'est-ce que l'art modeste ? Des figurines d'œufs en chocolat. Des petits soldats en plastique. Des porte-clés publicitaires, des souvenirs, des autocollants. Tout ce dont on a un peu honte, mais qu'on n'arrive pas à jeter. Le musée a été ouvert en l'an deux mille par deux artistes, Hervé Di Rosa et Bernard Belluc. Belluc a disposé ses trouvailles dans de grandes vitrines, comme de petites scènes de théâtre. Vous y croiserez peut-être un jouet de votre enfance.\nDi Rosa a grandi à Sète. Au début des années quatre-vingt, avec Robert Combas et d'autres jeunes artistes, il s'est mis à peindre vif et brut, comme dans la bande dessinée. Ce mouvement s'est appelé la Figuration libre. Pour une ville portuaire où l'on peint autant sur les murs que dans les ateliers, c'est très naturel.\nRegardez aussi le bâtiment. C'est un ancien chai. Au dix-neuvième siècle, Sète s'est enrichie grâce au vin : il arrivait par les canaux et repartait par la mer. L'architecte Patrick Bouchain a laissé l'entrepôt rester un entrepôt, sans en faire un palais.\nEt dans la cour, il y a un jardin où l'on soigne les mauvaises herbes. Vraiment. L'artiste Liliana Motta l'a composé avec des plantes que tout le monde arrache. L'idée est la même que dans les vitrines : regardez bien ce devant quoi vous passez toujours.",
+"photos": [
+{
+"f": "miam-1.jpg",
+"c": "La façade du musée des arts modestes",
+"a": "Demeester",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:MIAM.0.jpg"
+}
+],
+"dur": 114
+},
+{
+"id": "palais",
+"n": "Le palais consulaire",
+"fr": "Palais consulaire",
+"lat": 43.40661,
+"lon": 3.69734,
+"r": 35,
+"m": 5,
+"tease": "Une chambre de commerce avec une tour en forme de minaret. Son architecte a aussi dessiné des entrées du métro parisien.",
+"tip": "À voir de l'extérieur. Repérez les portes en fer forgé et la tour de l'horloge à l'angle.",
+"nxt": "Suivez le canal vers le sud, jusqu'au pont. C'est là que commence le Cadre royal.",
+"t": "Levez la tête. La tour d'angle, avec son horloge, ressemble beaucoup à un minaret. Mais ce n'est ni une mosquée ni le caprice d'un riche. C'est l'ancienne chambre de commerce, qu'on appelle ici le palais consulaire.\nPourquoi un minaret ? Parce que Sète regardait de l'autre côté de la mer. Des bateaux partaient d'ici vers l'Algérie et la Tunisie, et en rapportaient du vin et des marchandises. La tour semble dire à chaque capitaine : nous sommes partenaires depuis longtemps. C'est du moins l'explication des historiens de l'architecture.\nLe concours fut lancé dès dix-neuf cent treize. L'architecte parisien Adolphe Dervaux le remporta. Si vous connaissez Paris, vous avez peut-être vu son travail : il a dessiné des entrées de stations de métro. Puis la Première Guerre mondiale éclata, et le chantier fut repoussé. Le palais ne fut terminé qu'à la fin des années vingt, désormais en style Art déco. Des lignes droites, une grille en fer forgé sur les portes, des vitraux et des peintures à l'intérieur.\nLa chambre de commerce est partie en deux mille treize. Et l'État n'a classé le bâtiment parmi les monuments que tout récemment, en deux mille vingt et un.\nRegardez maintenant autour de vous. Les hautes façades à balcons, le long de l'eau, datent surtout des années dix-huit cent soixante à dix-neuf cent vingt. À cette époque, le port vivait du commerce du vin et s'enrichissait. Ici, l'argent sentait le vin, le sel et un peu le poisson.",
+"photos": [
+{
+"f": "palais-1.jpg",
+"c": "Le palais consulaire",
+"a": "Vanbasten 23",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Palais_consulaire_de_S%C3%A8te%2C_France.jpg"
+},
+{
+"f": "palais-2.jpg",
+"c": "Le palais consulaire côté canal",
+"a": "GFreihalter",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_%2834%29_Palais_consulaire_de_S%C3%A8te_264.jpg"
+}
+],
+"dur": 109
+},
+{
+"id": "royal",
+"n": "Le Cadre royal",
+"fr": "Cadre Royal",
+"lat": 43.4031,
+"lon": 3.6972,
+"r": 70,
+"m": 15,
+"tease": "Le canal principal de la ville. L'été, les jouteurs s'y affrontent : debout au bout de la barque, ils se font tomber à coups de lance.",
+"tip": "La plus belle vue sur le canal est depuis le pont de la Savonnerie. C'est aussi là qu'il faut photographier au crépuscule.",
+"nxt": "Passez sur la rive ouest et entrez dans les ruelles. Les Halles sont à trois minutes.",
+"t": "Vous êtes au bord du canal Royal. Il relie l'étang à la mer et porte toute la ville. La partie comprise entre deux ponts, la Civette et la Savonnerie, s'appelle le Cadre royal. Et c'est une véritable arène.\nImaginez la fin du mois d'août. Sur les quais, des tribunes pour trois mille spectateurs. Deux longues barques avancent l'une vers l'autre, une rouge et une bleue. Dans chacune, des rameurs, mais aussi un hautbois et un tambour. À l'arrière s'élève une longue échelle, et tout au bout, à environ deux mètres au-dessus de l'eau, se tient un homme en blanc. Dans une main, un pavois de bois de près de huit kilos, dans l'autre, une lance de presque trois mètres. Les barques se croisent, les lances frappent les pavois, et quelqu'un vole dans le canal. Celui qui reste debout a gagné.\nOn joute ainsi depuis le vingt-neuf juillet seize cent soixante-six. Ce jour-là, on fonda le port, et la ville avec lui, et on fêta l'événement par un tournoi sur l'eau. Le grand tournoi, celui de la Saint-Louis, se compte depuis dix-sept cent quarante-trois. En deux mille vingt-six, c'était le deux cent quatre-vingt-deuxième.\nPour le visiteur, c'est un spectacle. Pour les gens d'ici, c'est une question d'honneur. On connaît les noms des champions comme ailleurs ceux des footballeurs.\nEt le canal est bien vivant. La ville compte quatorze ponts, dont cinq mobiles. Quand un bateau haut passe, le pont se lève ou pivote, et les voitures attendent. Inutile de discuter : ici, le bateau a la priorité depuis Louis Quatorze.",
+"photos": [
+{
+"f": "royal-1.jpg",
+"c": "Les joutes sur le canal Royal",
+"a": "Jorge Franganillo",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_water_jousting_joute_nautique_%2852222049980%29.jpg"
+},
+{
+"f": "royal-2.jpg",
+"c": "Le canal Royal au crépuscule",
+"a": "Jorge Franganillo",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_Canal_Royal_%2852949841153%29.jpg"
+},
+{
+"f": "royal-3.jpg",
+"c": "Le canal Royal de jour",
+"a": "GFreihalter",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_%2834%29_Canal_Royal_263.jpg"
+}
+],
+"dur": 114
+},
+{
+"id": "halles",
+"n": "Les Halles",
+"fr": "Les Halles",
+"lat": 43.40226,
+"lon": 3.695,
+"r": 35,
+"m": 40,
+"tease": "Le ventre de la ville : des huîtres, du poulpe et la tielle, une tourte relevée qu'on avait autrefois honte de manger en public. On déjeune ici.",
+"tip": "Venez avant 13h. Une source dit « jusqu'à 14h », une autre « jusqu'à 15h ». Nous n'avons pas pu savoir si les Halles ouvrent le 1er janvier. Le mercredi, grand marché tout autour.",
+"nxt": "Des Halles à la place Léon-Blum, il y a deux minutes. Cherchez le poulpe.",
+"price": "Entrée libre ; une tielle, environ 4 €",
+"t": "Entrez et respirez. Les Halles ont ouvert en dix-huit cent quatre-vingt-dix et ont été largement rénovées en deux mille onze. Il y a plusieurs dizaines d'étals, et les plus importants vendent du poisson.\nGoûtez deux choses. La première : les huîtres de l'étang de Thau. On les élève à quelques kilomètres d'ici, près de Bouzigues. La coutume est simple : avant le déjeuner, on se met au comptoir, avec des huîtres et un verre de blanc.\nLa seconde est plus importante. Une tourte ronde et orange, au bord cannelé. C'est la tielle. Dedans, du poulpe dans une sauce tomate relevée. Des pêcheurs de Gaète, en Italie, l'ont apportée à la fin du dix-neuvième siècle. Son nom vient du moule en terre cuite où on la faisait cuire.\nLongtemps, la tielle fut un plat de pauvres. La mère la donnait à l'enfant pour l'école, et l'enfant se cachait pour la manger. Les autres avaient des croissants, et elle sentait le poulpe. C'est en tout cas ce que racontent les anciens.\nUne femme a tout changé. On la connaissait sous le nom d'Adrienne Virducci. Elle n'était pas italienne, elle avait épousé un docker calabrais et appris à cuisiner dans sa belle-famille. En dix-neuf cent trente-sept, pour gagner un peu d'argent, elle se mit à faire des tielles pour les vendre. D'abord chez elle, puis dans le four du boulanger voisin. Avant elle, personne n'en vendait.\nAujourd'hui, le plat dont on avait honte est l'emblème de la ville. Mangez-la tiède, avec les doigts. Et prenez tout de suite deux serviettes.",
+"photos": [
+{
+"f": "halles-1.jpg",
+"c": "Des tielles, les tourtes locales au poulpe",
+"a": "Assassas77",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Tielle_s%C3%A9toise.jpg"
+},
+{
+"f": "halles-2.jpg",
+"c": "Un étal de tielles",
+"a": "TCY",
+"l": "CC BY 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Vente_de_tielles_%C3%A0_S%C3%A8te.jpg"
+},
+{
+"f": "halles-3.jpg",
+"c": "Jour de marché rue Gambetta",
+"a": "Jorge Franganillo",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_rue_Gambetta_%2852415103750%29.jpg"
+}
+],
+"dur": 116
+},
+{
+"id": "pouffre",
+"n": "La place du Pouffre",
+"fr": "Place Léon Blum, le Pouffre",
+"lat": 43.40135,
+"lon": 3.69599,
+"r": 30,
+"m": 10,
+"tease": "Devant la mairie des autres villes se dresse un héros ou un roi. Devant celle de Sète trône un poulpe.",
+"tip": "Décorations de Noël et manège jusqu'au 4 janvier. Marché aux fleurs le mercredi matin.",
+"nxt": "Montez par les ruelles vers le clocher surmonté d'une Vierge. Le Quartier Haut commence, la pente est un peu raide.",
+"t": "Devant une mairie, on met d'habitude un général, un roi ou au moins une Marianne. Sète a mis un poulpe. Ici, on dit le pouffre, et la place s'appelle aussi place du Pouffre. Ou simplement la Placette.\nLa fontaine est l'œuvre de l'artiste sétois Pierre Nocca. Le poulpe est assis en haut, et à côté, des dauphins crachent de l'eau. On l'a inaugurée en dix-neuf cent quatre-vingt-sept. Mais l'histoire est plus longue. Une première fontaine, déjà surnommée le Pouffre, fut installée ici dès dix-huit cent soixante-neuf. Cent ans plus tard, la ville manquait de place pour les voitures. On enleva la fontaine et on fit un parking. Vingt ans encore, et le maire estima qu'un parking devant la mairie ne réjouissait personne. Le poulpe revint.\nPourquoi lui ? D'abord, il est délicieux, vous le savez déjà. Ensuite, les Sétois se reconnaissent en lui. Le poulpe attrape tout ce qui passe et le fait sien. La ville a rassemblé les gens de la même façon : des pêcheurs du Languedoc, des Italiens de Gaète et de Cetara, des Catalans, des marins de partout.\nSur le blason de la ville, d'ailleurs, il n'y a pas un poulpe, mais une baleine. On a un jour rapproché le nom de la colline du mot latin cetus, la baleine. C'est sans doute une erreur, et le nom est bien plus ancien. Mais la baleine est restée.\nNous avons donc une ville avec une baleine sur son blason, un poulpe sur sa place et des dauphins dans sa fontaine. Pas un seul général. Je trouve cela honnête.",
+"photos": [
+{
+"f": "pouffre-1.jpg",
+"c": "La fontaine au poulpe",
+"a": "Houss 2020",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Fontain_de_poulpe.jpg"
+},
+{
+"f": "pouffre-2.jpg",
+"c": "Le marché aux fleurs sur la place",
+"a": "Jorge Franganillo",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_Place_du_Pouffre_%2852414146182%29.jpg"
+},
+{
+"f": "pouffre-3.jpg",
+"c": "Le marché aux fleurs sur la place",
+"a": "Jorge Franganillo",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_Place_du_Pouffre_%2852414146077%29.jpg"
+}
+],
+"dur": 113
+},
+{
+"id": "louis",
+"n": "L'église Saint-Louis",
+"fr": "Église décanale Saint-Louis",
+"lat": 43.3996,
+"lon": 3.69443,
+"r": 32,
+"m": 10,
+"tease": "La plus vieille église de la ville, avec une Vierge de sept mètres sur le clocher. Son bâtisseur s'est enfui avec l'argent.",
+"tip": "Nous n'avons pas trouvé les horaires. Si c'est fermé, l'essentiel se voit de l'extérieur.",
+"nxt": "Continuez vers le sud dans le Quartier Haut, jusqu'à la place de l'Hospitalet. Cinq à sept minutes.",
+"t": "Voici la plus ancienne église de Sète. Regardez en haut : sur le clocher se dresse une Vierge de sept mètres. On l'appelle Regina Maris, la reine de la mer. Elle était autrefois dorée. On a installé la statue en dix-huit cent soixante-neuf, pour qu'elle soit visible depuis l'eau.\nEt maintenant, un roman policier. En dix-sept cent, la ville se lança dans la construction d'une grande église. L'architecte du roi, Augustin-Charles d'Aviler, dessina les plans. Un certain Perrin, de Béziers, remporta le marché. Il proposait le prix le plus bas, trente-trois mille livres au lieu de cinquante. Cela vous rappelle quelque chose ?\nLa suite est un cas d'école. Perrin dépensa une partie de l'argent pour lui : il construisit un entrepôt à Sète et une maison pour sa famille. Un an plus tard, il disparut. L'église était inachevée, la caisse vide. Il fallut trouver un autre maître d'œuvre, et pour le payer, le roi autorisa la ville à lever pendant six ans une taxe sur le vin. Le document le dit en toutes lettres : à cause de la fuite du nommé Perrin.\nCe sont donc les buveurs qui ont terminé l'église. Elle fut consacrée en dix-sept cent trois, même si la voûte porte la date de dix-sept cent deux.\nNotez la direction de la façade. Les églises sont en général orientées vers l'est. Celle-ci regarde la mer. C'était écrit dans l'ordre de construction lui-même : le portail tourné vers la mer.\nSous le sol des chapelles latérales reposent des centaines d'habitants du dix-huitième siècle. Les premières générations d'une ville qui n'avait pas encore cent ans.",
+"photos": [
+{
+"f": "louis-1.jpg",
+"c": "Le clocher de Saint-Louis et sa Vierge",
+"a": "Raimond Spekking",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Louis_de_S%C3%A8te-6050.jpg"
+},
+{
+"f": "louis-2.jpg",
+"c": "À l'intérieur de l'église",
+"a": "Christian Ferrer",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:%C3%89glise_d%C3%A9canale_Saint-Louis_de_S%C3%A8te%2C_H%C3%A9rault_02.jpg"
+},
+{
+"f": "louis-3.jpg",
+"c": "L'église au-dessus des toits du Quartier Haut",
+"a": "Christian Ferrer",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Louis_au_dessus_des_toits.jpg"
+}
+],
+"dur": 119
+},
+{
+"id": "mama",
+"n": "La place de l'Hospitalet et la Mamma",
+"fr": "Place de l'Hospitalet, la Mamma",
+"lat": 43.39714,
+"lon": 3.69511,
+"r": 30,
+"m": 10,
+"tease": "Le cœur du Quartier Haut, surnommé la petite Naples. Au milieu de la place, pas de sainte, mais une généreuse Mamma.",
+"tip": "Regardez les murs autour de vous : le quartier est plein de fresques. L'office de tourisme donne un plan du musée à ciel ouvert.",
+"nxt": "Descendez vers le quai, jusqu'au port de pêche. Cinq minutes.",
+"t": "Trouvez la sculpture d'une femme aux formes très généreuses. C'est la Mamma. Elle est l'œuvre de Richard Di Rosa, le frère de cet Hervé qui a fondé le musée des arts modestes. Elle est là depuis dix-neuf cent quatre-vingt-douze. Une vraie mère italienne : elle nourrit, elle gronde, et elle nourrit encore.\nCe n'est pas un hasard si elle est italienne. Vous êtes dans le Quartier Haut, le plus ancien de la ville. Au début, ceux qui construisaient le port y vivaient. Puis, à partir du milieu du dix-neuvième siècle, arrivèrent des pêcheurs de Gaète, de Cetara, près d'Amalfi, et de Naples. Chez eux, l'anchois avait disparu, et ils l'ont suivi à travers la mer. D'abord les pères et les fils, puis des familles entières. Le quartier fut surnommé la petite Naples.\nOn les reçut mal. C'étaient des gens pauvres, souvent illettrés. Dans ces mêmes années, à quelques dizaines de kilomètres d'ici, à Aigues-Mortes, une foule tuait des ouvriers italiens. Il fallut des générations pour que les étrangers deviennent des gens d'ici. Aujourd'hui, les noms italiens sont courants chez les pêcheurs et les champions de joutes.\nRegardez maintenant les murs. Depuis deux mille huit, chaque printemps, des artistes de rue viennent peindre à même les maisons. Plus de soixante œuvres ont été réalisées, et une quarantaine sont encore visibles. Le soleil et le sel ont mangé les autres, et c'était prévu ainsi.\nEt sur cette place, on joue aux boules. Pendant la Saint-Louis, il y a même un tournoi de boules carrées. Elles roulent où elles veulent. Tout le monde a donc les mêmes chances, le maître comme sa belle-mère.",
+"photos": [
+{
+"f": "mama-1.jpg",
+"c": "La Grande Rue Haute sous une neige rare",
+"a": "Christian Ferrer",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Grande_Rue_Haute_et_rue_des_3_Journ%C3%A9es%2C_S%C3%A8te.jpg"
+},
+{
+"f": "mama-2.jpg",
+"c": "Le Quartier Haut au-dessus du port",
+"a": "Christian Ferrer",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Quai_Aspirant_Herber%2C_S%C3%A8te_cf01.jpg"
+},
+{
+"f": "mama-3.jpg",
+"c": "Art urbain à Sète",
+"a": "Houss 2020",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Art_urbain_S%C3%A8te_France_01.jpg"
+}
+],
+"dur": 122
+},
+{
+"id": "criee",
+"n": "Le vieux port et la criée",
+"fr": "Vieux port, la Criée",
+"lat": 43.3977,
+"lon": 3.6969,
+"r": 50,
+"m": 10,
+"tease": "Les chalutiers partent à quatre heures du matin et rentrent l'après-midi. Les mouettes les suivent toujours.",
+"tip": "Les jours ouvrés, les chalutiers rentrent à partir de 15h environ. On n'entre pas à la criée sans visite guidée, mais le quai se voit bien.",
+"nxt": "Suivez le quai vers la mer, puis le môle vers le phare. Environ 15 minutes jusqu'au phare.",
+"t": "Vous êtes au vieux port. C'est un vrai port, pas une carte postale. Les grands bateaux le long du quai sont des chalutiers. Ils partent en mer vers quatre heures du matin et rentrent l'après-midi, à partir de trois heures environ. Si vous tombez au bon moment, vous entendrez d'abord les mouettes, et vous verrez ensuite le bateau.\nOn décharge le poisson dans un long bâtiment au bord de l'eau. C'est la criée. Autrefois, on criait vraiment les prix. Les enchères vont à l'envers de ce qu'on connaît : le prix ne monte pas, il descend. Le premier qui l'arrête emporte le lot. Pas question d'hésiter, sinon votre voisin prend votre poisson. Dans les années soixante, Sète a été l'une des premières en Europe à passer aux enchères électroniques, et l'on n'y crie donc plus.\nDerrière ces bateaux, il y a des familles. Beaucoup de noms sont venus d'Italie, par ce Quartier Haut d'où vous descendez. Le grand-père pêchait, le père pêchait, le fils pêche.\nMais tout n'est pas si romantique. La pêche en Méditerranée se réduit : les jours en mer sont limités, le carburant est cher, le poisson plus rare. Chacun de ces bateaux est à la fois une tradition et une dette à la banque. Je ne dis pas cela pour vous attrister, mais pour que le port ne soit pas seulement un décor.\nEn juillet, on fête ici saint Pierre, patron des pêcheurs. On emmène sa statue en mer et l'on jette des fleurs sur l'eau en mémoire de ceux qui ne sont pas revenus. En automne et en hiver, tout est plus simple. De la glace, des caisses, des cordages, des mouettes. Et un dîner très frais.",
+"photos": [
+{
+"f": "criee-1.jpg",
+"c": "Le port de pêche",
+"a": "Raimond Spekking",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Port_de_P%C3%AAche%2C_S%C3%A8te%2C_France-6058.jpg"
+},
+{
+"f": "criee-2.jpg",
+"c": "Des chalutiers à terre pendant des réparations",
+"a": "Christian Ferrer",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Trawlers_in_S%C3%A8te_cf01.jpg"
+}
+],
+"dur": 118
+},
+{
+"id": "phare",
+"n": "Le môle et le phare Saint-Louis",
+"fr": "Môle et phare Saint-Louis",
+"lat": 43.3967,
+"lon": 3.70172,
+"r": 70,
+"m": 35,
+"tease": "La ville a commencé par ce môle. La première pierre fut posée en 1666, et un vers de Valéry est gravé sur le phare.",
+"tip": "Le môle est toujours ouvert. Les 126 marches ne se montent qu'en saison : n'y comptez pas en hiver. Par fort vent de mer, n'allez pas sur le môle.",
+"nxt": "Revenez par le môle et longez la côte à droite du port, en montant, jusqu'au vieux fort.",
+"price": "Môle gratuit ; montée en saison 8 €",
+"t": "La ville de Sète n'a pas commencé par une place ni par une église, mais par un tas de pierres dans la mer. Vous êtes dessus.\nAu dix-septième siècle, Louis Quatorze faisait construire le canal du Midi pour relier l'Atlantique à la Méditerranée. Il fallait au canal une porte sur la mer. L'ingénieur de Clerville choisit cette colline rocheuse, où ne vivaient guère que quelques pêcheurs. Le vingt-neuf juillet seize cent soixante-six, un évêque bénit la première pierre du môle. C'est cette date qu'on tient pour l'anniversaire de la ville. Beaucoup de villes ignorent leur âge, Sète connaît le sien au jour près.\nLe môle mesure six cent cinquante mètres. On a taillé la pierre dans la colline, juste derrière vous. Pierre-Paul Riquet, le créateur du canal du Midi, y a travaillé aussi. Il mourut en seize cent quatre-vingt, sans avoir vu son canal ouvert.\nLe phare que vous voyez est plus jeune qu'il n'en a l'air. En août dix-neuf cent quarante-quatre, en se retirant, les troupes allemandes ont fait sauter le port, les quais et le phare. En quelques heures. Après la guerre, on l'a rebâti à l'identique, et il s'est rallumé à la fin des années quarante.\nSur la pierre sont gravés des mots de Paul Valéry, né ici. Il y est question d'un œil mobile, où les éclats du danger se mêlent au rire de l'eau et à la danse infidèle des vagues. En réalité, ce vers vient d'un poème sur la naissance de Vénus. Mais il va si bien au phare qu'on le croirait écrit pour lui.\nCherchez encore une plaque sur le môle, celle du navire Exodus. En juillet dix-neuf cent quarante-sept, il est parti d'ici avec quatre mille cinq cents personnes à bord. C'est une autre histoire, dans l'onglet Récits. Écoutez-la sur le chemin du retour.",
+"photos": [
+{
+"f": "phare-1.jpg",
+"c": "Le phare et des voiliers près du môle Saint-Louis",
+"a": "Christian Ferrer",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Phare_de_S%C3%A8te_%282%29.jpg"
+},
+{
+"f": "phare-2.jpg",
+"c": "Le phare sur le môle",
+"a": "Christian Ferrer",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:M%C3%B4le_Saint_Louis_Lighthouse_cf01.jpg"
+},
+{
+"f": "phare-3.jpg",
+"c": "La porte du phare",
+"a": "Christian Ferrer",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:M%C3%B4le_Saint_Louis_Lighthouse%2C_S%C3%A8te%2C_H%C3%A9rault_01.jpg"
+}
+],
+"dur": 126
+},
+{
+"id": "mer",
+"n": "Le théâtre de la Mer",
+"fr": "Théâtre de la Mer",
+"lat": 43.39373,
+"lon": 3.69269,
+"r": 45,
+"m": 10,
+"tease": "Un fort contre les Anglais devenu une scène à ciel ouvert. Derrière les artistes, rien que la mer.",
+"tip": "Le théâtre est fermé en hiver : regardez-le de l'extérieur et d'en haut. À côté, le musée de la Mer : 10h-18h, sauf le mardi, entrée libre.",
+"nxt": "Montez la route jusqu'au cimetière marin. Cinq à sept minutes de montée.",
+"t": "Au-dessous de vous, le fort Saint-Pierre, et dedans, un théâtre. C'est sans doute le plus bel usage qu'on puisse imaginer pour un ouvrage militaire.\nTout a commencé par une frayeur. Fin juillet dix-sept cent dix, les habitants se réveillèrent et virent à l'horizon la flotte anglaise. On s'enfuyait en barque par l'étang. Les Anglais prirent la ville, mais ne la gardèrent pas longtemps : quelques heures selon les uns, quelques jours selon les autres. Le duc de Noailles arriva avec ses troupes et les chassa.\nOn en tira la leçon, mais sans se presser. Le fort ne fut construit que dans les années dix-sept cent quarante. Sept plateformes pour les canons descendent en demi-cercle vers la mer. Retenez cette forme.\nIl y eut ensuite une caserne, une prison, un hôpital militaire. En dix-huit cent quarante-huit, on y a retenu des prisonniers algériens, dont Abd el-Kader lui-même, chef de la résistance aux Français. En quarante-quatre, les Allemands abîmèrent le fort, et il aurait pu être simplement rasé.\nMais le comédien Jean Deschamps vit dans la ruine un théâtre antique. Les plateformes des canons devinrent des gradins. Le théâtre ouvrit en dix-neuf cent soixante. Si vous êtes passés à Carcassonne, souvenez-vous : là-bas aussi, le théâtre de la forteresse porte son nom.\nOn raconte que Ben Harper a chanté un soir dos au public, parce qu'il voulait voir la lune sur l'eau. Et les soirs de concert, des Sétois s'approchent en bateau et écoutent depuis la mer, sans billet.\nUn dernier détail. Le propriétaire du fort est toujours l'hôpital de la ville. La commune le loue pour un euro symbolique.",
+"photos": [
+{
+"f": "mer-1.jpg",
+"c": "Le fort au-dessus des rochers, avec le théâtre",
+"a": "Christian Ferrer",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Th%C3%A9atre_de_la_Mer%2C_S%C3%A8te%2C_H%C3%A9rault_04.jpg"
+},
+{
+"f": "mer-2.jpg",
+"c": "Les murs du vieux fort",
+"a": "Christian Ferrer",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Th%C3%A9atre_de_la_Mer_%C3%A0_S%C3%A8te_02.jpg"
+},
+{
+"f": "mer-3.jpg",
+"c": "Tempête près du théâtre",
+"a": "Christian Ferrer",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Vagues_sur_le_Th%C3%A9%C3%A2tre_de_la_Mer_cf01.jpg"
+}
+],
+"dur": 124
+},
+{
+"id": "marin",
+"n": "Le cimetière marin",
+"fr": "Cimetière marin",
+"lat": 43.39484,
+"lon": 3.69122,
+"r": 45,
+"m": 25,
+"tease": "Des tombes blanches au-dessus d'une mer bleue. Paul Valéry a écrit un poème sur ce lieu, puis il y a été enterré.",
+"tip": "Ouvert 8h-18h, entrée libre. Parlez bas : c'est un cimetière en activité. Pour trouver Valéry, cherchez le nom GRASSI.",
+"nxt": "Le musée Paul-Valéry est juste au-dessus du cimetière, à quelques minutes de montée.",
+"t": "Placez-vous de façon à voir à la fois les tombes et la mer. Cette histoire ne demande rien de plus.\nLe cimetière fut ouvert vers seize cent quatre-vingt pour les ouvriers morts sur le chantier du môle. Plus tard, on y enterra des armateurs et des négociants, et des chapelles de pierre sculptée apparurent. Les gens d'ici l'ont surnommé le cimetière des riches.\nEn dix-huit cent soixante et onze, Paul Valéry naît à Sète. Son père était corse et travaillait à la douane, la famille de sa mère venait de Gênes. Le garçon grandit entre le port et cette colline, puis il partit et devint un poète célèbre à Paris. En dix-neuf cent vingt, il publia Le Cimetière marin. Le poème commence ainsi : ce toit tranquille, où marchent des colombes. Le toit, c'est la mer, et les colombes, ce sont les voiles blanches. Regardez en bas, et tout devient clair.\nIl y a là un vers que presque tout le monde connaît en France : la mer, la mer, toujours recommencée. Et vers la fin, après une longue méditation sur la mort, un autre : le vent se lève, il faut tenter de vivre.\nValéry mourut à Paris en juillet quarante-cinq. De Gaulle lui fit des obsèques nationales, et le poète fut enterré ici, dans le caveau familial. Cherchez-y le nom de sa mère : Grassi. Quelques jours plus tard, la ville donna officiellement au cimetière le nom du poème. Un cas rare, où un poème a donné son nom à un lieu, et non l'inverse.\nIci repose aussi Jean Vilar, fils d'un mercier de Sète, qui inventa le festival de théâtre d'Avignon.\nGeorges Brassens, lui, n'est pas ici. Il est dans l'autre cimetière, celui des pauvres. Et il le prenait avec humour.",
+"photos": [
+{
+"f": "marin-1.jpg",
+"c": "Le cimetière marin",
+"a": "Christian Ferrer",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Cimeti%C3%A8re_marin%2C_S%C3%A8te%2C_H%C3%A9rault_01.jpg"
+},
+{
+"f": "marin-2.jpg",
+"c": "Une tombe avec un ange",
+"a": "Daniel CULSAN",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Cimeti%C3%A8re_marin_de_S%C3%A8te.jpg"
+},
+{
+"f": "marin-3.jpg",
+"c": "La tombe de Jean Vilar",
+"a": "ΛΦΠ",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Tombe_de_Jean_Vilar.JPG"
+}
+],
+"dur": 122
+},
+{
+"id": "valery",
+"n": "Le musée Paul-Valéry",
+"fr": "Musée Paul Valéry",
+"lat": 43.39538,
+"lon": 3.69066,
+"r": 35,
+"m": 60,
+"tease": "Du béton et du verre au-dessus de la mer, le manuscrit du célèbre poème et des tableaux du port que vous venez de longer.",
+"tip": "Ouvert 10h-18h, sauf le lundi et le 1er janvier. En ce moment, une exposition de dessins de Chourouk Hriech.",
+"nxt": "L'arrêt Musée Paul Valéry du bus n° 5 est tout près. Montez vers Notre-Dame Souveraine du Monde, jusqu'à La Croix Saint-Clair, 4 minutes. Pour le coucher du soleil, prenez celui de 16h15 en semaine et le samedi, de 17h05 le dimanche.",
+"price": "6,20 € ; gratuit le premier dimanche du mois, le 3 janvier",
+"t": "Après les tombes blanches, ce bâtiment peut sembler sévère. Du béton, du verre, des lignes droites. Guy Guillaume l'a dessiné, et le musée a ouvert en dix-neuf cent soixante-dix. L'architecte aimait visiblement Le Corbusier. Mais entrez et regardez par la grande baie. Ici, la mer fait aussi partie de la collection.\nCherchez trois choses dans le musée.\nLa première : la salle Paul Valéry. On y conserve ses manuscrits, dont celui du Cimetière marin. Pendant plus d'un demi-siècle, Valéry s'est levé avant l'aube pour noter ses pensées dans des cahiers. Après cela, disait-il, on peut se permettre d'être bête le reste de la journée. Il dessinait aussi, et plutôt bien : cherchez son autoportrait.\nLa deuxième : les tableaux du port. Robert Mols, par exemple, à la fin du dix-neuvième siècle. Sur ses toiles, le même canal et les mêmes quais, mais des voiliers chargés de vin à la place des yachts. Il y a aussi une mer de Gustave Courbet, calme, presque vide.\nLa troisième : les jouteurs. Des lances, des pavois, des costumes, de vieux tableaux de tournois. On voit bien ici que la tenue blanche et le canotier ne sont pas un costume pour touristes. Cette tenue a plus de cent ans.\nEt puis les rebelles du pays, Combas et Di Rosa. Après eux, les classiques ont l'air un peu endormis.\nTous les tableaux ne sont pas exposés en permanence, le musée change son accrochage. Si vous ne trouvez pas l'un d'eux, demandez au personnel.\nEt surveillez l'heure. Le coucher du soleil se regarde du sommet, et le bus n'y va qu'une fois par heure.",
+"photos": [
+{
+"f": "valery-1.jpg",
+"c": "Une salle du musée pendant une exposition",
+"a": "Aviwater",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Exposition_au_mus%C3%A9e_Paul_Val%C3%A9ry_%C3%A0_S%C3%A8te.jpg"
+},
+{
+"f": "valery-2.jpg",
+"c": "Albert Marquet, « Voiliers à Sète », 1924",
+"a": "Albert Marquet",
+"l": "Public domain",
+"u": "https://commons.wikimedia.org/wiki/File:Albert_Marquet%2C_1924_-_Voiliers_%C3%A0_S%C3%A8te.jpg"
+}
+],
+"dur": 121
+},
+{
+"id": "clair",
+"n": "Le mont Saint-Clair",
+"fr": "Mont Saint-Clair, Notre-Dame de la Salette",
+"lat": 43.4022,
+"lon": 3.6848,
+"r": 60,
+"m": 45,
+"tease": "Le point le plus haut : la mer d'un côté, l'étang de l'autre, la ville au milieu. C'est d'ici qu'on regarde le coucher du soleil.",
+"tip": "Fin décembre, le soleil se couche vers 17h17-17h21. Chapelle ouverte d'environ 7h30 à 18h30, entrée libre. Il y a du vent là-haut.",
+"nxt": "Le bus n° 5 vers Passage le Dauphin vous ramène au centre. Le 31 décembre, le dernier part plus tôt que d'habitude : voyez l'onglet Infos.",
+"t": "Vous êtes à cent soixante-quinze mètres. Pour une montagne, c'est risible, mais d'ici on voit tout. D'un côté, la Méditerranée. De l'autre, l'étang de Thau, et dessus, des rectangles sombres, réguliers comme des plates-bandes. C'est là que poussent les huîtres que vous avez mangées aux Halles. Entre la mer et l'étang, une mince bande de sable s'étire jusqu'à Agde. Par temps très clair, on aperçoit les Pyrénées à l'horizon.\nC'était autrefois une île. Puis la mer a accumulé un cordon de sable et attaché la colline au rivage. C'est pourquoi on appelle Sète l'île singulière, une expression attribuée à Paul Valéry. On dit aussi que cette colline est un volcan éteint. Non. C'est un simple calcaire, et le volcan est plus loin, à Agde.\nLa chapelle voisine s'appelle Notre-Dame de la Salette. Avant elle, il y avait ici un petit fort. Le cardinal de Richelieu le fit démolir, et un ermite, Hilarion, s'installa dans les ruines. Au dix-neuvième siècle, l'ermitage devint une chapelle. Entrez, si c'est ouvert. Les murs ont été entièrement peints dans les années cinquante du vingtième siècle, et les familles de pêcheurs y ont laissé des plaques de remerciement pour ceux qui sont revenus de la mer. La chapelle est en restauration depuis quelque temps, une partie peut donc être fermée.\nLa grande croix dehors s'illumine la nuit. Les marins la voient de loin.\nRetrouvez maintenant votre parcours du jour. La Pointe Courte au bord de l'étang. Le canal. Le clocher et sa Vierge. Le môle et le phare. Toute la ville tient dans un seul regard.\nRestez jusqu'au crépuscule. Le soleil descend derrière l'étang, et en bas, les canaux s'allument un à un. Merci d'avoir passé cette journée avec moi.",
+"photos": [
+{
+"f": "clair-1.jpg",
+"c": "La croix et la chapelle au sommet",
+"a": "Christian Ferrer",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Croix_du_Mont_Saint-Clair%2C_S%C3%A8te%2C_H%C3%A9rault.jpg"
+},
+{
+"f": "clair-2.jpg",
+"c": "La chapelle peinte Notre-Dame de la Salette",
+"a": "Daniel VILLAFRUELA",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te-Chapelle_Notre_Dame_de_la_Salette-Int%C3%A9rieur-20150605.jpg"
+},
+{
+"f": "clair-3.jpg",
+"c": "Le phare du mont Saint-Clair",
+"a": "Christian Ferrer",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Phare_du_Mont-Saint-Clair%2C_S%C3%A8te%2C_H%C3%A9rault_02.jpg"
+}
+],
+"dur": 130
+},
+{
+"id": "brassens",
+"n": "Georges Brassens : le musée et le cimetière",
+"fr": "Espace Georges Brassens, cimetière Le Py",
+"lat": 43.40592,
+"lon": 3.66485,
+"r": 60,
+"m": 80,
+"tease": "Un musée où Brassens vous guide lui-même, de sa voix, dans le casque. Et de l'autre côté de la route, sa tombe toute simple.",
+"tip": "C'est un trajet à part : trop loin à pied du centre. Bus n° 3, arrêt Espace Georges Brassens. Ouvert 10h-18h, caisse jusqu'à 17h ; fermé le lundi et le 1er janvier.",
+"nxt": "Pour revenir au centre, reprenez le bus n° 3 vers la gare.",
+"price": "Musée 6 € ; cimetière gratuit",
+"t": "Pour les Français, Georges Brassens est un poète qu'on chante à table. Une moustache, une pipe, une guitare et des textes qu'on a d'abord interdits, puis étudiés à l'école.\nIl est né à Sète en dix-neuf cent vingt et un. Son père était maçon et ne croyait pas en Dieu. Sa mère était très pieuse, sa famille venait du sud de l'Italie. Ils avaient une chose en commun : à la maison, tout le monde chantait.\nGeorges était mauvais élève. Puis arriva un nouveau professeur de français, Alphonse Bonnafé, surnommé le Boxeur. Nous étions des brutes, et nous nous sommes mis à aimer les poètes, se souvenait Brassens. Deux ans plus tard, il se fit prendre avec des amis pour des vols. Son père vint le chercher au commissariat et ne lui fit pas un reproche. Il en a tiré une chanson, Les Quatre Bacheliers. Après le scandale, Georges partit pour Paris.\nAu musée, on met un casque, et c'est lui qui vous conduit, de sa propre voix. Laissez-vous faire : la musique et les vieux enregistrements suffisent.\nTraversez ensuite la route jusqu'au cimetière Le Py. On l'appelle le cimetière des pauvres. En dix-neuf cent soixante-six, Brassens écrivit une longue chanson malicieuse où il demandait à être enterré sur la plage de Sète, entre le ciel et l'eau. Et il s'excusait auprès de Valéry : le maître est meilleur poète, mais mon cimetière sera plus marin que le sien.\nCela ne s'est pas fait. Il mourut fin octobre quatre-vingt-un, et fut enterré ici, dans le caveau familial, face à l'étang et non face à la mer. La tombe est modeste. À côté repose sa compagne, qu'il appelait Püppchen, petite poupée. Ils vécurent de longues années dans des maisons différentes et ne se marièrent pas. Il en a fait une chanson, où il demande de ne pas graver leurs noms au bas d'un parchemin.",
+"photos": [
+{
+"f": "brassens-1.jpg",
+"c": "Une barque près de l'Espace Brassens",
+"a": "Fagairolles 34",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_espace_Brassens_barque.JPG"
+},
+{
+"f": "brassens-2.jpg",
+"c": "La tombe de Brassens au cimetière Le Py",
+"a": "ΛΦΠ",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Tombe_de_Georges_Brassens.JPG"
+}
+],
+"dur": 136
+}
+],
+"views": [
+{
+"id": "v-savon",
+"n": "Le pont de la Savonnerie",
+"fr": "Pont de la Savonnerie",
+"lat": 43.40177,
+"lon": 3.6975,
+"see": "Le canal Royal, ses bateaux et ses façades colorées bien alignées. Le Sète des cartes postales.",
+"when": "Au crépuscule, vers 17h30-18h, quand l'eau est encore bleue et les fenêtres déjà allumées.",
+"how": "Entre les Halles et le port de pêche, au milieu du pont.",
+"photos": [
+{
+"f": "v-savon-1.jpg",
+"c": "Le canal au crépuscule",
+"a": "Christian Ferrer",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Canal_of_S%C3%A8te_at_dusk_cf01.jpg"
+},
+{
+"f": "v-savon-2.jpg",
+"c": "Le pont de la Savonnerie",
+"a": "GFreihalter",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_%2834%29_Pont_de_la_Savonnerie_272.jpg"
+}
+]
+},
+{
+"id": "v-cabanes",
+"n": "Des cabanes sur l'étang",
+"fr": "Étang de Thau, Pointe Courte",
+"lat": 43.41386,
+"lon": 3.6935,
+"see": "Des cabanes et des pontons de bois juste au-dessus de l'étang.",
+"when": "Le matin ou le soir, quand l'eau est calme. Pas de reflets quand il y a du vent.",
+"how": "Au bord est de la Pointe Courte, à cinq minutes de la traverse Varda.",
+"photos": [
+{
+"f": "v-cabanes-1.jpg",
+"c": "Les cabanes de la Pointe Courte sur l'étang",
+"a": "Christian Ferrer",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Quartier_de_la_Pointe_Courte%2C_S%C3%A8te_cf01.jpg"
+}
+]
+},
+{
+"id": "v-belv",
+"n": "Le belvédère Saint-Clair",
+"fr": "Belvédère Saint-Clair",
+"lat": 43.4019,
+"lon": 3.6853,
+"see": "Le port, le môle, les canaux et la mer sur une même photo.",
+"when": "En journée pour le port : le soleil est de côté. Après le coucher, les lumières s'allument en bas.",
+"how": "Près de la grande croix, à côté de l'arrêt La Croix Saint-Clair.",
+"photos": [
+{
+"f": "v-belv-1.jpg",
+"c": "Le port le soir, vu du mont",
+"a": "Christian Ferrer",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_from_Mount_Saint-Clair_at_evening_01.jpg"
+},
+{
+"f": "v-belv-2.jpg",
+"c": "La ville et les canaux vus du mont",
+"a": "Christian Ferrer",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:S%C3%A8te_from_Mount_Saint-Clair%2C_H%C3%A9rault_01.jpg"
+}
+]
+},
+{
+"id": "v-thau",
+"n": "L'étang vu du mont",
+"fr": "Vue sur l'étang de Thau",
+"lat": 43.4026,
+"lon": 3.6843,
+"see": "Les rectangles des parcs à huîtres, Balaruc et, par temps clair, les montagnes au loin.",
+"when": "Avant le coucher du soleil. En hiver, il descend au sud-ouest.",
+"how": "De l'autre côté de la chapelle, à deux minutes du belvédère.",
+"photos": [
+{
+"f": "v-thau-1.jpg",
+"c": "Balaruc et Bouzigues de l'autre côté de l'étang",
+"a": "Daniel VILLAFRUELA",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Balaruc_et_Bouzigues_vus_du_Mont_Saint_Clair-20150605.jpg"
+},
+{
+"f": "v-thau-2.jpg",
+"c": "L'étang de Thau vu du mont",
+"a": "Fagairolles 34",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Sete_vue_sur_etang.JPG"
+}
+]
+},
+{
+"id": "v-marin",
+"n": "Les tombes et la mer",
+"fr": "Cimetière marin",
+"lat": 43.3952,
+"lon": 3.6909,
+"see": "Des croix blanches et des chapelles, avec la bande bleue de la mer derrière.",
+"when": "En journée, tant que le soleil est haut. Le cimetière ferme à 18h.",
+"how": "Les allées hautes du cimetière marin.",
+"photos": [
+{
+"f": "v-marin-1.jpg",
+"c": "Le cimetière et la mer",
+"a": "Christian Ferrer",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Marine_Graveyard%2C_S%C3%A8te%2C_H%C3%A9rault.jpg"
+}
+]
+},
+{
+"id": "v-corniche",
+"n": "La Corniche",
+"fr": "La Corniche",
+"lat": 43.3921,
+"lon": 3.686,
+"see": "Des rochers, de petites criques et la mer ouverte, sans le port.",
+"when": "En fin de journée. Par grosse mer, ne descendez pas jusqu'à l'eau.",
+"how": "Depuis le théâtre de la Mer, longez la côte vers l'ouest, environ 10 à 15 minutes, non comptées dans la durée du parcours.",
+"photos": [
+{
+"f": "v-corniche-1.jpg",
+"c": "Les rochers et les criques de la Corniche",
+"a": "Fagairolles 34",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Sete_criques_Corniche.JPG"
+}
+]
+}
+],
+"extras": [
+{
+"id": "x-exodus",
+"n": "L'Exodus 1947",
+"fr": "L'Exodus 1947",
+"t": "Écoutez cette histoire près de la mer, en marchant sur le môle.\nJuillet dix-neuf cent quarante-sept. La guerre est finie depuis deux ans. Dans toute l'Europe, des Juifs qui ont survécu à la Shoah vivent dans des camps de personnes déplacées. Ils n'ont nulle part où retourner. Ils veulent aller en Palestine, mais la Grande-Bretagne l'administre et ne laisse entrer presque personne.\nDans le port de Sète attend un vieux vapeur fluvial américain. Il est prévu pour sept cents passagers. Le dix juillet, plus de quatre mille cinq cents personnes y embarquent. Parmi elles, plus de mille cinq cents enfants. Les papiers disent que le navire va en Colombie. Personne n'y croit.\nOn lui refuse l'autorisation de partir. Alors, dans la nuit, vers quatre heures, le navire s'en va seul, sans aide, dans le noir, en évitant de peu un haut-fond. En pleine mer, il reçoit un nouveau nom : Exodus, l'Exode.\nDes navires de guerre britanniques le suivirent tout le long. Près des côtes de Palestine, ils l'éperonnèrent et le prirent d'assaut. Trois personnes furent tuées, beaucoup furent blessées.\nPuis il se passa ce qui bouleversa le monde. On transféra les passagers sur trois bateaux et on les renvoya en France. La France leur offrit l'asile, mais presque tous refusèrent de descendre. Ils restèrent trois semaines dans les cales, en pleine chaleur d'août. Les Britanniques les emmenèrent alors à Hambourg. Des gens qui avaient survécu aux camps allemands furent ramenés derrière des barbelés, en Allemagne.\nLes journaux du monde entier en parlèrent. Les historiens débattent encore du poids de cette affaire dans la décision de l'ONU, en novembre de la même année. Mais elle a compté.\nLa plupart des passagers ont fini par arriver là où ils allaient. Et sur le môle de Sète, il y a une plaque. Ne passez pas sans la voir.",
+"dur": 140
+},
+{
+"id": "x-name",
+"n": "La ville qu'on écrivait mal",
+"fr": "De Cette à Sète",
+"t": "Une courte histoire sur un seul mot.\nJusqu'en dix-neuf cent vingt-huit, cette ville s'écrivait autrement. On prononçait pareil, Sète, mais sur le papier, on lisait C, E, deux T, E. Cette. Imaginez que votre ville s'appelle Cette. La ville de Cette. La gare de Cette. Je vais à Cette.\nLe nom de la colline est très ancien. Les géographes de l'Antiquité le citaient déjà. Les Grecs écrivaient Sêtion, les Romains Setius. Ensuite, on a écrit comme on entendait : avec un S, avec un C, avec un T ou avec deux. Au début du dix-huitième siècle, c'est la pire version qui s'est imposée.\nPendant la Révolution, le conseil municipal se rebella. En dix-sept cent quatre-vingt-treize, il décida : cette orthographe se confond avec un pronom, nous écrirons désormais comme tout le monde. Mais quelques années passèrent, la Révolution prit fin, et les fonctionnaires remirent tout comme avant.\nLa deuxième tentative ne réussit qu'au vingtième siècle. Le maire Honoré Euzet ressortit les vieux arguments de la Révolution et envoya sa demande à Paris. Le vingt janvier dix-neuf cent vingt-huit, le décret parut. La ville avait enfin son propre nom.\nTout le monde ne s'en réjouit pas. Georges Brassens, qui avait six ans, chanta plus tard que le changement de nom de sa ville natale fut son premier grand chagrin. Il plaisantait, bien sûr. Mais pas tout à fait.\nSi vous voyez au musée une vieille carte ou un tableau où la ville est écrite autrement, ce n'est donc pas une erreur. Ou plutôt si, mais une erreur officielle. Elle a duré environ deux cents ans.",
+"dur": 123
+},
+{
+"id": "x-war",
+"n": "La nuit où le port a disparu",
+"fr": "Sète, août 1944",
+"t": "En longeant les quais, on peut croire qu'ils sont là depuis le Roi-Soleil. En réalité, beaucoup de choses ont été construites ici deux fois.\nLes troupes allemandes sont entrées à Sète en novembre dix-neuf cent quarante-deux. La colline fut interdite aux habitants, et une grande partie de la population dut partir. Des fortifications de béton poussèrent sur les rivages, et l'on creusa des tunnels dans la colline. On s'attendait à voir les Alliés débarquer ici.\nLe vingt-cinq juin quarante-quatre arrivèrent des bombardiers américains. Leurs cibles étaient la voie ferrée et les raffineries voisines. Quarante-sept Sétois périrent. Beaucoup étaient cheminots, et certains faisaient partie de la Résistance. Cela arrive aussi : mourir sous les bombes de ceux qu'on attend.\nEn août, les Alliés débarquèrent en Provence, et la garnison reçut l'ordre de se retirer. Dans la nuit du dix-neuf au vingt août, on fit sauter le port. Les quais, les installations, le phare explosèrent l'un après l'autre. On entendait les détonations de l'autre côté de l'étang. La maison natale de Paul Valéry s'écroula elle aussi.\nAu matin, les Allemands étaient partis. Le vingt et un août, la foule se rassembla sous le balcon de la mairie pour faire la fête. On la fit au milieu des décombres, et des mines explosèrent encore longtemps dans le port.\nTout fut reconstruit étonnamment vite. Cinq ans plus tard, le port traitait déjà plus de marchandises qu'avant la guerre. On remonta le phare, tel qu'il était.\nC'est pourquoi Sète ne ressemble pas à un musée. Il n'y a pas de remparts médiévaux et presque rien d'intact. Il y a une ville habituée à recommencer. Cela a commencé par la mer, et cela continue par la mer.",
+"dur": 130
+},
+{
+"id": "x-lagune",
+"n": "L'étang qui nourrit la ville",
+"fr": "L'étang de Thau",
+"t": "Pendant un trajet ou une pause, laissez-moi vous parler de l'eau qui est de l'autre côté de la ville.\nL'étang de Thau est grand : environ sept mille cinq cents hectares. C'est le plus vaste plan d'eau de la région. Sa profondeur moyenne n'est que de cinq mètres, mais il y a un endroit étrange. Une source d'eau douce jaillit du fond, et le trou au-dessus d'elle descend à une trentaine de mètres.\nUne étroite bande de sable le sépare de la mer. Quelques passes laissent entrer l'eau salée, et l'une d'elles traverse Sète. Les canaux où vous vous promenez ne sont pas une décoration, ce sont les poumons de l'étang. Grâce à eux, l'eau ne stagne pas.\nC'est ici que poussent les huîtres. On les fixe à des cordes, qu'on plonge dans l'eau sous des cadres, les tables. Ce sont ces tables que l'on voit de la colline, comme des rectangles sombres. Dans l'océan, l'huître se retrouve à l'air deux fois par jour, à cause des grandes marées. En Méditerranée, il n'y a presque pas de marée : elle reste toujours dans l'eau, mange sans arrêt et grandit vite. Certains éleveurs sortent eux-mêmes les cordes de l'eau, pour que l'huître ne devienne pas paresseuse.\nÀ l'automne, la daurade quitte l'étang et retourne en mer. Elle n'a guère qu'un chemin, par les canaux de la ville. Des centaines de pêcheurs se retrouvent alors à la Pointe Courte, canne en main, épaule contre épaule. On peut attraper son dîner en pleine ville.\nEt de l'autre côté, près de Marseillan, le canal du Midi se jette dans l'étang. Un bateau parti de Toulouse traverse cette eau et rejoint la mer par Sète. C'est pour cela qu'on a bâti la ville. Elle n'est pas au bord de l'eau. Elle est le passage entre deux eaux.",
+"dur": 121
+}
+],
+"tips": [
+{
+"h": "Programme de la journée",
+"p": "La Pointe Courte à 9h30, le MIAM à 10h45, les Halles à 12h, le Quartier Haut à 13h, le môle à 14h, le cimetière à 15h, le musée Paul-Valéry à 15h20, le bus pour le mont à 16h15, coucher du soleil vers 17h20. C'est serré : si vous prenez du retard, écourtez le musée. Le dimanche, le bus part à 17h05, vous avez donc plus de temps. Gardez Brassens pour un autre jour, ou échangez-le contre le musée Paul-Valéry et le mont."
+},
+{
+"h": "Le 1er janvier",
+"p": "Un mauvais jour pour Sète. Les musées Paul-Valéry, Brassens, le MIAM et le centre d'art contemporain sont fermés. D'après l'opérateur, les bus ne circulent pas. Restent la promenade, le môle et le cimetière."
+},
+{
+"h": "Le bus pour le mont Saint-Clair",
+"p": "N° 5, depuis l'arrêt Passage le Dauphin au bord du canal. En semaine et le samedi, toutes les heures : du centre à 12h10, 13h10, 14h10, 15h10, 16h10, et 5 minutes plus tard au musée Paul-Valéry. Retour depuis La Croix Saint-Clair à 15h49, 16h49, 17h49, 18h49. Peu de bus le dimanche : montée depuis le musée à 14h40 et 17h05, descente à 15h09 et 17h34. Le 31 décembre, dernier départ du centre à 18h10, et du terminus Notre-Dame Souveraine du Monde à 18h40. Billet à 1,60 € auprès du conducteur, 1,30 € par carte. L'horaire trouvé est indiqué valable jusqu'au 28 juin 2026, nous n'en avons pas trouvé de plus récent : vérifiez.",
+"a": [
+"site des bus",
+"https://www.mobilite.agglopole.fr/fiches-horaires/"
+]
+},
+{
+"h": "Aller chez Brassens",
+"p": "Bus n° 3 depuis la gare ou Passage le Dauphin, jusqu'à l'arrêt Espace Georges Brassens. Environ 20 minutes depuis le centre. Toutes les 20 minutes en semaine, 30 le samedi, 40 le dimanche. Horaire valable jusqu'en juin 2026, à vérifier sur le même site."
+},
+{
+"h": "Musées et tarifs",
+"p": "Paul-Valéry 6,20 €, Brassens 6 €, MIAM 5,60 €. Les trois ensemble : 15 €. Fermés le lundi. Le 3 janvier, premier dimanche du mois, les musées Paul-Valéry et MIAM sont gratuits. Le centre d'art contemporain CRAC est toujours gratuit : 12h30-19h en semaine, 14h-19h le week-end, fermé le mardi et le 1er janvier."
+},
+{
+"h": "Fêtes 2026-2027",
+"p": "Illuminations de Noël et manège place Léon-Blum jusqu'au 4 janvier. Les principaux spectacles se sont terminés le 24 décembre. Le grand marché a lieu le mercredi 30 décembre, 7h30-13h. Aucun feu d'artifice n'est annoncé à Sète pour le Nouvel An. Nous n'avons pas pu confirmer si les bateaux-promenades circulent en hiver : demandez à l'office de tourisme, 60 Grand'Rue Mario Roustan.",
+"a": [
+"programme des fêtes",
+"https://www.archipel-thau.com/mon-sejour/agenda/les-feeries-de-noel-a-sete-sete-fr-6279356/"
+]
+},
+{
+"h": "Que manger",
+"p": "La tielle, une tourte au poulpe, environ 4 € la petite. La macaronade, des pâtes avec des roulés de viande à la sauce tomate. Les huîtres de Bouzigues. Les zézettes, des sablés au vin. Les Halles et les poissonneries ne travaillent que jusqu'au déjeuner."
+},
+{
+"h": "À emporter",
+"p": "De bonnes chaussures : ça monte dans le Quartier Haut et vers le cimetière. Un coupe-vent : il y a du vent sur le môle et sur le mont. Une batterie externe et des écouteurs, car le GPS et l'écran allumé vident vite la batterie."
+},
+{
+"h": "Sources",
+"p": "Office de tourisme Archipel de Thau, sites des musées Paul-Valéry, Brassens, MIAM et du CRAC, opérateur des bus, guide local Ici Sète, Wikipédia en français. Vérifié le 28 décembre 2026. Carte : contributeurs OpenStreetMap. Photos : Wikimedia Commons, auteurs indiqués sous chaque image. Voix de synthèse."
+}
+]
+}

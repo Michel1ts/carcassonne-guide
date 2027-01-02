@@ -4,7 +4,8 @@
 import json,sys,os,math,re,pathlib
 import pyarrow.fs as fs,pyarrow.dataset as ds,pyarrow.compute as pc
 from shapely import from_wkb
-from shapely.ops import transform
+from shapely.ops import transform,unary_union
+from shapely.geometry import box
 R=pathlib.Path(__file__).resolve().parent.parent;C=json.loads((R/'src'/f'{sys.argv[1]}.json').read_text('utf-8'))
 x0,y0,x1,y1=C['bbox'];O=C['origin'];kx=111320*math.cos(math.radians(O[0]));ky=110574;B='overturemaps-us-west-2/release/'
 S3=fs.S3FileSystem(anonymous=True,region='us-west-2',proxy_options=os.environ.get('HTTPS_PROXY') or None)
@@ -39,10 +40,13 @@ for x,g in L('base','infrastructure'):
         if x['n']:M['names'].insert(0,mid(g)+[x['n']])
     if x['c']=='toilets':M['names'].insert(0,mid(g)+['WC'])
     if x['c']=='parking' and x['n']:M['names'].append(mid(g)+['P '+x['n']])
+# Полігони води накладаються (порт і море), а застосунок заливає за парністю: об'єднуємо, інакше спільна частина зникає
+W=[];cut=box(x0-.01,y0-.01,x1+.01,y1+.01)
 for x,g in L('base','water'):
     if x['c']=='swimming_pool':continue
-    if 'Polygon' in g.geom_type:M['water']+=flat(loc(g,2))
+    if 'Polygon' in g.geom_type:W.append(g.buffer(0).intersection(cut))
     elif x['c'] in('canal','river'):M['river']+=flat(loc(g,2))
+if W:M['water']=flat(loc(unary_union(W),2))
 for x,g in L('base','land_use'):
     if x['c'] in('grass','park','garden','meadow','vineyard','cemetery') and 'Polygon' in g.geom_type:M['green']+=flat(loc(g,2))
 D=R/'cities'/C['id'];D.mkdir(parents=True,exist_ok=True);(D/'map.json').write_text(json.dumps(M,ensure_ascii=False,separators=(',',':')),encoding='utf-8',newline='\n')

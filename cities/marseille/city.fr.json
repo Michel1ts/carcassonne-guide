@@ -1,0 +1,391 @@
+{
+"id": "marseille",
+"name": "Marseille",
+"core": 15,
+"origin": [
+43.2945,
+5.367
+],
+"stops": [
+{
+"id": "gare",
+"n": "L'escalier de la gare Saint-Charles",
+"fr": "Escalier de la gare Saint-Charles",
+"lat": 43.3019,
+"lon": 5.3805,
+"r": 70,
+"m": 10,
+"tease": "Cent quatre marches, des lions, des statues et toute la ville en contrebas. Au loin, la Vierge dorée : on y monte aujourd'hui.",
+"tip": "La gare routière est dans le même ensemble, côté nord. Repérez votre quai dès l'arrivée : ce sera plus simple ce soir. Il y a une consigne à bagages dans la gare.",
+"nxt": "Descendez l'escalier et continuez tout droit par le boulevard d'Athènes, puis le boulevard Dugommier. Le marché de Noailles est à 12 minutes environ.",
+"t": "Bienvenue à Marseille ! Restez en haut des marches et regardez au loin. Sur la colline d'en face, au-dessus des toits, se dresse une église surmontée d'une statue. C'est Notre-Dame-de-la-Garde, la gardienne de la ville. Nous y monterons aujourd'hui.\nLa gare a été construite sur cette butte au milieu du dix-neuvième siècle. Pendant longtemps, les voyageurs en descendaient comme ils pouvaient. L'escalier monumental n'a été inauguré qu'en avril 1927, par le président Gaston Doumergue. Il compte cent quatre marches et sept paliers.\nMarseille était alors la grande porte de la France vers ses colonies, et l'escalier devait le montrer. En bas sont allongées deux femmes de pierre. L'une représente les colonies d'Asie, l'autre celles d'Afrique. On en était fier. Aujourd'hui, la ville en débat : faut-il les retirer, les expliquer, ou simplement raconter honnêtement ce qu'elles sont ? Pour l'instant, elles sont toujours là, et l'escalier est protégé au titre des monuments historiques depuis 2022.\nPassez entre elles et faites-vous votre avis. Ensuite, suivez la foule. À Marseille, tous les chemins finissent par descendre vers le port.",
+"photos": [
+{
+"f": "gare-1.jpg",
+"c": "L'escalier monumental de la gare",
+"a": "Robert Valette",
+"l": "GFDL / CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Escalier_de_la_gare_Marseille-Saint-Charles.JPG"
+},
+{
+"f": "gare-2.jpg",
+"c": "« Colonies d'Asie », au pied de l'escalier",
+"a": "Jefunky",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Colonies_d%27Asie%2C_statue_de_Louis_Botinelly_pour_l%27Escalier_monumental_de_la_gare_de_Marseille-Saint-Charles%2C_mai_2025.jpg"
+}
+],
+"dur": 89
+},
+{
+"id": "noailles",
+"n": "Le marché de Noailles",
+"fr": "Marché des Capucins, Noailles",
+"lat": 43.29637,
+"lon": 5.38012,
+"r": 40,
+"m": 15,
+"tease": "Épices, olives, menthe fraîche et dix langues à la fois. Les Marseillais appellent ce quartier le ventre de la ville.",
+"tip": "Le marché est ouvert de 8 h à 19 h selon la ville, et fermé le dimanche. Ce jour-là, allez plutôt au marché du Vieux-Port, le matin jusqu'à 13 h. Il y a du monde : gardez portefeuille et téléphone dans une poche fermée.",
+"nxt": "Rejoignez la Canebière et descendez vers le port. Sept minutes.",
+"t": "Respirez. Du cumin, de la menthe, du pain chaud, du poisson. Vous êtes à Noailles, et les Marseillais disent que c'est le ventre de la ville.\nOfficiellement, c'est le marché des Capucins. En réalité, tout le quartier est un grand marché. On y achète des épices, des dattes, du manioc, des olives et des herbes en bouquets. Marseille a toujours été une ville d'arrivées. Grecs, Italiens, Arméniens, Corses, Algériens, Comoriens : chaque vague a apporté sa cuisine.\nGoûtez quelque chose de simple. Une panisse, par exemple : une tranche de pâte de pois chiche frite, croustillante dehors et fondante dedans. Ou une galette chaude aux légumes.\nMais le quartier porte aussi une mémoire douloureuse. Le 5 novembre 2018, tout près d'ici, rue d'Aubagne, deux vieux immeubles se sont effondrés. Huit personnes sont mortes. Des habitants alertaient depuis des années sur les fissures. Depuis, la ville parle enfin tout haut de ses logements indignes. Il y a eu de grandes manifestations, puis un procès.\nVoilà Marseille. Savoureuse, bruyante, mélangée, et pas maquillée pour les touristes. Si elle vous plaît ici, la suite vous plaira aussi.",
+"photos": [
+{
+"f": "noailles-1.jpg",
+"c": "La place du marché, devant la station Noailles",
+"a": "IngolfBLN",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Marseille_-_M%C3%A9tro_%26_Tramway_-_Noailles_%287537853682%29.jpg"
+}
+],
+"dur": 93
+},
+{
+"id": "canebiere",
+"n": "La Canebière",
+"fr": "La Canebière",
+"lat": 43.2961,
+"lon": 5.3757,
+"r": 35,
+"m": 5,
+"tease": "La grande artère de la ville doit son nom au chanvre. Et c'est ici qu'un assassinat a fait trembler l'Europe.",
+"tip": "Écoutez devant le palais de la Bourse, le grand bâtiment à colonnes. Attention au tramway, il est presque silencieux.",
+"nxt": "Derrière la Bourse, dans un jardin, se trouve le port des Grecs. Deux minutes.",
+"t": "Vous êtes sur la Canebière, la rue la plus célèbre de Marseille. Les marins du monde entier en parlaient comme de nouveaux Champs-Élysées.\nSon nom est pourtant bien modeste. En provençal, canebe veut dire chanvre. On en faisait ici le commerce, et on en tirait les cordages des navires. Marseille était l'un des plus grands comptoirs de chanvre. La rue a été tracée au dix-septième siècle, quand Louis XIV a ordonné l'agrandissement de la ville.\nLe bâtiment à colonnes devant vous est la Bourse, le palais des négociants. Imaginez maintenant le 9 octobre 1934. Le roi Alexandre Ier de Yougoslavie vient de débarquer au port. Il remonte l'avenue en voiture découverte, avec le ministre français Louis Barthou. La foule l'acclame. Soudain, un homme bondit sur le marchepied et tire.\nLe roi est tué. Le ministre Barthou meurt le même jour, et l'on découvrira plus tard que la balle venait d'un policier. L'attentat a été filmé, et le monde entier l'a vu au cinéma. Cinq ans plus tard, la guerre éclatait.\nAujourd'hui, il y a le tramway, des boutiques et beaucoup de pigeons. Continuons, vers deux mille six cents ans de profondeur.",
+"photos": [],
+"dur": 91
+},
+{
+"id": "antique",
+"n": "Le port antique",
+"fr": "Port antique, Musée d'Histoire",
+"lat": 43.2976,
+"lon": 5.3752,
+"r": 40,
+"m": 20,
+"tease": "Un quai grec et romain au pied d'un centre commercial. Et juste à côté, un musée gratuit avec un navire entier.",
+"tip": "Le musée d'Histoire est ouvert les 2 et 3 janvier de 9 h à 18 h, évacuation des salles à 17 h 45. Les collections permanentes sont gratuites. Jusqu'au 3 janvier, derniers jours de l'exposition sur les statues de l'escalier Saint-Charles, entrée libre. Accès par la rue Henri-Barbusse ou par le Centre Bourse.",
+"nxt": "Revenez sur la Canebière et descendez jusqu'à l'eau, vers la grande ombrière miroir.",
+"t": "Devant vous, un jardin avec de vieilles pierres. En réalité, c'est un port. Là où il y a de l'herbe, il y avait de l'eau. Et ces blocs bien alignés formaient le quai.\nVers 600 avant notre ère, des Grecs de Phocée, une cité de l'actuelle Turquie, ont abordé ici. Ils ont fondé Massalia. Voilà pourquoi on dit que Marseille est la plus vieille ville de France, et pourquoi ses habitants s'appellent encore les Phocéens. Même les supporters de foot.\nCe port a été oublié pendant près de mille cinq cents ans. L'anse s'est envasée, on a construit dessus. Dans les années 1960, on a voulu bâtir ici un centre commercial. Les pelleteuses sont tombées sur des murs. La dispute a commencé : le commerce ou l'archéologie ? Finalement, on a fait les deux. Le centre a été construit, et une partie des fouilles a été sauvée. C'est pourquoi l'Antiquité voisine avec les boutiques.\nLe musée conserve un navire de commerce romain du troisième siècle. On l'a trouvé ici même, dans la vase. Le bois a été séché par le froid pour qu'il ne tombe pas en poussière.\nRegardez encore cette pelouse. On y déchargeait du vin, des olives et du poisson bien avant que Paris ne soit Paris.",
+"price": "Gratuit",
+"photos": [],
+"dur": 92
+},
+{
+"id": "port",
+"n": "Le Vieux-Port",
+"fr": "Vieux-Port et Ombrière",
+"lat": 43.2952,
+"lon": 5.374,
+"r": 60,
+"m": 15,
+"tease": "Le cœur de la ville depuis vingt-six siècles. Levez la tête sous le miroir de Norman Foster.",
+"tip": "Jusqu'au 3 janvier : marché de Noël sur le quai (10 h 30 – 20 h, le samedi jusqu'à 21 h) et foire aux santons quai du Port (10 h – 19 h). Entrée libre. Le poisson se vend à la descente des bateaux, plutôt le matin.",
+"nxt": "Prenez le bus 83 direction Rond-Point du Prado et descendez à Vallon des Auffes, environ 10 minutes. Si le bus tarde, comptez 35 minutes à pied en longeant la mer.",
+"t": "Le voici, le Vieux-Port. Placez-vous sous le grand toit brillant et regardez en l'air. Vous vous verrez la tête en bas. Ce miroir est l'œuvre de l'architecte britannique Norman Foster. Il date de 2013, l'année où Marseille était capitale européenne de la culture. On a alors chassé une bonne partie des voitures et rendu le quai aux piétons.\nEt maintenant, la légende de la naissance de la ville. Le chef local, Nann, donnait un banquet. Sa fille Gyptis devait choisir un mari en lui tendant une coupe. Parmi les invités se trouvait par hasard un marin grec, Protis. Elle est passée devant tous les prétendants du pays et a tendu la coupe à l'étranger. En dot, ils ont reçu le rivage de cette calanque. Est-ce vrai ? Personne ne le sait. Mais c'est beau, une ville qui commence par un choix et non par une bataille.\nPendant deux mille six cents ans, on a commercé ici. Au dix-neuvième siècle, les grands navires sont partis vers de nouveaux bassins, au nord. Sont restés les voiliers, les pêcheurs et le petit ferry-boat qui relie les deux rives.\nRegardez la sortie du port. Deux forts la surveillent. Nous irons dans l'un d'eux tout à l'heure. Mais d'abord, direction la mer.",
+"photos": [],
+"dur": 95
+},
+{
+"id": "auffes",
+"n": "Le Vallon des Auffes",
+"fr": "Vallon des Auffes",
+"lat": 43.28535,
+"lon": 5.3518,
+"r": 60,
+"m": 20,
+"tease": "Un village de pêcheurs caché sous un pont, en pleine ville. Des barques, des cabanons et une odeur de poisson grillé.",
+"tip": "L'arrêt de bus est en haut, sur la corniche. Un escalier descend jusqu'à l'eau. Des gens habitent ici : restons discrets.",
+"nxt": "Remontez sur la corniche, regardez la mer et reprenez le 83 vers le Vieux-Port. Descendez au Pharo. À pied, comptez environ 20 minutes par le bord de mer.",
+"t": "Descendez jusqu'à l'eau et retournez-vous. On dirait qu'on n'est plus à Marseille, mais dans un petit village. Quelques dizaines de maisons, des barques en bois, un chat sur les filets. Et au-dessus de votre tête, le bruit de la route.\nL'auffe est une herbe, une sorte d'alfa. On en tressait ici des cordages, des filets et des paniers. Les artisans se sont installés dans ce vallon vers 1750. Les pêcheurs ont suivi, beaucoup venaient d'Italie.\nAu dix-neuvième siècle, on a tracé la grande route du bord de mer, la Corniche. Un pont de trois arches, haut de dix-sept mètres, a enjambé la calanque. Le village s'est retrouvé dessous, comme dans une cachette. C'est ce qui l'a sauvé : les grands bateaux n'entrent pas, et les grands immeubles ne passent pas.\nOn sert ici la bouillabaisse. Autrefois, les pêcheurs la préparaient avec les poissons invendus. On jetait ces poissons pleins d'arêtes dans un chaudron, sur la plage. C'est devenu un plat cher. En 1980, des restaurateurs ont même rédigé une charte : au moins quatre espèces de poissons, et pas de tricherie.\nDerrière le pont, face au large, une arche de pierre abrite une femme de bronze. C'est le monument aux soldats partis d'ici vers l'Orient, et qui ne sont pas revenus.",
+"photos": [],
+"dur": 97
+},
+{
+"id": "pharo",
+"n": "Le palais du Pharo",
+"fr": "Palais du Pharo",
+"lat": 43.2938,
+"lon": 5.3593,
+"r": 70,
+"m": 15,
+"tease": "Un palais offert par l'empereur à sa femme, qui n'y a jamais vécu. La vue, elle, est à tout le monde.",
+"tip": "Le jardin est gratuit. Nous n'avons pas trouvé ses horaires d'hiver exacts. Le palais est un centre de congrès, sans visite libre.",
+"nxt": "Suivez le boulevard Charles-Livon vers le port, puis montez à droite vers l'église fortifiée. Environ 12 minutes.",
+"t": "Traversez le jardin jusqu'au bord, là où l'on voit l'eau. Devant vous : l'entrée du Vieux-Port, le fort Saint-Jean, le cube sombre du Mucem et la cathédrale rayée. La plus belle vue de Marseille, et elle ne coûte pas un euro.\nC'est Louis-Napoléon Bonaparte qui a choisi l'endroit. En visite à Marseille au milieu du dix-neuvième siècle, il a dit qu'il aimerait avoir ici une maison les pieds dans l'eau. La municipalité a compris l'allusion. Elle a acheté le terrain et le lui a offert. Devenu l'empereur Napoléon III, il y a fait bâtir un palais pour sa femme, l'impératrice Eugénie.\nLa première pierre a été posée le 15 août 1858, jour de la Saint-Napoléon. Le chantier a traîné. Puis la guerre contre la Prusse est venue, l'Empire est tombé, et ses propriétaires n'y ont jamais vécu. Un long conflit a opposé la ville à la veuve de l'empereur. Finalement, le palais est revenu à Marseille.\nEn 1884, le choléra a frappé la ville, et au lieu de bals, le palais a accueilli des malades. Il est ensuite devenu école de médecine. Aujourd'hui, on y tient des congrès.\nLa morale est simple. L'empereur a choisi la vue, et c'est vous qui en profitez.",
+"photos": [],
+"dur": 92
+},
+{
+"id": "victor",
+"n": "L'abbaye Saint-Victor",
+"fr": "Abbaye Saint-Victor",
+"lat": 43.29031,
+"lon": 5.36558,
+"r": 45,
+"m": 15,
+"tease": "Une église qui ressemble à un château. Dessous : une carrière grecque, un cimetière romain et des cryptes parmi les plus anciennes de France.",
+"tip": "D'après l'office de tourisme : 9 h – 18 h, église gratuite, cryptes 3 € en espèces. Messes le dimanche à 9 h et 11 h. Tout près, le Four des Navettes, 136 rue Sainte.",
+"nxt": "Deux façons de monter. À pied : 20 à 25 minutes de bonne pente. En bus : redescendez au Vieux-Port et prenez le 60 vers le cours Jean-Ballard (arrêt à vérifier sur place).",
+"t": "Sans la cloche, on croirait une forteresse. Des murs épais, des créneaux, presque pas de fenêtres. C'est voulu. L'abbaye se trouvait hors des remparts et devait se défendre seule.\nSous vos pieds, il y a plusieurs mondes. D'abord, les Grecs ont extrait ici la pierre de leurs murailles. Puis l'ancienne carrière a servi de cimetière. Parmi les tombes se serait trouvée celle de Victor, un officier romain chrétien. On l'aurait exécuté vers l'an 300 parce qu'il refusait de renier sa foi. Un monastère est né sur ce lieu au cinquième siècle. La tradition l'attribue à Jean Cassien, un moine formé auprès des ermites d'Égypte.\nL'abbaye est devenue l'une des plus puissantes de Provence. L'un de ses abbés a même été élu pape, sous le nom d'Urbain V. La Révolution a démantelé le monastère, mais l'église a survécu.\nSi vous avez le temps, descendez dans les cryptes. Vous y verrez les sarcophages des premiers chrétiens, dans un silence où l'on entend ses propres pas.\nChaque 2 février, à la Chandeleur, on y porte des cierges verts et une Vierge noire. Puis tout le monde file à la boulangerie voisine acheter des navettes, ces biscuits en forme de barque, parfumés à la fleur d'oranger. C'est dur. Mais cela se garde un an, du moins c'est ce que promettent les boulangers.",
+"price": "Église gratuite, cryptes 3 €",
+"photos": [],
+"dur": 98
+},
+{
+"id": "garde",
+"n": "Notre-Dame-de-la-Garde",
+"fr": "Basilique Notre-Dame-de-la-Garde",
+"lat": 43.28395,
+"lon": 5.37124,
+"r": 60,
+"m": 35,
+"tease": "La Bonne Mère, toute dorée, au-dessus de la ville. Des bateaux pendent au plafond, et la vue va jusqu'aux îles.",
+"tip": "D'après l'office de tourisme : 7 h – 18 h, entrée gratuite, toilettes 0,50 €. Messes le samedi à 12 h (crypte) et 17 h ; le dimanche à 8 h 30, 10 h, 12 h et 17 h, et à 11 h dans la crypte. Pas de visite pendant les offices. Il y a beaucoup de vent là-haut.",
+"nxt": "Prenez le bus 60 jusqu'au terminus Mucem Saint-Jean, près du fort. Environ 20 minutes.",
+"t": "Vous êtes au point le plus haut de notre balade. Les Marseillais disent simplement : la Bonne Mère. On la voit de presque partout, et ce n'est pas un hasard. Sur cette colline, des guetteurs surveillaient autrefois les voiles étrangères.\nLa première chapelle a été bâtie par un ermite, maître Pierre, en 1214. Trois siècles plus tard, le roi François Ier a construit un fort tout autour. Résultat étonnant : soldats et pèlerins se partageaient la même colline. Il en reste des traces, l'église est posée directement sur les murs du fort.\nLa basilique actuelle a été consacrée en juin 1864. Son architecte s'appelait Henri-Jacques Espérandieu, et il était protestant. Le grand sanctuaire catholique de la ville est donc l'œuvre d'un protestant.\nSur le clocher se dresse la Vierge à l'Enfant, plus de onze mètres de haut, recouverte de feuilles d'or. Entrez maintenant et levez la tête. Des bateaux y sont suspendus. Ce sont les remerciements de marins revenus de la tempête. Sur les murs, des tableaux et des plaques, avec un seul mot : merci.\nDehors, cherchez les impacts de balles. En août 1944, on s'est battu pour cette colline. La basilique a tenu bon.\nEt puis regardez, simplement. Le port, les îles, la mer. C'est pour cela que l'on monte.",
+"photos": [],
+"dur": 102
+},
+{
+"id": "jean",
+"n": "Le fort Saint-Jean",
+"fr": "Fort Saint-Jean",
+"lat": 43.29545,
+"lon": 5.36181,
+"r": 55,
+"m": 20,
+"tease": "Un fort dont les canons visaient moins l'ennemi que la ville elle-même. Aujourd'hui, des jardins et un chemin de ronde.",
+"tip": "L'accès au fort est gratuit, aux heures du Mucem : en hiver 10 h – 18 h, fermé le mardi.",
+"nxt": "Empruntez la fine passerelle au-dessus de l'eau, droit vers le toit du Mucem.",
+"t": "Ce fort garde l'entrée du port. Mais regardez-le avec un peu de malice : contre qui protégeait-il ?\nAu début, c'était le domaine des chevaliers hospitaliers, l'ordre de Saint-Jean. D'où son nom. Ils aidaient les pèlerins en route vers la Terre sainte. Ensuite, le roi René a fait dresser au bord de l'eau la grande tour carrée. Elle est toujours là.\nPuis arrive Louis XIV. Marseille était riche, fière et pas très docile. En 1660, le jeune roi est venu en personne montrer qui commandait. Il a ordonné deux forts, un de chaque côté du port. Il aurait dit en souriant que les Marseillais aimaient les jolies bastides, et qu'il voulait avoir la sienne à l'entrée du port. Rien ne prouve qu'il ait vraiment prononcé ces mots. Mais les canons, eux, pouvaient bel et bien tirer sur la ville.\nPendant la Seconde Guerre mondiale, les Allemands ont occupé le fort. En août 1944, un dépôt de munitions y a explosé et une partie des murs a été soufflée. On les a relevés plus de vingt ans après.\nPendant presque toute son existence, ce fort est resté fermé aux gens ordinaires. Il n'a ouvert qu'en 2013. Alors prenez votre temps sur les remparts. Les Marseillais ont attendu cela trois siècles et demi.",
+"photos": [],
+"dur": 98
+},
+{
+"id": "mucem",
+"n": "Le Mucem",
+"fr": "Mucem, bâtiment J4",
+"lat": 43.29673,
+"lon": 5.36103,
+"r": 50,
+"m": 20,
+"tease": "Un cube en dentelle de béton noir, où le soleil dessine des filets sur le sol. Le toit est en accès libre.",
+"tip": "En hiver : 10 h – 18 h, fermé le mardi. Plein tarif 11 €, réduit 7,50 €. Le 3 janvier, premier dimanche du mois, les expositions sont gratuites. Sur l'esplanade voisine, patinoire et piste de luge jusqu'au 3 janvier.",
+"nxt": "Longez l'eau vers le nord, jusqu'à la cathédrale rayée. Cinq minutes.",
+"t": "Touchez cette résille noire. On dirait de la dentelle, un filet de pêche ou un corail. En fait, c'est du béton. Un béton spécial, renforcé de fibres, qui peut donc être très fin.\nLe bâtiment a été conçu par l'architecte Rudy Ricciotti, avec Roland Carta. C'est un carré de soixante-douze mètres de côté. Il a ouvert en juin 2013. Mucem signifie Musée des civilisations de l'Europe et de la Méditerranée. Il ne parle pas des rois, mais des gens ordinaires : comment ils faisaient leur pain, leurs fêtes, leurs prières et leurs voyages.\nLe lieu aussi a une histoire. C'était le môle numéro quatre, le J4. Des navires partaient d'ici vers l'Afrique et l'Asie, et des milliers de migrants y débarquaient. Puis le môle s'est vidé, et il est resté longtemps à l'abandon.\nMême sans visiter le musée, passez entre la résille et la façade de verre. Une rampe fait le tour du bâtiment. Par beau temps, l'ombre du béton se pose sur le sol, sur les murs et sur vous, et l'on se croirait sous l'eau.\nQuant à la fine passerelle que vous venez de franchir, elle est en béton, elle aussi. Et elle tient sans aucun pilier au milieu.",
+"price": "Toit et rampe gratuits ; expositions 11 €, gratuites le dimanche 3 janvier",
+"photos": [],
+"dur": 87
+},
+{
+"id": "major",
+"n": "La cathédrale de la Major",
+"fr": "Cathédrale de la Major",
+"lat": 43.29979,
+"lon": 5.3648,
+"r": 55,
+"m": 10,
+"tease": "Un géant rayé aux airs de Byzance. Contre lui se serre une petite église ancienne, sauvée de justesse.",
+"tip": "D'après l'office de tourisme, en hiver, tous les jours sauf le mardi à partir de 10 h. Fermeture à 17 h 30 ou 18 h selon les sources. Messe le dimanche à 16 h 30. Entrée gratuite.",
+"nxt": "Montez les escaliers vers le quartier du Panier. La Vieille Charité est à cinq minutes.",
+"t": "Des rayures, des coupoles, des arcs. On pourrait se croire à Istanbul ou à Sienne. C'était bien l'idée. Au dix-neuvième siècle, Marseille se voyait comme une porte entre l'Occident et l'Orient. La cathédrale devait donc parler deux langues : les clochers pour l'Europe, les coupoles pour Byzance.\nLouis-Napoléon Bonaparte a posé la première pierre en septembre 1852. Oui, l'homme du Pharo. Le chantier a duré quarante et un ans et s'est achevé sans lui. L'architecte Léon Vaudoyer n'en a pas vu la fin non plus.\nFaites maintenant le tour et cherchez la vieille église. Elle est petite, en pierre rosée, et semble coupée net. C'est le cas. Voici la Vieille Major, du douzième siècle. On devait la raser pour faire de la place. Les Marseillais ont protesté, et on s'est arrêté. Il reste le chœur et une travée.\nDessous, c'est encore plus ancien. En creusant les fondations, on a trouvé un baptistère des premiers chrétiens, l'un des plus grands de Gaule.\nTrois églises de trois époques se sont donc succédé ici. Deux n'ont pas eu de chance. La troisième est si grande qu'on la voit du large. Entrez, même une minute : du marbre, des mosaïques et un silence inattendu.",
+"photos": [],
+"dur": 94
+},
+{
+"id": "charite",
+"n": "La Vieille Charité",
+"fr": "La Vieille Charité",
+"lat": 43.30057,
+"lon": 5.36827,
+"r": 35,
+"m": 20,
+"tease": "La plus belle cour de Marseille a été bâtie pour cacher les pauvres.",
+"tip": "Ouvert du mardi au dimanche, de 9 h à 18 h, donc les 2 et 3 janvier. Cour et collections permanentes gratuites. Musées d'archéologie et des arts d'Afrique, d'Océanie et d'Amérique ; café et toilettes sur place.",
+"nxt": "Sortez et redescendez vers le sud par les ruelles, jusqu'à la place de Lenche. Perdez-vous un peu, exprès.",
+"t": "Trois étages d'arcades roses et, au milieu, une chapelle coiffée d'une coupole en forme d'œuf. C'est si beau qu'on a envie de s'asseoir et de se taire. Apprenez maintenant pourquoi on l'a construit.\nAu dix-septième siècle, le roi a ordonné d'enfermer les mendiants. Pas de les aider : de les enfermer. La ville a décidé de bâtir pour eux un grand hospice. On l'a confié à Pierre Puget, sculpteur et architecte, un enfant du quartier. La première pierre date de 1671.\nDes gardes parcouraient les rues. On les surnommait les chasse-gueux. Ils expulsaient les étrangers et amenaient ici les pauvres de la ville. Les enfants apprenaient un métier, les adultes travaillaient. Observez les murs extérieurs : presque aucune fenêtre sur la rue. Les galeries ne regardent que vers l'intérieur, vers la chapelle.\nAu vingtième siècle, le bâtiment était si délabré qu'il risquait la démolition. L'architecte Le Corbusier a été de ceux qui ont alerté. La restauration a duré des années, et un centre culturel a ouvert en 1986.\nPuget n'a pas vu sa chapelle achevée, elle a été terminée après sa mort. Il voulait offrir aux plus pauvres la plus belle architecture. En ont-ils été consolés ? Les murs ne le disent pas.",
+"photos": [],
+"dur": 98
+},
+{
+"id": "panier",
+"n": "Le Panier",
+"fr": "Le Panier, place de Lenche",
+"lat": 43.29748,
+"lon": 5.36586,
+"r": 45,
+"m": 20,
+"tease": "Le plus vieux quartier : du linge aux fenêtres, des fresques, des escaliers. On grimpe cette butte depuis vingt-six siècles.",
+"tip": "Après la tombée de la nuit, restez dans les rues fréquentées. Ne photographiez pas les habitants sans leur accord.",
+"nxt": "De la place de Lenche, descendez au port et tournez à gauche, vers la mairie. Cinq minutes.",
+"t": "Vous êtes au Panier. On raconte qu'une auberge avait autrefois un panier pour enseigne. Elle a donné son nom à la rue, et la rue l'a donné à tout le quartier.\nC'est sur ces buttes que les Grecs ont bâti Massalia. On situe souvent l'agora, la place du marché, à l'emplacement de la place de Lenche. Les preuves sont minces, mais les Grecs ont sûrement apprécié la vue sur le port.\nLe quartier est ensuite devenu le refuge de ceux qui débarquaient. Des Italiens, des Corses, puis des gens venus du Maghreb. On y vivait à l'étroit, dans la pauvreté et le bruit. Les bourgeois ne s'y risquaient pas. Giacomo Casanova, lui, a logé au dix-huitième siècle à l'auberge des Treize Cantons, et il en a gardé un excellent souvenir.\nAujourd'hui, le Panier a ses ateliers, ses boutiques de savon et des murs peints du sol au toit. Certains s'en réjouissent, d'autres grognent parce que les anciens habitants ne peuvent plus payer leur loyer. Les deux ont raison.\nEt si l'endroit vous dit quelque chose, c'est normal. Il a inspiré le quartier du Mistral dans Plus belle la vie.\nUn conseil : rangez votre plan. Le Panier est petit. Si vous êtes perdu, descendez. En bas, il y a toujours le port.",
+"photos": [],
+"dur": 91
+},
+{
+"id": "mairie",
+"n": "L'hôtel de ville et le quartier disparu",
+"fr": "Hôtel de ville, quai du Port",
+"lat": 43.2962,
+"lon": 5.3699,
+"r": 45,
+"m": 10,
+"tease": "Un palais sans escalier, et un quai où tout le reste est étonnamment récent. La ville n'a pas oublié pourquoi.",
+"tip": "Jusqu'au 3 janvier, la foire aux santons se tient sur ce quai. Le métro Vieux-Port est à cinq minutes : ligne 1, deux stations jusqu'à Saint-Charles. De nuit, évitez de rentrer à pied par les petites rues.",
+"t": "Regardez ce petit palais à balcon. C'est la mairie de Marseille, dix-septième siècle, goût génois. Elle avait un curieux défaut : aucun escalier à l'intérieur pour monter à l'étage. Le bas appartenait aux marchands, le haut aux élus, et chacun restait chez soi. On entrait donc par l'immeuble voisin, en franchissant un petit pont au-dessus de la rue.\nObservez maintenant les immeubles autour. Ils sont réguliers, semblables, du milieu du vingtième siècle. Pourquoi ?\nEn janvier 1943, il y avait ici le vieux quartier Saint-Jean. Étroit, pauvre, bruyant. L'occupant allemand y voyait un repaire de criminels. Avec la police française, il a bouclé les rues. Environ vingt mille habitants ont été chassés de chez eux. Plus de mille cinq cents personnes ont été déportées, dont de nombreux Juifs. Puis, en février, le quartier a été dynamité. Environ mille cinq cents immeubles.\nLa mairie a survécu, avec quelques autres bâtiments anciens.\nAprès la guerre, les architectes ont construit ce que vous voyez. Et au vingt et unième siècle, la justice française a ouvert une enquête pour crimes contre l'humanité.\nNotre balade s'arrête ici. Regardez la Vierge dorée, de l'autre côté de l'eau. Elle a vu tout cela. Merci d'avoir marché avec moi. Bon voyage !",
+"photos": [],
+"dur": 102
+}
+],
+"views": [
+{
+"id": "v-steps",
+"n": "L'esplanade de la gare",
+"fr": "Esplanade de la gare Saint-Charles",
+"lat": 43.3023,
+"lon": 5.3799,
+"see": "Notre-Dame-de-la-Garde au-dessus des toits, entre les lampadaires de l'escalier.",
+"when": "Le matin pour la lumière douce. Le soir, les lumières sont belles, mais ne traînez pas avec du matériel en main.",
+"how": "Juste devant la sortie principale de la gare.",
+"photos": []
+},
+{
+"id": "v-rive",
+"n": "Le quai de Rive-Neuve",
+"fr": "Quai de Rive-Neuve",
+"lat": 43.2936,
+"lon": 5.3722,
+"see": "Les mâts, l'hôtel de ville sur l'autre rive et le clocher au-dessus du Panier.",
+"when": "En journée, le soleil éclaire la mairie de ce côté. Au crépuscule, les lumières se dédoublent dans l'eau.",
+"how": "Rive sud du port, à cinq minutes de l'ombrière.",
+"photos": []
+},
+{
+"id": "v-pont",
+"n": "Le pont du Vallon des Auffes",
+"fr": "Pont du Vallon des Auffes, Corniche Kennedy",
+"lat": 43.28538,
+"lon": 5.35093,
+"see": "Les barques et les cabanons vus d'en haut ; de l'autre côté, le large et l'île d'If.",
+"when": "En fin de journée, vers 16 h 45 – 17 h 15 : le soleil se couche sur la mer.",
+"how": "Depuis le port, remontez l'escalier jusqu'à la Corniche. Restez sur le trottoir, les voitures roulent vite.",
+"photos": []
+},
+{
+"id": "v-pharo",
+"n": "Le belvédère du Pharo",
+"fr": "Jardin du Pharo",
+"lat": 43.2945,
+"lon": 5.3594,
+"see": "L'entrée du Vieux-Port, le fort Saint-Jean, le Mucem et la cathédrale sur une seule photo.",
+"when": "L'après-midi, le soleil dans votre dos éclaire le fort et la cathédrale.",
+"how": "Contournez le palais et placez-vous au bord nord-est du jardin.",
+"photos": []
+},
+{
+"id": "v-laurent",
+"n": "Le parvis Saint-Laurent",
+"fr": "Parvis Saint-Laurent",
+"lat": 43.2958,
+"lon": 5.3637,
+"see": "Tout le Vieux-Port d'en haut, avec la Bonne Mère sur sa colline.",
+"when": "Le matin, ou à l'heure bleue, vers 17 h 30. À midi en hiver, le soleil est de face.",
+"how": "Près de l'église Saint-Laurent, entre le fort et Le Panier. Une autre passerelle y mène depuis le fort.",
+"photos": []
+}
+],
+"extras": [
+{
+"id": "x-peste",
+"n": "La peste de 1720",
+"fr": "La peste de 1720",
+"t": "Une histoire à écouter face à la mer.\nLe 25 mai 1720, un navire approche de Marseille : le Grand-Saint-Antoine. Il revient d'Orient chargé de soie et de coton. La marchandise est précieuse, on l'attend pour la grande foire de Beaucaire. Mais pendant la traversée, plusieurs matelots sont morts, puis le chirurgien du bord.\nÀ Marseille, les règles étaient strictes. Un navire suspect devait rester longtemps près des îles. Cette fois, on a été plus souple. Une partie de la cargaison appartenait à des notables. Hommes et tissus ont été admis aux infirmeries, sur la côte, et de là, des étoffes sont passées en ville. Les puces avec elles.\nL'été venu, on a commencé à mourir dans les rues pauvres. Les autorités hésitaient à prononcer le mot peste, car il arrêterait le commerce. Le temps d'hésiter, il était trop tard. En août, jusqu'à mille personnes mouraient chaque jour.\nPrès de l'actuelle cathédrale de la Major gisaient des centaines de corps sans sépulture. Le chevalier Roze a réuni des soldats et des forçats, et les a fait enlever en une journée. Presque tous ses hommes en sont morts. Lui a survécu.\nMarseille a perdu environ la moitié de ses habitants, quarante à cinquante mille personnes. Avec la Provence, plus de cent mille. Ce fut la dernière grande peste d'Europe occidentale.\nQuant au navire, il a été brûlé sur ordre de Paris. Mais cela ne changeait plus rien.",
+"dur": 111
+},
+{
+"id": "x-marseillaise",
+"n": "Pourquoi La Marseillaise ne vient pas de Marseille",
+"fr": "La Marseillaise",
+"t": "L'hymne de la France s'appelle La Marseillaise. Il a pourtant été écrit à l'autre bout du pays, à Strasbourg.\nAvril 1792. La France vient de déclarer la guerre. Le maire de Strasbourg demande à un jeune officier, Rouget de Lisle, un chant entraînant pour les troupes. En une nuit, la chanson est là. Son titre est bien sec : Chant de guerre pour l'armée du Rhin. L'histoire aurait pu s'arrêter là.\nMais les partitions voyagent. Celle-ci arrive dans le Midi. En juin, un jeune médecin de Montpellier, François Mireur, vient à Marseille recruter des volontaires pour défendre la Révolution. Lors d'une réunion, rue Thubaneau, tout près du Vieux-Port, il entonne ce chant. La salle le reprend.\nOn imprime les paroles et on les distribue aux volontaires. Quelques centaines de Marseillais partent à pied pour Paris et chantent pendant près d'un mois. Fin juillet, ils entrent dans la capitale. Les Parisiens n'ont jamais rien entendu de tel : que chantent donc ces Marseillais ? Voilà comment le chant est devenu La Marseillaise.\nMireur est devenu général et il est mort très jeune, en Égypte. Rouget de Lisle a connu la prison, car il restait attaché au roi, et il a fini sa vie sans fortune.\nRue Thubaneau, il existe un petit mémorial. Nous n'avons pas pu vérifier s'il est ouvert ces jours-ci.\nAlors, si l'on vous dit que l'hymne est né à Marseille, souriez. Il est né dans l'Est. Mais c'est ici qu'il a appris à marcher.",
+"dur": 113
+},
+{
+"id": "x-sardine",
+"n": "La sardine qui a bouché le port",
+"fr": "La sardine qui a bouché le port",
+"t": "On dit en France : c'est la sardine qui a bouché le port de Marseille. Autrement dit, quelqu'un exagère énormément. Les Marseillais seraient comme ça : ils voient un petit poisson et vous racontent une baleine.\nEh bien, surprise. Cette histoire est presque vraie.\nNous sommes à la fin du dix-huitième siècle. La France est en guerre contre l'Angleterre. Un navire français revient des Indes avec des prisonniers échangés. Il porte un pavillon de trêve, on n'a pas le droit de tirer dessus. Pourtant, au large du Portugal, un vaisseau britannique ouvre le feu. Le capitaine est tué.\nLe bateau abîmé se traîne jusqu'à Marseille, au printemps 1780. Et là, dans l'étroite entrée du Vieux-Port, il s'échoue et coule. Impossible d'entrer, impossible de sortir. Le commerce est bloqué.\nOr ce navire s'appelait le Sartine, du nom du ministre de la Marine, Antoine de Sartine. Sartine, sardine. Vous entendez ? Il a suffi qu'un plaisantin change une lettre, et toute la France a ri : à Marseille, une sardine a bouché le port !\nLes Marseillais ne se sont pas vexés. Ils savent depuis longtemps qu'une bonne galéjade vaut mieux qu'une vérité ennuyeuse. La sardine est presque devenue la mascotte de la ville. Vous la verrez sur des cartes postales, des assiettes et des tee-shirts.\nAlors, si l'on vous raconte ici quelque chose d'incroyable, ne riez pas trop vite. Il ne manque peut-être qu'une lettre.",
+"dur": 110
+}
+],
+"tips": [
+{
+"h": "Le programme en 8 heures",
+"p": "Le parcours complet prend environ 7 h 30 avec la marche, c'est donc serré. Il reste peu de temps pour déjeuner : pour manger assis, sautez Saint-Victor et le musée d'Histoire. Repères pour une arrivée à 9 h : Noailles 9 h 25, le port 10 h 30, Vallon des Auffes 11 h 10, le Pharo 12 h, déjeuner, Notre-Dame-de-la-Garde 14 h, fort et Mucem 15 h 10, la Major 16 h 10, Vieille Charité 16 h 30, Le Panier jusqu'à 17 h 15, puis la mairie. Le soleil se couche vers 17 h 15."
+},
+{
+"h": "Si vous arrivez l'après-midi",
+"p": "Commencez par ce qui demande du jour. De la gare, métro ligne 1 jusqu'au Vieux-Port, puis bus 60 pour Notre-Dame-de-la-Garde (fermeture à 18 h), et le même 60 pour redescendre au fort. Ensuite le toit du Mucem, la cathédrale, Le Panier, la mairie. Comptez environ 3 h 30. Gardez le Vieux-Port pour le soir : il est éclairé et animé. Laissez de côté le Pharo, le Vallon des Auffes, Saint-Victor et, de nuit, Noailles."
+},
+{
+"h": "Bus et tickets",
+"p": "Le plus simple : votre carte bancaire sans contact, 2 € par trajet, dans le bus comme dans le métro. Une validation par personne, et à chaque correspondance. Le trajet vaut 59 minutes, correspondances comprises. Ticket rechargeable 1,60 €, à bord 2,50 € avec l'appoint. Le ticket 24 h coûte 6,70 € : rentable dès quatre trajets payés par carte. Ce parcours en demande trois ou quatre : le 83 jusqu'au Vallon des Auffes, le 83 vers le Pharo, le 60 pour monter et descendre, le métro pour la gare. Nous n'avons pas trouvé les horaires des 2 et 3 janvier. Les bus sont plus rares le dimanche : vérifiez à l'arrêt ou dans l'application RTM.",
+"a": [
+"tarifs et règles",
+"https://www.marseille-tourisme.com/organisez-votre-sejour/acces-et-infos-pratiques/se-deplacer/transports-en-commun-a-marseille/"
+]
+},
+{
+"h": "Ne pas rater son car",
+"p": "Les cars partent de la gare routière, à côté de la gare Saint-Charles. Soyez-y 30 minutes avant le départ et quittez le Vieux-Port au moins une heure avant. Métro ligne 1, deux stations depuis Vieux-Port. Le métro devrait circuler jusqu'à 0 h 30 ces jours-là, à vérifier. Le quai et l'adresse exacte figurent sur votre billet."
+},
+{
+"h": "Sécurité",
+"p": "De jour, le parcours est classique et le principal risque vient des pickpockets dans la foule : Noailles, le port, le métro. Le soir, les abords de la gare, Belsunce et la Porte d'Aix ont mauvaise réputation : trafic, vols à l'arraché. Évitez d'y marcher de nuit avec une valise ou le téléphone à la main. Rentrez en métro, ou en taxi s'il est tard. Si vous attendez un car de nuit, restez dans la gare tant qu'elle est ouverte. Numéro d'urgence : 112."
+},
+{
+"h": "Musées les 2 et 3 janvier",
+"p": "Mucem : 10 h – 18 h, 11 €, expositions gratuites le dimanche 3 janvier. Musée d'Histoire et Vieille Charité : 9 h – 18 h, collections permanentes gratuites. Notre-Dame-de-la-Garde : 7 h – 18 h. La Major : de 10 h à 17 h 30 ou 18 h. Saint-Victor : 9 h – 18 h. Seul le musée d'Histoire confirme expressément les 2 et 3 janvier ; pour les autres, ce sont les horaires d'hiver habituels."
+},
+{
+"h": "Fêtes de fin d'année",
+"p": "Derniers jours : marché de Noël quai de la Fraternité (10 h 30 – 20 h, vendredi et samedi jusqu'à 21 h), foire aux santons quai du Port (10 h – 19 h), patinoire et piste de luge près du Mucem. Tout se termine le 3 janvier.",
+"a": [
+"programme de Noël",
+"https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/animations-noel-marseille/"
+]
+},
+{
+"h": "Que manger",
+"p": "La panisse, beignet de pois chiche, bon marché et nourrissante. La pizza, que Marseille aime autant que l'Italie. La navette, biscuit dur en forme de barque, à la fleur d'oranger. La bouillabaisse : la vraie coûte cher et se commande souvent à l'avance. Au prix d'une simple soupe, ce n'en est pas une. Nous n'avons pas trouvé de prix pour 2027. Et le pastis, à l'anis, qui se boit avec de l'eau."
+},
+{
+"h": "À emporter",
+"p": "De bonnes chaussures : il y a beaucoup de marches et de montées. Un coupe-vent : le mistral pique sur la colline et au bord de la mer. Une batterie externe et des écouteurs, car le GPS et l'écran allumé vident vite le téléphone. Laissez votre valise à la consigne de la gare Saint-Charles : les sources donnent des horaires différents (de 6 h 30 ou 8 h 15 à 21 h ou 22 h) et le prix n'est pas confirmé. Demandez sur place l'heure limite de retrait."
+},
+{
+"h": "Sources",
+"p": "Office de tourisme de Marseille, site du Mucem, Wikipédia, ministère de la Culture, presse. Vérifié le 2 janvier 2027. Le mot de Louis XIV, l'histoire de Gyptis et l'origine du nom du Panier sont des traditions, pas des faits établis. Carte : contributeurs OpenStreetMap. Photos : Wikimedia Commons, auteurs indiqués sous chaque image. Voix de synthèse."
+}
+]
+}

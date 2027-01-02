@@ -1,0 +1,715 @@
+{
+"id": "carcassonne",
+"name": "Carcassonne",
+"core": 10,
+"origin": [
+43.2085,
+2.3595
+],
+"stops": [
+{
+"id": "dame",
+"n": "Dame Carcas",
+"fr": "Buste de Dame Carcas",
+"lat": 43.20665,
+"lon": 2.36594,
+"r": 25,
+"m": 5,
+"tease": "Une dame de pierre qui, selon la légende, a fait fuir Charlemagne grâce à un cochon. On commence ici, et on comprend tout de suite pourquoi il ne faut pas croire les légendes sur parole.",
+"tip": "Le buste près du pont est une copie. L'original est conservé au château comtal.",
+"nxt": "Traversez le pont vers les deux grosses tours. C'est la porte Narbonnaise.",
+"t": "Bienvenue à Carcassonne ! Vous êtes devant l'entrée est de la forteresse. Cherchez le buste de pierre d'une femme souriante. C'est Dame Carcas, et son histoire commence avec un cochon.\nVoici la légende. Les Sarrasins tenaient la forteresse, et l'armée de Charlemagne campait sous les remparts. Le siège durait depuis cinq ans. Le prince était mort, et sa veuve, Dame Carcas, avait pris la tête de la défense. Quand il n'y eut presque plus de défenseurs, elle fit placer des mannequins de paille sur les tours et courut elle-même de l'un à l'autre en tirant des flèches. L'ennemi était persuadé que la garnison était nombreuse.\nEnfin, il ne resta plus en ville qu'un petit cochon et un sac de blé. Au lieu de les manger, Dame Carcas gava le cochon de blé et le jeta du haut d'une tour. Il éclata, et le grain se répandit. Charlemagne le vit et conclut : s'ils nourrissent leurs cochons au blé, ce siège est sans espoir. Et il ordonna la retraite.\nDame Carcas fit alors sonner toutes les cloches. Quelqu'un dans l'armée s'écria : Carcas sonne ! De là viendrait le nom de la ville.\nEt maintenant, la vérité. Les Romains appelaient ce lieu Carcaso des siècles avant Charlemagne. Et ce n'est pas lui qui a repris la ville aux Sarrasins, mais son père, Pépin le Bref, au milieu du huitième siècle. La légende est bien plus récente que les faits, et le buste est daté du seizième siècle. Vous voyez ici une copie, l'original est au château.\nL'histoire est donc inventée du début à la fin. Mais avouez-le : tromper un empereur avec un cochon, c'est un bon début de visite.",
+"photos": [
+{
+"f": "dame-1.jpg",
+"c": "Le buste de Dame Carcas",
+"a": "José Luiz",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Lady_of_Carcas_-_Carcassonne_2014.jpg"
+},
+{
+"f": "dame-2.jpg",
+"c": "Le buste près de l'entrée de la forteresse",
+"a": "Dennis G. Jarvis",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:France-002118_-_Legend_of_Carcassonne_%2815805594775%29.jpg"
+}
+],
+"dur": 118
+},
+{
+"id": "narb",
+"n": "Porte Narbonnaise",
+"fr": "Porte Narbonnaise",
+"lat": 43.20687,
+"lon": 2.36549,
+"r": 25,
+"m": 7,
+"tease": "L'entrée d'honneur de la forteresse et ses deux tours en forme de navire. On verra comment fonctionnait le piège tendu aux assaillants et ce que le XIXe siècle a ajouté.",
+"tip": "Regardez les tours de côté : à l'avant, elles sont effilées comme une proue.",
+"nxt": "Juste après l'enceinte extérieure, tournez à droite, dans l'espace entre les deux murailles.",
+"t": "Voici l'entrée principale de la Cité. C'est ainsi qu'on appelle la partie fortifiée de Carcassonne. Ces deux tours ont été bâties à la fin du treizième siècle, sous le roi Philippe Trois le Hardi. La route partait d'ici vers Narbonne, d'où le nom de porte Narbonnaise.\nObservez la forme des tours. À l'avant, elles ne sont pas rondes mais effilées, comme une proue de navire. Ce n'est pas un ornement. Sur cet éperon, les boulets de catapulte glissaient de côté, et les assaillants avaient du mal à approcher du mur sans être vus d'en haut.\nImaginez maintenant que vous êtes l'ennemi et que vous avez déjà pénétré dans le passage. Une herse tombe devant vous. Une deuxième tombe derrière. Vous voilà dans une boîte de pierre, et dans le plafond, un trou par lequel on vous jette des pierres. C'est exactement ainsi que fonctionnait ce passage. Cherchez en haut les rainures des herses.\nÀ l'intérieur des tours, il y avait des salles avec cheminées, une citerne et un cellier pour les salaisons. La porte pouvait se défendre seule, même si la ville était déjà tombée.\nEntre les tours, au-dessus de l'entrée, se tient la Vierge Marie. Protection militaire et protection céleste, sur une même façade.\nEt une remarque honnête. Les parties hautes, les toits pointus et le pont-levis datent du dix-neuvième siècle, c'est l'œuvre de l'architecte Eugène Viollet-le-Duc. Il n'y avait sans doute pas de vrai pont-levis à cet endroit. Le restaurateur l'a ajouté parce qu'il trouvait cela plus convaincant. La part du vrai et la part de l'imagination, nous en reparlerons.",
+"photos": [
+{
+"f": "narb-1.jpg",
+"c": "La porte Narbonnaise en hiver",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Ciudadela%2C_Carcasona%2C_Francia%2C_2023-01-08%2C_DD_22-24_HDR.jpg"
+},
+{
+"f": "narb-2.jpg",
+"c": "Les tours en proue et la Vierge entre elles",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Ciudadela%2C_Carcasona%2C_Francia%2C_2023-01-07%2C_DD_155-157_HDR.jpg"
+},
+{
+"f": "narb-3.jpg",
+"c": "La porte de nuit",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Ciudadela%2C_Carcasona%2C_Francia%2C_2023-01-07%2C_DD_225-227_HDR.jpg"
+}
+],
+"dur": 117
+},
+{
+"id": "lices",
+"n": "Entre deux murailles",
+"fr": "Les Lices, Tour du Trésau",
+"lat": 43.2073,
+"lon": 2.36582,
+"r": 28,
+"m": 10,
+"tease": "L'espace entre les deux enceintes. Le meilleur endroit pour ressentir la taille de la forteresse, avec moins de monde que dans les ruelles.",
+"tip": "Les lices sont gratuites et toujours ouvertes. Les pavés glissent après la pluie.",
+"nxt": "Continuez entre les murailles en gardant le mur intérieur à votre gauche. Cherchez des bandes de brique rouge.",
+"t": "Vous êtes entre deux murailles. Cet espace s'appelle les lices. Les chevaliers s'y entraînaient, et pendant un siège, il devenait un piège. Celui qui avait franchi le premier mur se retrouvait à découvert, sous les tirs du second, plus haut.\nCarcassonne possède deux enceintes, environ trois kilomètres en tout, et une cinquantaine de tours. Une fois la forteresse achevée au treizième siècle, plus personne ne l'a prise d'assaut.\nLa grosse tour près de la porte s'appelle le Trésau, c'est-à-dire le trésor. Selon une version, les collecteurs d'impôts du roi y travaillaient. La tour la plus sûre pour l'affaire la plus importante.\nImaginez maintenant ce lieu il y a deux cents ans. Ici même, des dizaines de masures se serraient les unes contre les autres. Les habitants les plus pauvres y vivaient, dont beaucoup de tisserands. Ils s'adossaient aux remparts et prenaient les pierres des tours pour construire.\nAprès la paix avec l'Espagne, en seize cent cinquante-neuf, la frontière recula jusqu'aux Pyrénées et la forteresse devint inutile. Au milieu du dix-neuvième siècle, l'État était prêt à laisser démolir les murs. Un juriste et historien local les a sauvés : Jean-Pierre Cros-Mayrevieille. Il écrivit des lettres, chercha des soutiens et, avec l'écrivain Prosper Mérimée, alla frapper aux portes des ministères, jusqu'à obtenir gain de cause.\nLes remparts sont restés. Les habitants, eux, ont été expulsés plus tard, et les masures démolies. Sauver un monument a aussi un prix, et les cartes postales n'en parlent pas.",
+"photos": [
+{
+"f": "lices-1.jpg",
+"c": "La forteresse vue du ciel",
+"a": "Chensiyuan",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:1_carcassonne_aerial_2016.jpg"
+},
+{
+"f": "lices-2.jpg",
+"c": "Le passage entre les deux murailles",
+"a": "Gzen92",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Cit%C3%A9_-_remparts_et_lice_%28Carcassonne%29_%285%29.jpg"
+},
+{
+"f": "lices-3.jpg",
+"c": "Les lices, côté sud",
+"a": "Krzysztof Golik",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Ramparts_of_the_historic_fortified_city_of_Carcassone_05.jpg"
+}
+],
+"dur": 117
+},
+{
+"id": "roman",
+"n": "Le rempart gallo-romain",
+"fr": "Rempart gallo-romain",
+"lat": 43.20822,
+"lon": 2.365,
+"r": 35,
+"m": 8,
+"tease": "La partie la plus ancienne des murs, environ 1700 ans. Pour ceux qui aiment les détails : vous apprendrez à dater une pierre d'un coup d'œil.",
+"tip": "Passez la main sur les bandes de brique : c'est la partie la plus ancienne de la forteresse.",
+"nxt": "Revenez à la porte Narbonnaise et montez la rue Cros-Mayrevieille. En haut, tournez vers le Grand Puits.",
+"t": "Arrêtez-vous et examinez le mur intérieur. Cherchez l'endroit où la maçonnerie est faite de petites pierres, traversées par des bandes régulières de brique rouge. Vous l'avez ? Vous regardez le travail des Romains. Il a environ mille sept cents ans.\nL'Empire s'affaiblissait, les raids se multipliaient, et les villes s'habillaient de pierre. Les tours romaines sont faciles à reconnaître. Elles sont basses, arrondies à l'extérieur et plates à l'intérieur, comme un fer à cheval. Les bandes de brique égalisaient la maçonnerie et l'aidaient à ne pas se fissurer quand le sol s'affaissait.\nOn a longtemps cru que ces murs étaient l'œuvre des Wisigoths. Ils ont bien tenu la ville du cinquième au début du huitième siècle, mais ils ont surtout utilisé ce que Rome leur avait laissé.\nBaissez maintenant les yeux. Par endroits, sous la maçonnerie romaine, on voit de grosses pierres grossières, comme si la tour flottait au-dessus de ses fondations. C'est la trace du treizième siècle. Les ingénieurs du roi ont creusé le sol entre les murailles pour l'aplanir, et les vieux murs se sont retrouvés en l'air. Il a fallu glisser dessous de nouvelles fondations. Ici, l'ancien est donc en haut et le récent en bas. En archéologie, d'habitude, c'est l'inverse.\nEn quelques pas, on lit toute l'histoire de la ville. De petites pierres et de la brique : Rome. Des blocs lisses au centre bombé : les rois du treizième siècle. Et tout en haut, ce qui est trop régulier et trop propre : les restaurateurs.\nEssayez désormais de dater les pierres vous-mêmes. Après cela, la forteresse cesse d'être un décor.",
+"photos": [
+{
+"f": "roman-1.jpg",
+"c": "Une tour romaine",
+"a": "Pinpin",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:2005-08-24-Carcassonne-Tours_gallo-romaines.jpg"
+}
+],
+"dur": 121
+},
+{
+"id": "well",
+"n": "Le Grand Puits",
+"fr": "Le Grand Puits",
+"lat": 43.20737,
+"lon": 2.36419,
+"r": 22,
+"m": 5,
+"tease": "Le puits le plus célèbre de la Cité et la légende du trésor des Wisigoths au fond. Une halte de cinq minutes sur le chemin du château.",
+"tip": "Restaurants et boutiques tout autour. Les visiteurs se plaignent souvent des prix : lisez la carte avant de vous asseoir.",
+"nxt": "Le château comtal est à deux minutes à pied.",
+"t": "Voici le Grand Puits, l'un des plus anciens de la Cité. Sur une colline, l'eau, c'était la vie. La ville pouvait avoir les murs les plus épais de France, sans eau elle se serait rendue en deux semaines. Gardez cette idée en tête, elle vous servira au château.\nOn a mesuré la profondeur du puits plusieurs fois, et chaque fois le résultat était différent. Lors d'un nettoyage, au début du dix-neuvième siècle, on a compté plus de trente-neuf mètres. Un demi-siècle plus tard, Viollet-le-Duc en a trouvé trente. Où sont passés les neuf mètres ? Personne ne l'a vraiment expliqué. Le fond s'est sans doute envasé.\nLa légende a une explication plus intéressante. On raconte que les Wisigoths, en fuyant l'ennemi, ont jeté ici leurs trésors. Et quels trésors, puisqu'ils avaient pillé Rome en quatre cent dix. Certains ajoutent qu'il y avait même des objets du Temple de Jérusalem, rapportés autrefois par les légions romaines.\nA-t-on cherché ? Évidemment. On est descendu plusieurs fois. On a trouvé de la vase.\nRien ne prouve qu'un trésor ait existé ici. Mais l'idée a la vie dure, et les chercheurs d'or continuent de fouiller toute la région. Le lieu le plus célèbre est le village de Rennes-le-Château, à une heure de route vers le sud.\nRegardez la margelle du puits. Elle a environ sept cents ans. Des dizaines de générations se sont penchées vers l'eau, et sans doute chaque enfant y a-t-il jeté un caillou en comptant les secondes.",
+"photos": [
+{
+"f": "well-1.jpg",
+"c": "La place du Grand Puits",
+"a": "Joe Mabel",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Carcassonne_-_Place_du_Grands_Puits_01.jpg"
+}
+],
+"dur": 111
+},
+{
+"id": "castle",
+"n": "Le château comtal",
+"fr": "Château Comtal",
+"lat": 43.20697,
+"lon": 2.36385,
+"r": 28,
+"m": 60,
+"tease": "Une forteresse dans la forteresse, seule partie payante des remparts. Un musée, la vraie Dame Carcas et le chemin de ronde avec vue sur les Pyrénées. Si le temps manque, l'extérieur suffit.",
+"tip": "Seule partie payante des remparts : en hiver, environ 13 €, et la billetterie ferme avant le château. Fermé le 1er janvier, le 1er mai et le 25 décembre.",
+"nxt": "Traversez la Cité vers le sud jusqu'à la basilique Saint-Nazaire. On l'aperçoit derrière les tours.",
+"t": "C'est une forteresse à l'intérieur de la forteresse. Un fossé, un pont, une porte, ses propres tours. Le château a été bâti au douzième siècle par les vicomtes de la famille Trencavel, maîtres de ces terres.\nChose étrange : sa défense principale n'est pas tournée vers l'extérieur, mais vers la ville. Le fossé et le mur puissant ont été ajoutés au treizième siècle, quand l'envoyé du roi siégeait déjà ici. Le roi de France venait de conquérir ce pays et se méfiait de ses habitants. La garnison craignait ses propres citadins plus que l'ennemi du dehors.\nEn haut des murs, on voit des galeries de bois, les hourds. Elles dépassent vers l'extérieur, et leur plancher est percé de trous pour jeter des pierres sur ceux d'en bas. C'est une reconstitution, mais on construisait bien de telles galeries avant un siège.\nC'est ici, selon la tradition, que mourut le plus célèbre maître du château. Raymond-Roger Trencavel sortit négocier avec les croisés en août douze cent neuf et n'en revint pas libre. En novembre, il mourut en prison, à vingt-quatre ans seulement. Officiellement de dysenterie. Beaucoup n'y ont pas cru. Son histoire complète vous attend dans l'onglet Récits.\nFaut-il prendre un billet ? Ma réponse : oui, si vous avez une heure devant vous. À l'intérieur, il y a un musée lapidaire, la vraie Dame Carcas et surtout le chemin de ronde. C'est ce que les visiteurs apprécient le plus. De là-haut, on voit les Pyrénées, la Montagne Noire et les toits de tuiles de la ville basse. Si vous manquez de temps ou d'envie, continuez. Le plus beau bâtiment de la Cité est gratuit.",
+"price": "Environ 13 €, gratuit de l'extérieur",
+"photos": [
+{
+"f": "castle-1.jpg",
+"c": "Le château, le fossé et le pont depuis la place Saint-Jean",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Ciudadela%2C_Carcasona%2C_Francia%2C_2023-01-08%2C_DD_07-09_HDR.jpg"
+},
+{
+"f": "castle-2.jpg",
+"c": "Les hourds, galerie de combat en bois",
+"a": "Pinpin",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:France_carcassonne_hourds.jpg"
+},
+{
+"f": "castle-3.jpg",
+"c": "La cour intérieure",
+"a": "Krzysztof Golik",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Court_of_the_Ch%C3%A2teau_de_Carcassonne009.JPG"
+}
+],
+"dur": 120
+},
+{
+"id": "basil",
+"n": "La basilique Saint-Nazaire",
+"fr": "Basilique Saint-Nazaire",
+"lat": 43.20525,
+"lon": 2.36289,
+"r": 32,
+"m": 20,
+"tease": "Une moitié sombre et romane, une moitié gothique, presque toute en verre. Ses vitraux comptent parmi les plus beaux du Midi. À voir surtout par temps ensoleillé.",
+"tip": "Entrée libre. Fermeture possible à la mi-journée, vers 11h45-13h45, et vers 17h en hiver. Pas de visite pendant la messe.",
+"nxt": "Le théâtre de plein air est juste derrière la basilique, côté sud.",
+"t": "Entrez, si c'est ouvert, et arrêtez-vous sur le seuil. Vous êtes dans deux églises à la fois.\nPrès de la porte, il fait sombre. De grosses colonnes, une voûte en berceau, de petites fenêtres. C'est le style roman. En mille quatre-vingt-seize, le pape Urbain Deux est venu ici bénir le chantier. Un an plus tôt, il avait appelé l'Europe à la première croisade.\nRegardez maintenant devant vous. Les murs disparaissent presque, il ne reste que la lumière. C'est le gothique, fin du treizième et début du quatorzième siècle. Cette partie a été construite après la conquête, dans un style venu du nord avec le pouvoir royal. La victoire s'est écrite ici en langue d'architecte.\nLes vitraux passent pour être parmi les plus beaux du Midi. Cherchez l'Arbre de vie, avec le Christ crucifié parmi les branches. Venez quand il y a du soleil, les couleurs tombent alors jusque sur le sol.\nTrouvez aussi la dalle sculptée qui montre un siège. On y voit une machine de jet manœuvrée avec des cordes. Certains y reconnaissent le siège de Toulouse, où périt Simon de Montfort, le chef des croisés. Une pierre lancée par une telle machine l'atteignit à la tête. Selon la tradition, des femmes la servaient. Montfort fut d'abord enterré ici, puis ses restes furent transportés vers le nord quelques années plus tard.\nSortez et regardez la façade ouest. Des créneaux, comme sur une forteresse. C'est Viollet-le-Duc qui les a ajoutés. Il était convaincu que l'église faisait partie des fortifications. Les historiens d'aujourd'hui pensent qu'il se trompait.\nJusqu'au début du dix-neuvième siècle, c'était la cathédrale. Puis le titre est passé à une église de la ville basse. Vous la verrez encore aujourd'hui.",
+"photos": [
+{
+"f": "basil-1.jpg",
+"c": "La partie gothique de la basilique",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_San_Nazario%2C_Carcasona%2C_Francia%2C_2023-01-08%2C_DD_37-39_HDR.jpg"
+},
+{
+"f": "basil-2.jpg",
+"c": "La nef romane",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_San_Nazario%2C_Carcasona%2C_Francia%2C_2023-01-08%2C_DD_46-48_HDR.jpg"
+},
+{
+"f": "basil-3.jpg",
+"c": "Les vitraux au-dessus de l'autel",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_San_Nazario%2C_Carcasona%2C_Francia%2C_2023-01-08%2C_DD_61-63_HDR.jpg"
+}
+],
+"dur": 131
+},
+{
+"id": "theatre",
+"n": "Le théâtre Jean-Deschamps",
+"fr": "Théâtre Jean-Deschamps",
+"lat": 43.2048,
+"lon": 2.3623,
+"r": 28,
+"m": 5,
+"tease": "Une scène à ciel ouvert sous un rempart médiéval. Fermé hors saison : en hiver, vous pouvez sauter cette étape sans regret.",
+"tip": "Hors saison, le théâtre est en général fermé, mais on le voit de l'extérieur. Le festival a lieu en juillet.",
+"nxt": "Allez vers l'ouest, jusqu'à la porte d'Aude. Les ruelles y descendent en longeant le château.",
+"t": "Derrière la basilique se cache un théâtre à ciel ouvert. Il occupe l'emplacement d'un ancien cloître. Les chanoines s'y promenaient, lisaient et se taisaient. À la fin du dix-huitième siècle, pendant la Révolution, les galeries ont été détruites, et l'endroit est resté vide plus de cent ans.\nEn dix-neuf cent huit, la ville décida de donner un spectacle en plein air. On demanda à un architecte une construction provisoire, facile à démonter. Elle fut montée en moins d'un mois. On disait qu'elle accueillait près de cinq mille personnes. Le provisoire, comme souvent, s'est révélé le plus durable.\nEn guise de coulisses, un véritable mur médiéval. Aucun décorateur n'en peindrait un pareil. Quand on joue Shakespeare et que les martinets commencent à tourner au-dessus des tours, il n'y a rien à ajouter.\nLe théâtre porte le nom du comédien Jean Deschamps. Dans les années cinquante, il y a fondé un festival qu'il a longtemps dirigé. C'est aujourd'hui l'un des grands rendez-vous d'été du Midi.\nEt la forteresse a son propre spectacle. Chaque quatorze juillet, un immense feu d'artifice est tiré au-dessus des remparts. Au moment le plus fort, toute la Cité semble en flammes. La tradition remonte à la fin du dix-neuvième siècle. Des centaines de milliers de personnes viennent la voir.\nSi le théâtre est fermé, restez simplement une minute près du mur. C'est étonnamment calme, pour un lieu où les applaudissements tonnent chaque année.",
+"photos": [
+{
+"f": "theatre-1.jpg",
+"c": "Le théâtre sans spectateurs",
+"a": "Duch",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Carcassonne_-_Th%C3%A9%C3%A2tre.jpg"
+}
+],
+"dur": 109
+},
+{
+"id": "aude",
+"n": "La porte d'Aude",
+"fr": "Porte d'Aude",
+"lat": 43.20641,
+"lon": 2.36283,
+"r": 28,
+"m": 10,
+"tease": "La porte ouest, ses faux passages et son labyrinthe. La plus belle vue sur la rivière et la ville, surtout en fin de journée.",
+"tip": "Le meilleur endroit pour les photos, surtout le soir, face au couchant. La descente est raide et les pavés irréguliers.",
+"nxt": "Avant de descendre, passez entre les murailles à gauche de la porte, en regardant la rivière. Vous y trouverez la tour ronde de l'Inquisition.",
+"t": "Voici la porte ouest de la forteresse, et elle ne ressemble en rien à la porte Narbonnaise. Là-bas, l'entrée d'honneur. Ici, un labyrinthe.\nSuivez le chemin des yeux. Il serpente, tourne, grimpe. L'assaillant devait présenter aux tireurs tantôt un flanc, tantôt l'autre, tout en haletant après la montée. Les faux passages ne menaient nulle part. La porte se défendait par la ruse, pas par la force.\nEn bas, au pied de la colline, se dressait une énorme tour ronde, la barbacane. Un couloir fortifié y descendait depuis le château. Pourquoi ? Souvenez-vous du puits. Les assiégés ont besoin d'eau, et en bas coule l'Aude. Qui tenait la barbacane pouvait boire.\nEn septembre douze cent quarante, le fils du Trencavel mort en prison tenta de reprendre la ville de son père. Il n'attaqua pas les murs de front. Ses hommes creusèrent des tunnels sous les remparts. Les défenseurs écoutaient d'où venaient les coups et creusaient à leur rencontre. Une vraie guerre se livrait sous terre, dans le noir. Le siège dura environ un mois, puis l'armée royale arriva et Trencavel se retira. Après cela, le roi prit la seconde enceinte très au sérieux.\nLa barbacane a tenu jusqu'au début du dix-neuvième siècle, puis on l'a démontée pour ses pierres. Vous verrez bientôt ce qu'on a bâti à sa place.\nEt maintenant, retournez-vous. On voit l'Aude, le Pont Vieux et la ville basse, où nous irons ensuite. Si vous êtes là en fin de journée, prenez votre temps. Quand le soleil descend, la pierre devient couleur de miel, et aucune carte postale ne rend cela.",
+"photos": [
+{
+"f": "aude-1.jpg",
+"c": "La montée vers la porte d'Aude",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Ciudadela%2C_Carcasona%2C_Francia%2C_2023-01-08%2C_DD_13-15_HDR.jpg"
+},
+{
+"f": "aude-2.jpg",
+"c": "À l'intérieur du labyrinthe défensif",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Ciudadela%2C_Carcasona%2C_Francia%2C_2023-01-08%2C_DD_10-12_HDR.jpg"
+},
+{
+"f": "aude-3.jpg",
+"c": "Vue sur le château et la ville",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Ciudadela%2C_Carcasona%2C_Francia%2C_2023-01-07%2C_DD_170-172_HDR.jpg"
+}
+],
+"dur": 120
+},
+{
+"id": "inquis",
+"n": "La tour de l'Inquisition",
+"fr": "Tour de l'Inquisition",
+"lat": 43.20591,
+"lon": 2.36225,
+"r": 28,
+"m": 7,
+"tease": "L'histoire d'un moine qui s'est dressé contre l'Inquisition et a fait sortir des gens de prison. De l'extérieur, ce n'est qu'une tour : venez pour l'histoire.",
+"tip": "La tour se regarde de l'extérieur, depuis les lices. Le musée de l'Inquisition, rue Saint-Jean, est un établissement privé distinct.",
+"nxt": "Revenez à la porte d'Aude et descendez le sentier jusqu'à l'église Saint-Gimer.",
+"t": "La tour ronde devant vous porte un nom sombre. Elle a été bâtie au treizième siècle, quand Carcassonne était l'un des principaux foyers de l'Inquisition dans le Midi.\nOubliez les films avec des masques et des crochets. La véritable arme de l'Inquisition était plus ennuyeuse et plus effrayante. C'était l'archive. Un interrogatoire, une note, le nom d'un voisin, un autre interrogatoire. Les registres étaient gardés pendant des décennies, et l'on pouvait être convoqué pour des mots que sa grand-mère avait prononcés à table.\nLa peine la plus terrible était le bûcher, mais on condamnait plus souvent à la prison. Celle de Carcassonne avait un nom court : le Mur. Il y avait le mur large, où les prisonniers pouvaient marcher. Et le mur étroit, où l'on restait enchaîné, au pain et à l'eau. La prison n'était pas dans la tour même, mais à côté, hors de la forteresse, plus près de la rivière.\nEt voici une histoire à connaître. Un moine franciscain vivait ici, Bernard Délicieux. Il se mit à dire tout haut ce que chacun murmurait : les inquisiteurs condamnent des innocents, et les registres sont falsifiés. Il porta sa plainte jusqu'au roi. Et en août treize cent trois, les habitants marchèrent sur la prison, et les prisonniers en furent sortis.\nLa victoire fut brève. Délicieux fut arrêté, jugé, et en treize cent dix-neuf, condamné à la prison à vie. Où ? Dans ce même Mur. Il y mourut peu après.\nNous le connaissons grâce aux procès-verbaux de ses ennemis. L'archive qui devait détruire un homme a gardé sa voix.",
+"photos": [
+{
+"f": "inquis-1.jpg",
+"c": "Le côté ouest de la forteresse, où se trouve la tour",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Ciudadela%2C_Carcasona%2C_Francia%2C_2023-01-07%2C_DD_201-203_HDR.jpg"
+}
+],
+"dur": 119
+},
+{
+"id": "gimer",
+"n": "L'église Saint-Gimer",
+"fr": "Église Saint-Gimer",
+"lat": 43.20721,
+"lon": 2.36193,
+"r": 35,
+"m": 5,
+"tease": "Une église modeste, du même architecte que la restauration de la Cité. Sur le chemin du pont, dans un quartier calme, loin des touristes.",
+"tip": "Pas toujours ouverte. Autour, les ruelles agréables du quartier de la Barbacane, bien moins fréquentées.",
+"nxt": "Descendez à la rivière, puis longez-la vers la droite jusqu'au Pont Vieux.",
+"t": "Vous êtes là où s'élevait la grande barbacane, cette tour ronde qui gardait le chemin de l'eau. On a commencé à la démonter au début du dix-neuvième siècle, ses pierres ont servi ailleurs, et au milieu du siècle on a construit ici cette église.\nRegardez-la bien. Modeste, claire, sans toits pointus ni dragons. Et maintenant, devinez l'architecte. Oui, encore Viollet-le-Duc. Celui-là même à qui l'on reproche un excès d'imagination dans la forteresse. Il a restauré Notre-Dame de Paris, mais il a construit très peu d'églises neuves dans sa vie. En voici une. Elle a été consacrée en juin dix-huit cent cinquante-neuf.\nC'est assez amusant. Là-haut, il complétait le passé, et ici, en bas, pour une paroisse ordinaire, il a fait une chose simple, sans aucune pose.\nSaint Gimer, à qui l'église est dédiée, fut évêque de Carcassonne au dixième siècle. Selon la tradition, il est né ici même, dans ce quartier. On ne se souvient pas de lui pour des batailles ou des dragons. On raconte qu'il donna tous ses biens aux pauvres de la ville. Un saint d'ici pour les gens d'ici.\nRetournez-vous vers la forteresse. C'est d'en bas qu'on comprend le mieux ce que ressentait un soldat à qui l'on ordonnait de grimper. Remontez huit cents ans en arrière, levez la tête et demandez-vous : y seriez-vous allé ?",
+"photos": [
+{
+"f": "gimer-1.jpg",
+"c": "L'église sous la pente de la forteresse",
+"a": "John Samuel",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Gimer%2C_Carcassonne_05.jpg"
+},
+{
+"f": "gimer-2.jpg",
+"c": "L'église vue d'en haut, depuis les remparts",
+"a": "Falk2",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:S01_655_%C3%89glise_Saint-Gimer.jpg"
+}
+],
+"dur": 99
+},
+{
+"id": "pont",
+"n": "Le Pont Vieux",
+"fr": "Pont Vieux",
+"lat": 43.21025,
+"lon": 2.3591,
+"r": 70,
+"m": 10,
+"tease": "La vue de carte postale sur toute la forteresse. Un pont du XIVe siècle réservé aux piétons. S'il ne faut qu'un lieu pour vos photos, c'est celui-ci.",
+"tip": "Réservé aux piétons. Le soir, la vue sur la forteresse illuminée est superbe.",
+"nxt": "Traversez le pont et rejoignez le centre de la ville basse, jusqu'au portail des Jacobins. Comptez 10 à 12 minutes à pied.",
+"t": "Avancez jusqu'au milieu du pont et retournez-vous. La voilà, cette fameuse vue. Les remparts, les tours, les toits pointus au-dessus de la rivière.\nUn pont est mentionné ici dès le douzième siècle, mais l'actuel date surtout du quatorzième. Douze arches, plus de deux cents mètres. Observez-les : elles n'ont pas toutes la même largeur. On l'a construit et réparé par morceaux, et l'Aude a plusieurs fois repris sa part.\nPendant des siècles, ce fut le seul pont entre deux villes. Oui, deux. En haut la Cité, en bas la Bastide, et elles ne s'aimaient pas. La ville basse vendait du drap et s'enrichissait. La ville haute avait les murs, l'évêque et la fierté. Il y avait même autrefois une porte sur le pont, surmontée d'une croix. La porte a disparu, mais il y a toujours une croix. Cherchez-la.\nLes avancées au-dessus des piles ressemblent à de petits balcons. Elles permettaient au piéton de s'écarter au passage d'une charrette. Ce sont aujourd'hui les meilleurs endroits pour prendre des photos.\nPrès du pont, côté ville basse, se cache une minuscule chapelle, Notre-Dame de la Santé. C'est tout ce qui reste d'un ancien hôpital. Son nom rappelle une époque où l'on se soignait d'abord par la prière.\nEn treize cent cinquante-cinq, le prince anglais Édouard, surnommé le Prince Noir, arriva devant cette rivière. Les habitants lui proposèrent une énorme rançon. Il refusa, brûla la ville basse, puis regarda la forteresse que vous regardez en ce moment. Et il passa son chemin. Il n'a même pas essayé.",
+"photos": [
+{
+"f": "pont-1.jpg",
+"c": "Le Pont Vieux",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Puente_Viejo%2C_Carcasona%2C_Francia%2C_2023-01-07%2C_DD_213-215_HDR.jpg"
+},
+{
+"f": "pont-2.jpg",
+"c": "Le pont et la forteresse le soir",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Ciudadela_y_puente_Viejo%2C_Carcasona%2C_Francia%2C_2023-01-07%2C_DD_208-209_HDR.jpg"
+},
+{
+"f": "pont-3.jpg",
+"c": "La forteresse de nuit",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Ciudadela%2C_Carcasona%2C_Francia%2C_2023-01-07%2C_DD_216-218_HDR.jpg"
+}
+],
+"dur": 117
+},
+{
+"id": "michel",
+"n": "Portail des Jacobins et cathédrale Saint-Michel",
+"fr": "Portail des Jacobins, Cathédrale Saint-Michel",
+"lat": 43.21086,
+"lon": 2.35251,
+"r": 45,
+"m": 10,
+"tease": "L'entrée de la ville basse et une sévère cathédrale du gothique méridional. À voir si vous allez de toute façon vers le centre.",
+"tip": "La cathédrale est à quelques minutes du portail, au bord sud de la Bastide.",
+"nxt": "Suivez la rue tout droit vers le nord jusqu'à la place Carnot.",
+"t": "Bienvenue dans la Bastide Saint-Louis. C'est aussi une ville médiévale, même s'il n'y a pas une tour à chaque coin de rue.\nAprès le siège manqué de douze cent quarante, le roi Louis Neuf, le futur Saint Louis, punit les habitants des faubourgs qui avaient soutenu Trencavel. Les faubourgs au pied des remparts furent rasés. Quelques années plus tard, on permit aux gens de revenir, mais sur l'autre rive de l'Aude. Ainsi naquit une ville nouvelle.\nRegardez la carte. Les rues se croisent à angle droit, comme sur un échiquier. Ce n'est pas le dix-neuvième siècle, c'est le treizième. Une ville tracée à la règle.\nLe portail des Jacobins a été construit au dix-huitième siècle, à la place d'une ancienne porte de la ville. Son nom ne vient pas des révolutionnaires, mais des frères dominicains. En France, on les appelait depuis longtemps les Jacobins. C'est plus tard que le club politique, qui se réunissait dans leur couvent à Paris, a hérité de ce nom.\nNon loin d'ici se dresse la cathédrale Saint-Michel. Elle fut commencée au treizième siècle comme simple église paroissiale. Dehors, elle est sévère, presque fortifiée. Dedans, une seule nef, large et haute, sans rangées de colonnes. C'est ainsi qu'on construisait dans le Midi, pour que tous voient et entendent le prédicateur.\nAu début du dix-neuvième siècle, Saint-Michel a pris le titre de cathédrale à la basilique d'en haut. La ville basse l'avait définitivement emporté sur la haute. Il est vrai que les touristes contestent encore cette décision.",
+"photos": [
+{
+"f": "michel-1.jpg",
+"c": "Le portail des Jacobins",
+"a": "Krzysztof Golik",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Portail_des_Jacobins_in_Carcassonne_%281%29.jpg"
+},
+{
+"f": "michel-2.jpg",
+"c": "La cathédrale Saint-Michel",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Catedral%2C_Carcasona%2C_Francia%2C_2023-01-08%2C_DD_104-106_HDR.jpg"
+}
+],
+"dur": 114
+},
+{
+"id": "carnot",
+"n": "La place Carnot",
+"fr": "Place Carnot",
+"lat": 43.21297,
+"lon": 2.35223,
+"r": 45,
+"m": 15,
+"tease": "La place centrale du Carcassonne ordinaire, pas touristique : une fontaine avec Neptune, un marché, des cafés. Pratique pour déjeuner.",
+"tip": "Marché le mardi, le jeudi et le samedi matin. Un bon endroit pour un café : on n'y vit pas que du tourisme.",
+"nxt": "Le canal du Midi et la gare sont à 7-8 minutes, tout droit vers le nord.",
+"t": "Voici le cœur de la ville basse, et il bat ici depuis plus de sept siècles. La place Carnot est au croisement des deux rues principales. On l'appelait autrefois la place aux Herbes, car on y apportait légumes, verdure et fleurs. Le marché est toujours vivant.\nAu milieu se dresse un Neptune de marbre blanc. Il a été sculpté par des Italiens, les Barata père et fils, vers dix-sept cent soixante-dix. Que fait le dieu de la mer dans une ville à une heure de route de la côte ? Peut-être est-ce parce que l'eau était ici un luxe. Quand les fontaines ont enfin fonctionné, on a voulu fêter cela en grand.\nLa place n'a pas vu que des marchés. On y lisait les édits, on s'y réunissait pour les fêtes, et on y punissait.\nEt ce centre n'a pas été bâti par des chevaliers, mais par des drapiers. Aux dix-septième et dix-huitième siècles, le drap de Carcassonne partait par Marseille jusqu'à Istanbul et plus loin vers l'orient. C'est cet argent qui a payé les hôtels particuliers aux balcons de fer forgé des rues voisines. Jetez un œil par les portes ouvertes. Derrière une façade simple se cache souvent une cour avec un escalier.\nPrenez un café ici. Là-haut, vous étiez au musée, et ici, c'est une ville française ordinaire. On discute, on promène son chien, on achète du fromage. Si vous voulez un cassoulet, arrivez affamés. La portion est prévue pour quelqu'un qui vient de lever un siège.",
+"photos": [
+{
+"f": "carnot-1.jpg",
+"c": "La fontaine de Neptune",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Fuente_de_Neptuno%2C_plaza_de_Carnot%2C_Carcasona%2C_Francia%2C_2023-01-08%2C_DD_115.jpg"
+},
+{
+"f": "carnot-2.jpg",
+"c": "La place Carnot",
+"a": "Jondu11",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Place_Carnot_avec_la_Fontaine_de_Neptune.jpg"
+}
+],
+"dur": 107
+},
+{
+"id": "canal",
+"n": "Le canal du Midi",
+"fr": "Port du Canal du Midi",
+"lat": 43.2173,
+"lon": 2.35145,
+"r": 70,
+"m": 10,
+"tease": "Un canal du XVIIe siècle classé par l'UNESCO, une écluse et des bateaux. Un final tranquille près de la gare. Si vous êtes fatigués, vous pouvez passer.",
+"tip": "La Cité est à 30-35 minutes à pied. La gare est juste de l'autre côté du canal.",
+"nxt": "C'est la fin du parcours. Merci pour la balade !",
+"t": "Dernière étape de notre promenade. Voici le canal du Midi, l'un des chantiers les plus audacieux du dix-septième siècle.\nPierre-Paul Riquet n'était pas ingénieur, mais percepteur de l'impôt sur le sel. Il avait largement dépassé la cinquantaine quand il s'attaqua à un vieux rêve, qu'on prête déjà aux Romains : relier la Méditerranée à l'Atlantique pour éviter le tour de l'Espagne. La grande énigme était simple. Où trouver l'eau pour le point le plus haut du canal ? Riquet rassembla les ruisseaux de la Montagne Noire, celle que l'on voit au nord.\nJusqu'à douze mille personnes travaillèrent sur le chantier. Riquet y mit son propre argent, s'endetta et mourut quelques mois avant l'ouverture, en seize cent quatre-vingt.\nEt maintenant, l'ironie locale. On proposa à Carcassonne de faire passer le canal par la ville, à condition de payer un supplément. Les autorités refusèrent. Le canal passa à l'écart, les marchandises aussi. Pendant plus de cent ans, les habitants ont regardé l'argent flotter au loin. Finalement, le canal fut déplacé, à grands frais cette fois, et le port ouvrit au début du dix-neuvième siècle.\nAujourd'hui, le canal est classé par l'UNESCO, comme la forteresse. Deux sites du patrimoine mondial dans une seule petite ville.\nEt voilà. En quelques heures, vous êtes allés de la brique romaine aux écluses du dix-septième siècle. Vous avez vu une ville qu'on a sauvée par la ruse, brûlée, oubliée, démontée et remontée. Merci d'avoir marché avec moi. Et si vous entendez des cloches, pensez à Dame Carcas et à son cochon.",
+"photos": [
+{
+"f": "canal-1.jpg",
+"c": "L'écluse",
+"a": "Didier Descouens",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Carcassonne_-_L%27%C3%A9cluse_de_Carcassonne_vue_du_Pont_Marengo.jpg"
+},
+{
+"f": "canal-2.jpg",
+"c": "Le port",
+"a": "Didier Descouens",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Carcassonne_-_Le_port_de_Carcassonne_vu_du_pont_Marengo.jpg"
+},
+{
+"f": "canal-3.jpg",
+"c": "La berge du canal",
+"a": "Krzysztof Golik",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Canal_du_Midi_in_Carcassonne_01.jpg"
+}
+],
+"dur": 118
+}
+],
+"views": [
+{
+"id": "v-vines",
+"n": "Les vignes à l'est de la Cité",
+"fr": "Chemin de Sainte-Croix",
+"lat": 43.20125,
+"lon": 2.37056,
+"see": "Toute la forteresse au-dessus des rangs de vigne, sans voitures ni foule. En hiver, la vigne est nue.",
+"when": "Le matin, le soleil éclaire les remparts est. Le soir, il passe derrière la forteresse et la découpe en silhouette.",
+"how": "Depuis Dame Carcas, traversez le parking P0, longez le cimetière, puis suivez tout droit le chemin de Sainte-Croix. Environ 15 minutes à l'aller, 30 aller-retour, non comptées dans la durée du parcours.",
+"photos": [
+{
+"f": "v-vines-1.jpg",
+"c": "La forteresse derrière les vignes",
+"a": "agracier",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Carcassonne_-_View_over_Fields_-_panoramio.jpg"
+},
+{
+"f": "v-vines-2.jpg",
+"c": "Une vue proche depuis les vignes",
+"a": "Ad Meskens",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Carcassonne_21.jpg"
+}
+]
+},
+{
+"id": "v-jean",
+"n": "Place Saint-Jean",
+"fr": "Place Saint-Jean",
+"lat": 43.20778,
+"lon": 2.36369,
+"see": "Le château de profil : le fossé, le pont de pierre et les tours sur une même photo. Impossible depuis la billetterie.",
+"when": "Tôt le matin ou en fin de journée, quand il y a moins de monde.",
+"how": "À deux minutes de l'entrée du château, vers le nord, le long du fossé.",
+"photos": [
+{
+"f": "v-jean-1.jpg",
+"c": "Le château, le fossé et le pont depuis la place Saint-Jean",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Ciudadela%2C_Carcasona%2C_Francia%2C_2023-01-08%2C_DD_07-09_HDR.jpg"
+}
+]
+},
+{
+"id": "v-slope",
+"n": "La pente sous le château",
+"fr": "Église Saint-Gimer",
+"lat": 43.20715,
+"lon": 2.3618,
+"see": "Le château juste au-dessus de vous, sur sa pente herbeuse. Une forte contre-plongée.",
+"when": "En fin de journée : le couchant éclaire justement ce côté.",
+"how": "Près de l'église Saint-Gimer, qui est sur le parcours. Éloignez-vous un peu de l'église et tournez-vous vers le château.",
+"photos": [
+{
+"f": "v-slope-1.jpg",
+"c": "Le château au-dessus de la pente, à droite l'église Saint-Gimer",
+"a": "Lynx1211",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Cit%C3%A9_de_Carcassonne_et_%C3%89glise_Saint-Gimer_%281%29.jpg"
+}
+]
+},
+{
+"id": "v-dadaud",
+"n": "Des tours entre les maisons",
+"fr": "Rue Gustave Dadaud",
+"lat": 43.20897,
+"lon": 2.36363,
+"see": "Une ruelle ordinaire et deux tours au-dessus des toits. Une image intime, loin de la carte postale.",
+"when": "Par ciel dégagé : les tours se détachent bien sur le bleu.",
+"how": "En bas, près de la rue Trivalle, entre la forteresse et le Pont Vieux. À 5-6 minutes du pont.",
+"photos": [
+{
+"f": "v-dadaud-1.jpg",
+"c": "Les tours romaines au-dessus des toits",
+"a": "Txllxt TxllxT",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Carcassonne_-_Rue_Gustave_Dadaud_-_View_SE_towards_the_Citadel.jpg"
+}
+]
+},
+{
+"id": "v-neuf",
+"n": "Le Pont Neuf",
+"fr": "Pont Neuf",
+"lat": 43.2115,
+"lon": 2.3593,
+"see": "Le pont lui-même est banal, avec des voitures. Mais on y voit ensemble la rivière, le Pont Vieux et la forteresse.",
+"when": "Au crépuscule, quand l'éclairage s'allume. Fin décembre, vers 17h30-18h.",
+"how": "Le pont voisin, au nord du Pont Vieux, à 3-5 minutes par la berge.",
+"photos": [
+{
+"f": "v-neuf-1.jpg",
+"c": "La forteresse et le Pont Vieux au crépuscule",
+"a": "Lesueur André",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Cit%C3%A9_de_Carcassonne_depuis_Pont_Neuf.jpg"
+},
+{
+"f": "v-neuf-2.jpg",
+"c": "La même vue de jour",
+"a": "Draupnir3",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Cit%C3%A9_de_Carcassonne_from_the_Pont_Neuf.JPG"
+}
+]
+},
+{
+"id": "v-quai",
+"n": "Quai Bellevue",
+"fr": "Quai Bellevue",
+"lat": 43.20896,
+"lon": 2.3559,
+"see": "La forteresse de l'autre côté de la rivière, depuis une berge verte. L'office de tourisme conseille l'endroit pour un pique-nique.",
+"when": "En fin de journée, le soleil dans le dos.",
+"how": "Rive gauche de l'Aude, au sud du Pont Vieux, à 5 minutes. Nous n'avons pas trouvé de photo libre de droits prise d'ici.",
+"photos": []
+},
+{
+"id": "v-vincent",
+"n": "Le clocher Saint-Vincent",
+"fr": "Clocher Saint-Vincent",
+"lat": 43.21483,
+"lon": 2.35074,
+"see": "Une vue de tous côtés : les toits de la ville basse, la forteresse et, par temps clair, les Pyrénées.",
+"when": "L'après-midi, par temps clair.",
+"how": "À 5 minutes de la place Carnot, 232 marches. Entrée à partir de 2,50 €. Nous n'avons pas trouvé les horaires d'hiver : renseignez-vous à l'office de tourisme.",
+"photos": [
+{
+"f": "v-vincent-1.jpg",
+"c": "Le château depuis le clocher, au téléobjectif",
+"a": "Tylwyth Eldar",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Carcassonne_-_Vue_du_clocher_Saint-Vincent_38.jpg"
+},
+{
+"f": "v-vincent-2.jpg",
+"c": "Les toits de la ville basse",
+"a": "Tylwyth Eldar",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Carcassonne_-_Vue_du_clocher_Saint-Vincent_05.jpg"
+}
+]
+},
+{
+"id": "v-auriac",
+"n": "Le belvédère d'Auriac",
+"fr": "Aire du Belvédère d'Auriac, A61",
+"lat": 43.1934,
+"lon": 2.34472,
+"see": "Toute la forteresse au loin, parmi les champs et les collines.",
+"when": "En journée : le belvédère regarde vers le nord-est, le soleil est donc dans le dos l'après-midi.",
+"how": "En voiture seulement : une aire de l'autoroute A61, dans le sens Narbonne-Toulouse. Interdit d'y aller à pied.",
+"far": true,
+"photos": [
+{
+"f": "v-auriac-1.jpg",
+"c": "La forteresse depuis l'aire d'autoroute",
+"a": "Daniel Villafruela",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Carcassone-Vue_du_Belv%C3%A9d%C3%A8re_d%27Auriac-20120215.jpg"
+}
+]
+}
+],
+"extras": [
+{
+"id": "x-cathars",
+"n": "Qui étaient les cathares",
+"fr": "Les Cathares",
+"t": "Cette histoire s'écoute bien en chemin. Sans elle, on ne comprend pas Carcassonne.\nAu douzième siècle, un étrange christianisme se répandit dans le sud de la France. Nous appelons ses fidèles les cathares. Eux-mêmes disaient simplement : les bons hommes, les bons chrétiens.\nIls voyaient le monde comme une lutte entre deux principes. L'esprit venait du Dieu bon, la matière, le corps et la richesse, du mauvais. Leurs guides, qu'on appelle les parfaits, ne mangeaient donc pas de viande, ne combattaient pas, ne prêtaient pas serment et vivaient de leur travail. Les femmes pouvaient prêcher comme les hommes. Face aux riches évêques, cela impressionnait.\nL'Église de Rome envoya d'abord des prédicateurs. Puis, en douze cent huit, l'envoyé du pape fut assassiné, et Innocent Trois proclama la croisade. Pour la première fois, une expédition de cette ampleur marchait contre une terre chrétienne.\nOn promit aux barons du nord le pardon de leurs péchés et les terres des vaincus. Ils commencèrent par Béziers, en juillet douze cent neuf. La ville fut incendiée et ses habitants massacrés. C'est là que le légat aurait dit : tuez-les tous, Dieu reconnaîtra les siens. La phrase a été écrite plus tard, et nul ne sait si elle a été prononcée. Mais le massacre, lui, est réel.\nLa ville suivante sur la route était Carcassonne.\nLa guerre dura vingt ans. Puis vint l'Inquisition, qui acheva ce que l'épée n'avait pas fait. Le dernier parfait connu sur ces terres fut brûlé en treize cent vingt et un. Il s'appelait Guilhem Bélibaste.\nEt une précision importante. Carcassonne n'était pas un château cathare, même si les souvenirs l'affirment souvent. Ici vivaient des catholiques, des cathares et des juifs. C'est justement cette tolérance qui fut un crime aux yeux des vainqueurs.",
+"dur": 138
+},
+{
+"id": "x-trencavel",
+"n": "Le dernier vicomte : 1209",
+"fr": "Raymond-Roger Trencavel",
+"t": "Août douze cent neuf. La chaleur. L'armée des croisés approche de Carcassonne. Derrière elle, Béziers fume encore.\nLe maître de Carcassonne, Raymond-Roger Trencavel, a vingt-quatre ans. Il est catholique, mais il y a des cathares parmi ses sujets, et il refuse de les livrer.\nLe premier août, le siège commence. Les assaillants prennent vite les faubourgs et, surtout, coupent la ville de la rivière. Des milliers de paysans s'entassent derrière les murs avec leur bétail. Les puits baissent. La chaleur, les mouches, les enfants malades. Ce ne sont pas les catapultes qui brisent la ville, c'est la soif.\nLe roi d'Aragon, suzerain du jeune vicomte, vient tenter une négociation. Les croisés font une offre : le vicomte peut sortir avec onze personnes de son choix. Qu'il abandonne les autres. Selon un poème de l'époque, le roi répondit que cela se ferait le jour où un âne volerait dans le ciel. Trencavel refusa.\nDeux semaines plus tard, il sortit lui-même négocier. Comment fut-il pris ? Les chroniques divergent. Les unes disent qu'il s'est livré volontairement en otage, les autres qu'on a trahi la promesse de sûreté. Il ne revint pas.\nLes habitants ne furent pas tués, contrairement à Béziers. On leur ordonna de quitter la ville en laissant tout. Un chroniqueur écrit qu'ils sortirent en simple chemise, n'emportant que leurs péchés.\nLa ville revint à Simon de Montfort. Le dix novembre, Trencavel mourut en prison, dans son propre château. De dysenterie, dit-on. Le Midi n'y crut pas, et les troubadours le pleurèrent comme un homme assassiné.\nSon fils avait alors environ deux ans. Trois décennies plus tard, il reviendrait avec une armée sous ces mêmes murs. Et il perdrait.",
+"dur": 134
+},
+{
+"id": "x-violet",
+"n": "Vraie forteresse ou décor ?",
+"fr": "Viollet-le-Duc",
+"t": "On l'entend souvent ici : ce n'est pas le Moyen Âge, c'est un Disneyland français. Est-ce vrai ? À moitié.\nQuand Eugène Viollet-le-Duc s'est mis au travail, dans les années dix-huit cent cinquante, les murs étaient debout, mais le haut de nombreuses tours avait disparu, il n'y avait plus de toits, et des gens vivaient entre les murailles. Il mesura, dessina, fouilla. Puis il reconstruisit. Sa devise est connue : restaurer un édifice, c'est le rétablir dans un état complet qui peut n'avoir jamais existé. C'est lui-même qui l'avoue.\nLa plus grande querelle porte sur les toits. Regardez ces cônes gris et pointus. C'est de l'ardoise, comme dans le nord de la France. Dans le Midi, on couvre en tuiles rouges, avec une pente douce. Les critiques s'indignaient : vous avez bâti un château du nord sous le soleil du sud. L'architecte répondait que les maîtres d'œuvre du roi venaient du nord et que les fouilles avaient livré des morceaux d'ardoise.\nAu vingtième siècle, une partie des toits des tours les plus anciennes, les romaines, a été refaite en tuiles. Vous voyez donc les deux versions côte à côte. Rouges et plats, gris et pointus. La querelle s'est figée sur les toits.\nAlors, quelle est la part du vrai ? Le bas et le milieu des murs sont pour l'essentiel anciens. Les créneaux, les toits, les parties hautes sont pour l'essentiel récents. Viollet-le-Duc est mort en dix-huit cent soixante-dix-neuf, et les travaux ont duré jusqu'au début du vingtième siècle.\nSans lui, il y aurait ici des ruines, ou rien du tout. Avec lui, nous avons une vérité belle et un peu embellie. En dix-neuf cent quatre-vingt-dix-sept, l'UNESCO a reconnu la valeur de la forteresse et aussi de cette restauration.",
+"dur": 130
+},
+{
+"id": "x-culture",
+"n": "Un jeu, Robin des Bois et des cercles jaunes",
+"fr": "Carcassonne aujourd'hui",
+"t": "Une histoire légère pour la route, ou pour la file d'attente du glacier.\nSi vous aimez les jeux de société, le nom de Carcassonne vous est familier. Un professeur de musique allemand, Klaus-Jürgen Wrede, visita la région, fut inspiré par les châteaux et inventa un jeu où l'on assemble des carrés pour former des routes, des villes et des monastères. Il est sorti en l'an deux mille, a été élu jeu de l'année en Allemagne et s'est vendu à des millions d'exemplaires. Pour beaucoup de gens dans le monde, Carcassonne est d'abord une boîte sur une étagère, et seulement ensuite une ville.\nLe cinéma est passé par là aussi. Une partie des scènes de Robin des Bois, prince des voleurs, avec Kevin Costner, a été tournée ici. Cherchez la porte Narbonnaise et l'entrée du château comtal. Un héros anglais, un acteur américain, une forteresse française. Nottingham était très convaincant.\nEt au printemps deux mille dix-huit, les Carcassonnais se sont réveillés avec des remparts jaunes. L'artiste Felice Varini avait collé des bandes de film éclatant sur les murs et les tours de l'ouest. De près, c'était le désordre. Mais depuis un point précis, près de la porte d'Aude, les bandes formaient des cercles parfaits. On fêtait ainsi les vingt ans d'inscription à l'UNESCO. Certains habitants étaient ravis, d'autres signaient des pétitions. Le film a été retiré à l'automne, mais des traces de colle sont restées plus longtemps par endroits.\nEt pour finir, l'orgueil local. Au dix-neuvième siècle, le poète Gustave Nadaud écrivit une chanson sur un vieux paysan qui rêva toute sa vie de voir Carcassonne et n'y arriva jamais. Le refrain répétait : je n'ai jamais vu Carcassonne.\nVous, désormais, vous ne pouvez plus le dire.",
+"dur": 130
+}
+],
+"tips": [
+{
+"h": "Quand partir en hiver",
+"p": "Fin décembre, le soleil se couche vers 17h20. Partez au plus tard à 13h : la porte d'Aude et le Pont Vieux tomberont alors dans la lumière du soir."
+},
+{
+"h": "Château comtal et remparts",
+"p": "En hiver, environ 9h30-17h, la billetterie ferme plus tôt. Plein tarif environ 13 €, mais une source indique 11,50 €. Fermé le 1er janvier, le 1er mai et le 25 décembre. L'entrée est parfois gratuite le premier dimanche de certains mois d'hiver. Vérifiez avant de partir :",
+"a": [
+"site du château",
+"https://www.remparts-carcassonne.fr/"
+]
+},
+{
+"h": "Fêtes 2026-2027",
+"p": "« La Magie de Noël » dure du 2 décembre 2026 au 3 janvier 2027 : marché et manèges dans la Bastide. Un spectacle de lumières est annoncé au château à 18h et 19h, 5 €. Le programme peut changer."
+},
+{
+"h": "Où se garer",
+"p": "Le plus proche de la porte Narbonnaise : le parking payant P0 Delteil. Côté rivière : P2 Porte d'Aude, puis une montée raide. Le parcours finit dans la ville basse ; comptez 30 à 35 minutes à pied pour revenir à la Cité."
+},
+{
+"h": "Ce qu'en disent les visiteurs",
+"p": "Ils louent surtout le chemin de ronde et la vue. Ils se plaignent de la foule en été, des boutiques de souvenirs et de restaurants « médiévaux » moyens. Certains parlent franchement d'un « Disneyland médiéval ». Plus de calme le matin, en hiver et dans les lices."
+},
+{
+"h": "À emporter",
+"p": "Des chaussures qui ne glissent pas, une batterie externe et des écouteurs. Le GPS et l'écran allumé vident vite la batterie. Il y a souvent du vent là-haut."
+},
+{
+"h": "Sources",
+"p": "Office de tourisme de Carcassonne, Centre des monuments nationaux, base Mérimée, archives de l'Aude, Wikipédia en français, avis Petit Futé et Tripadvisor. Vérifié le 27 décembre 2026. Carte : contributeurs OpenStreetMap. Photos : Wikimedia Commons, auteurs indiqués sous chaque image. Voix de synthèse."
+}
+]
+}

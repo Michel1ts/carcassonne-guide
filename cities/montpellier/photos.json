@@ -1,0 +1,111 @@
+{
+ "gare": [
+  {
+   "f": "gare-1.jpg",
+   "c": "Зал вокзалу Сен-Рок",
+   "a": "Gares&connexions279",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:La_gare_de_Montpellier_Saint-Roch_-_Le_hall_%28Mai_2016%29.jpg"
+  },
+  {
+   "f": "gare-2.jpg",
+   "c": "Вокзал згори",
+   "a": "G.Mannaerts",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Gare_saint_roch_Montpellier.jpg"
+  }
+ ],
+ "babote": [
+  {
+   "f": "babote-1.jpg",
+   "c": "Вежа Бабот: мур унизу, обсерваторія вгорі",
+   "a": "Christophe.Finot",
+   "l": "CC BY-SA 2.5",
+   "u": "https://commons.wikimedia.org/wiki/File:Montpellier_-_Tour_de_la_Babote.jpg"
+  }
+ ],
+ "roch": [
+  {
+   "f": "roch-1.jpg",
+   "c": "Намальований фасад навпроти церкви",
+   "a": "Chabe01",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Fresque_Place_Saint_Roch_-_Montpellier_%28FR34%29_-_2021-07-12_-_1.jpg"
+  },
+  {
+   "f": "roch-2.jpg",
+   "c": "Церква Сен-Рок без шпилів",
+   "a": "Henk Monster",
+   "l": "CC BY 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Church_Saint-Roch_for_the_pilgrims_to_Santiago_da_Compostella_-_panoramio.jpg"
+  }
+ ],
+ "fer": [
+  {
+   "f": "fer-1.jpg",
+   "c": "Кольорові сходи вулиці Бра-де-Фер",
+   "a": "Tenvalzoo",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Rue_du_bras_de_fer_mtp.jpg"
+  },
+  {
+   "f": "fer-2.jpg",
+   "c": "Вулиця Бра-де-Фер",
+   "a": "Fagairolles 34",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Montpellier_rue_Bras_de_Fer.JPG"
+  }
+ ],
+ "halles": [
+  {
+   "f": "halles-1.jpg",
+   "c": "Площа Кастеллан",
+   "a": "jit bag",
+   "l": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Place_Castellane_%284507870582%29.jpg"
+  }
+ ],
+ "mikve": [
+  {
+   "f": "mikve-1.jpg",
+   "c": "Басейн мікве під будинком",
+   "a": "Bruno Barral",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:MikveMontpellierEte2022_1.jpg"
+  },
+  {
+   "f": "mikve-2.jpg",
+   "c": "Мікве зсередини",
+   "a": "GFreihalter",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Montpellier_%2834%29_Mikv%C3%A9_998.jpg"
+  }
+ ],
+ "canourgue": [
+  {
+   "f": "canourgue-1.jpg",
+   "c": "Фонтан з єдинорогами",
+   "a": "John Fanny",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Fontaine_des_Licornes_%C3%A0_la_Place_de_la_Canourgue.jpg"
+  },
+  {
+   "f": "canourgue-2.jpg",
+   "c": "Фонтан і сад площі",
+   "a": "GFreihalter",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Montpellier_%2834%29_Place_de_la_Canourgue_074.jpg"
+  }
+ ],
+ "cath": [],
+ "jardin": [],
+ "arc": [],
+ "peyrou": [],
+ "fabre": [],
+ "comedie": [],
+ "v-arceaux": [],
+ "v-terrasse": [],
+ "v-foch": [],
+ "v-canourgue": [],
+ "v-graces": []
+}

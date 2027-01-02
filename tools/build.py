@@ -59,7 +59,7 @@ for p in sorted(x for x in (R/'src').glob('*.json') if x.stem.count('.')==0):
         b=f.read_bytes();files.append(dict(p=w,b=len(b),h=hashlib.sha256(b).hexdigest()[:10]))
     ver=hashlib.sha256(''.join(f['p']+f['h'] for f in files).encode()).hexdigest()[:10];size=sum(f['b'] for f in files)
     (D/'files.json').write_text(json.dumps(dict(version=ver,bytes=size,files=files)),encoding='utf-8',newline='\n')
-    cov=ph.get(c.get('cover'),[])
+    cov=ph.get(c.get('cover'),[]) or next((l for l in ph.values() if l),[])
     index.append(dict(id=c['id'],name=c['name'],region=c['region'],blurb=c['blurb'],stops=len(c['stops']),hours=c['hours'],cover=f"photos/{cov[0]['f']}" if cov else None,version=ver,bytes=size,**({'fr':{k:fr[k] for k in('name','region','blurb')}} if fr else {})))
     print(c['name'],f'{size/1048576:.1f} МБ',len(files),'файлів')
 (R/'cities/index.json').write_text(json.dumps(index,ensure_ascii=False,indent=1),encoding='utf-8',newline='\n')

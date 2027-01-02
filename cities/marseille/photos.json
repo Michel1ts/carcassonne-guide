@@ -1,0 +1,45 @@
+{
+ "gare": [
+  {
+   "f": "gare-1.jpg",
+   "c": "Парадні сходи вокзалу",
+   "a": "Robert Valette",
+   "l": "GFDL / CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Escalier_de_la_gare_Marseille-Saint-Charles.JPG"
+  },
+  {
+   "f": "gare-2.jpg",
+   "c": "Скульптура «Колонії в Азії» біля підніжжя сходів",
+   "a": "Jefunky",
+   "l": "CC0",
+   "u": "https://commons.wikimedia.org/wiki/File:Colonies_d%27Asie%2C_statue_de_Louis_Botinelly_pour_l%27Escalier_monumental_de_la_gare_de_Marseille-Saint-Charles%2C_mai_2025.jpg"
+  }
+ ],
+ "noailles": [
+  {
+   "f": "noailles-1.jpg",
+   "c": "Площа біля ринку Ноай і станції метро",
+   "a": "IngolfBLN",
+   "l": "CC BY-SA 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Marseille_-_M%C3%A9tro_%26_Tramway_-_Noailles_%287537853682%29.jpg"
+  }
+ ],
+ "canebiere": [],
+ "antique": [],
+ "port": [],
+ "auffes": [],
+ "pharo": [],
+ "victor": [],
+ "garde": [],
+ "jean": [],
+ "mucem": [],
+ "major": [],
+ "charite": [],
+ "panier": [],
+ "mairie": [],
+ "v-steps": [],
+ "v-rive": [],
+ "v-pont": [],
+ "v-pharo": [],
+ "v-laurent": []
+}

@@ -7,8 +7,61 @@
   "stops": 15,
   "hours": 4,
   "cover": "photos/lices-1.jpg",
-  "version": "1df1299b03",
-  "bytes": 18345363
+  "version": "bd27df68ac",
+  "bytes": 34414533,
+  "fr": {
+   "name": "Carcassonne",
+   "region": "France, Occitanie",
+   "blurb": "Une forteresse médiévale à double enceinte, un vieux pont et la ville basse au bord du canal du Midi."
+  }
+ },
+ {
+  "id": "colmar",
+  "name": "Кольмар",
+  "region": "Франція, Ельзас",
+  "blurb": "Ельзаське місто фахверкових будинків над водою: Ізенгаймський вівтар, вкрадена Мадонна й батьківщина автора статуї Свободи.",
+  "stops": 12,
+  "hours": 4,
+  "cover": "photos/venise-1.jpg",
+  "version": "63145f37ba",
+  "bytes": 24178175,
+  "fr": {
+   "name": "Colmar",
+   "region": "France, Alsace",
+   "blurb": "Une ville alsacienne de maisons à colombages au bord de l'eau : le retable d'Issenheim, une Madone volée et le berceau de l'auteur de la statue de la Liberté."
+  }
+ },
+ {
+  "id": "marseille",
+  "name": "Марсель",
+  "region": "Франція, Прованс — Альпи — Лазурний берег",
+  "blurb": "Найстаріше місто Франції: Старий порт, Добра Мати на горі, рибальське село під мостом, Мусем і вулички Паньє.",
+  "stops": 15,
+  "hours": 8,
+  "cover": "photos/gare-1.jpg",
+  "version": "b14ca799bf",
+  "bytes": 24073196,
+  "fr": {
+   "name": "Marseille",
+   "region": "France, Provence-Alpes-Côte d'Azur",
+   "blurb": "La plus vieille ville de France : le Vieux-Port, la Bonne Mère, un village de pêcheurs sous un pont, le Mucem et les ruelles du Panier."
+  }
+ },
+ {
+  "id": "montpellier",
+  "name": "Монпельє",
+  "region": "Франція, Окситанія",
+  "blurb": "Середньовічні вулички, медична школа, якій понад вісімсот років, королівська площа з акведуком і три грації. Від вокзалу до трамвая на автовокзал.",
+  "stops": 13,
+  "hours": 4,
+  "cover": "photos/gare-1.jpg",
+  "version": "a60906b596",
+  "bytes": 22428416,
+  "fr": {
+   "name": "Montpellier",
+   "region": "France, Occitanie",
+   "blurb": "Ruelles médiévales, une école de médecine de plus de huit cents ans, une place royale avec son aqueduc et les Trois Grâces. De la gare au tram qui mène à la gare routière."
+  }
  },
  {
   "id": "sete",
@@ -18,7 +71,12 @@
   "stops": 15,
   "hours": 8,
   "cover": "photos/royal-1.jpg",
-  "version": "6604e2dc0a",
-  "bytes": 20852325
+  "version": "c680d311f7",
+  "bytes": 37290358,
+  "fr": {
+   "name": "Sète",
+   "region": "France, Occitanie",
+   "blurb": "Un port de pêche entre mer et lagune : des canaux, des jouteurs, un poulpe devant la mairie, Paul Valéry et Georges Brassens."
+  }
  }
 ]

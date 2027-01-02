@@ -1,0 +1,533 @@
+{
+"id": "colmar",
+"name": "Colmar",
+"core": 12,
+"origin": [
+48.0755,
+7.3545
+],
+"stops": [
+{
+"id": "gare",
+"n": "Gare de Colmar",
+"fr": "Gare de Colmar",
+"lat": 48.07262,
+"lon": 7.34745,
+"r": 50,
+"m": 5,
+"tease": "Un beffroi à horloge et toute l'ambition de l'Empire allemand. À Gdańsk, une gare lui ressemble beaucoup.",
+"tip": "Mémorisez le chemin : vous reviendrez ici. Nous n'avons pas pu confirmer l'existence d'une consigne dans la gare ; d'autres adresses figurent dans les conseils.",
+"nxt": "Quittez la gare vers le centre, au nord-est, jusqu'au parc du Champ de Mars. Comptez une dizaine de minutes.",
+"t": "Bonjour Colmar ! Si vous êtes arrivés en car, vous voici devant la gare. Ne partez pas trop vite, et regardez cette tour à horloge.\nLa gare a ouvert le 1er mai 1907. À cette date, Colmar n'était pas française : depuis 1871, l'Alsace appartenait à l'Empire allemand. L'Empire construisait ici de grandes gares bien visibles, pour montrer qui était le maître du pays.\nLe modèle, c'est la gare centrale de Gdańsk, aujourd'hui en Pologne. Alors si vous avez une impression de déjà-vu, vous n'avez peut-être pas tort.\nLes styles se mélangent sans complexe : un peu de gothique, un peu de Renaissance, un peu d'Art nouveau. La tour mesure 36 mètres. Depuis 1984, le bâtiment est protégé au titre des monuments historiques.\nC'est une bonne entrée en matière. À Colmar, tout est un peu français et un peu allemand. La cuisine a son caractère, et le dialecte est plus proche de l'allemand.\nAllons vers le centre. Quatre heures nous attendent, avec un immense chef-d'œuvre, une Madone volée et le père de la statue de la Liberté.",
+"photos": [
+{
+"f": "gare-1.jpg",
+"c": "La gare de Colmar et sa tour à horloge",
+"a": "Rolf Kranz",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Colmar%2C_Bahnhof.jpg"
+},
+{
+"f": "gare-2.jpg",
+"c": "Un quai sous son ancienne marquise",
+"a": "sergei.gussev",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Colmar_June_2023_Sergei_Gussev_86.jpg"
+}
+],
+"dur": 85
+},
+{
+"id": "bruat",
+"n": "Fontaine Bruat",
+"fr": "Fontaine Bruat",
+"lat": 48.07559,
+"lon": 7.35275,
+"r": 35,
+"m": 5,
+"tease": "Un amiral signé par l'auteur de la statue de la Liberté. Albert Schweitzer racontait que l'une des figures de pierre avait compté dans sa vie.",
+"tip": "En hiver, la fontaine peut être à sec. Tout près, place Rapp, un autre monument de Bartholdi.",
+"nxt": "Traversez la place Rapp et continuez vers le nord. Le musée Unterlinden est à sept minutes.",
+"t": "Vous êtes au Champ de Mars. Sur la fontaine se dresse l'amiral Armand Joseph Bruat. Il est né à Colmar, loin de toute mer, et il a pourtant commandé une flotte française.\nLe monument est l'œuvre d'un autre Colmarien, Auguste Bartholdi. À l'inauguration, en 1864, le sculpteur a trente ans. La statue de la Liberté, ce sera vingt-deux ans plus tard.\nAutour de l'amiral, Bartholdi avait assis quatre figures, les quatre parties du monde. L'Afrique avait les traits d'un homme triste et pensif.\nDes années après, un garçon de la vallée voisine s'est arrêté devant elle. Il s'appelait Albert Schweitzer. Il a raconté plus tard combien cette tristesse l'avait frappé. Schweitzer est devenu médecin, il est parti au Gabon, y a fondé un hôpital et a reçu le prix Nobel de la paix. Bien sûr, une statue n'explique pas toute une vie. Mais c'est lui-même qui en parlait.\nEn 1940, les nazis ont détruit la fontaine. L'amiral a survécu. Le sculpteur Choain a créé de nouvelles figures, et le monument a été relevé en 1958. Voilà pourquoi elles paraissent plus modernes que l'amiral.\nLa tête de la première Afrique, elle, existe toujours. Elle se trouve au musée Bartholdi, devant lequel nous passerons.",
+"photos": [
+{
+"f": "bruat-1.jpg",
+"c": "Le Champ de Mars en hiver, l'amiral Bruat au fond",
+"a": "Gzen92",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Champ-de-Mars_%28Colmar%29.jpg"
+},
+{
+"f": "bruat-2.jpg",
+"c": "La tête de l'Afrique de la première fontaine, musée Bartholdi",
+"a": "Edelseider",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Bartholdi%2C_T%C3%AAte_de_l%27Afrique_%281%29.jpg"
+}
+],
+"dur": 97
+},
+{
+"id": "unter",
+"n": "Musée Unterlinden",
+"fr": "Musée Unterlinden",
+"lat": 48.07965,
+"lon": 7.3555,
+"r": 45,
+"m": 65,
+"price": "14 €, 17 € avec audioguide",
+"tease": "On vient du monde entier pour le retable d'Issenheim, une peinture faite pour des gens atteints d'un mal terrible.",
+"tip": "Le 3 janvier, le musée ouvre à 9 h, d'après son site. Commencez par le retable, dans la chapelle, puis le cloître, et le reste ensuite. Repartez à 10 h 30. Ce jour-là, le café du musée est fermé et la boutique ouvre à 11 h.",
+"nxt": "En sortant, rejoignez le début de la rue des Têtes. La maison aux cent visages est à deux minutes.",
+"t": "Ici vivaient autrefois des dominicaines. Unterlinden veut dire « sous les tilleuls ». Après la Révolution, le couvent est devenu une caserne, puis, en 1853, un musée.\nSi vous avez peu de temps, allez droit à la chapelle. C'est là que se trouve le retable d'Issenheim, peint par Matthias Grünewald au début du XVIe siècle. Les sculptures sont de Nicolas de Haguenau.\nLe premier choc peut être rude. Le Christ en croix est immense, verdâtre, la peau couverte de plaies, les doigts crispés. Mais pensez à ceux qui le regardaient.\nLe retable se trouvait dans un couvent, à Issenheim. Les moines y soignaient le feu de saint Antoine, une intoxication due au seigle contaminé. Les bras et les jambes brûlaient, noircissaient, se détachaient. Le malade regardait le tableau et voyait un Dieu qui souffrait comme lui.\nMaintenant, faites le tour. Autrefois, on ouvrait les volets pour les fêtes. Derrière les ténèbres se cachait la Résurrection : le Christ s'élève dans un cercle de lumière, et sa peau est redevenue pure. C'était une promesse. Vous aurez mal, mais ce n'est pas la fin.\nCherchez encore la tentation de saint Antoine. Au milieu des monstres, en bas, un homme au ventre gonflé est couvert d'ulcères. Le peintre semble avoir vu cette maladie de près.\nPuis sortez dans le cloître gothique et restez-y un moment. Après cela, on en a besoin.",
+"photos": [
+{
+"f": "unter-1.jpg",
+"c": "Le retable d'Issenheim",
+"a": "Matthias Grünewald (1480–1528)",
+"l": "CC0 / Public domain / PDM",
+"u": "https://commons.wikimedia.org/wiki/File:Isenheim_Altarpiece_-_In_situ_%28cropped%29.jpg"
+},
+{
+"f": "unter-2.jpg",
+"c": "Le retable dans la chapelle du couvent",
+"a": "Claude Le Berre from Selestat, France",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Chapel_of_Mus%C3%A9e_d%27Unterlinden_with_Isenheim_altarpiece.jpg"
+}
+],
+"dur": 108
+},
+{
+"id": "tetes",
+"n": "Maison des Têtes",
+"fr": "Maison des Têtes",
+"lat": 48.07856,
+"lon": 7.35553,
+"r": 25,
+"m": 5,
+"tease": "Cent six visages sur une seule façade : des grimaces, des barbes, des bouches grandes ouvertes. Et tout en haut, un tonnelier de Bartholdi.",
+"tip": "On la voit mieux depuis le trottoir d'en face. À l'intérieur, un hôtel et un restaurant : inutile d'entrer.",
+"nxt": "Continuez dans la rue, puis tournez vers la place des Dominicains. C'est à trois minutes.",
+"t": "Levez la tête. On vous observe. Là aussi, et encore plus haut. Cette façade compte cent six visages, d'où son nom : la maison des Têtes.\nElle a été construite en 1609 pour le marchand Anton Burger. Il a fait démolir la maison de son père pour en bâtir une que personne ne pourrait ignorer. C'est réussi. Plus tard, Burger est devenu l'un des dirigeants de la ville.\nRegardez l'oriel, au milieu. Il y a des grimaces sur chaque montant : l'un ricane, l'autre tire une drôle de mine, un troisième montre les dents. Ce qu'elles signifient ? Je n'ai pas trouvé d'explication solide. Peut-être rien du tout. Le client était riche, et l'artisan avait de l'humour.\nLa belle époque de Burger n'a pas duré. La pression sur les protestants montait dans la région, et il a fui à Bâle.\nRegardez maintenant tout en haut. Un petit tonnelier s'y tient. On l'a ajouté au début du XXe siècle, quand la maison abritait la bourse aux vins. Vous connaissez déjà l'auteur : Auguste Bartholdi. Oui, après la géante de New York, il a fait un tout petit bonhomme pour sa ville natale.\nJe vous propose un jeu. Trouvez le visage qui ressemble à quelqu'un que vous connaissez. Sur cent six, il y en a forcément un.",
+"photos": [
+{
+"f": "tetes-1.jpg",
+"c": "La façade de la maison des Têtes",
+"a": "francois from Strasbourg, france",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Maison_des_T%C3%AAtes_2.jpg"
+},
+{
+"f": "tetes-2.jpg",
+"c": "L'oriel et ses grimaces",
+"a": "Jean-Pol GRANDMONT",
+"l": "GFDL / CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:0_Colmar_-_La_Maison_des_T%C3%AAtes_%282%29.jpg"
+}
+],
+"dur": 95
+},
+{
+"id": "domin",
+"n": "Église des Dominicains",
+"fr": "Église des Dominicains",
+"lat": 48.07828,
+"lon": 7.35654,
+"r": 30,
+"m": 15,
+"price": "Payant ; ancien tarif connu : 2 €, tarif actuel non confirmé",
+"tease": "Ici se trouve la Vierge au buisson de roses, volée en janvier 1972 et introuvable pendant près d'un an et demi.",
+"tip": "Le dimanche, 10 h – 13 h, caisse jusqu'à 12 h 45, d'après l'office de tourisme. Aucune fermeture d'hiver n'y est signalée, mais une autre source parle d'une saison qui s'arrête fin décembre. Si c'est fermé, écoutez l'histoire devant la porte.",
+"nxt": "Allez vers le sud-est, jusqu'à la grande église. C'est à deux minutes.",
+"t": "De l'extérieur, cette église est simple, presque sévère. C'est voulu. Les Dominicains étaient un ordre mendiant, et le luxe ne leur convenait pas. Le chantier a commencé au XIIIe siècle.\nLe bâtiment a eu une vie mouvementée. La Révolution y a entreposé de l'artillerie, puis on y a vendu du blé. Les vitraux du XIVe siècle ont survécu à tout cela.\nMais l'essentiel est dans le chœur : la Vierge au buisson de roses. Martin Schongauer l'a peinte en 1473. Il vivait dans cette ville, et toute l'Europe connaissait ses gravures. Le jeune Albrecht Dürer a fait le voyage jusqu'à Colmar pour le rencontrer. Trop tard : le maître venait de mourir.\nRegardez bien. La robe rouge, le fond d'or, les oiseaux parmi les roses. La mère et l'enfant s'enlacent, mais leurs regards se séparent. On dirait qu'elle sait déjà la suite.\nLe tableau appartient à l'église voisine, Saint-Martin. C'est là qu'il se trouvait jusqu'au 11 janvier 1972, le jour où il a été volé. On ne l'a retrouvé qu'en juin de l'année suivante, près de Lyon. La Vierge est rentrée chez elle, mais ici, chez les Dominicains.\nVous avez donc devant vous une dame de plus de cinq cent cinquante ans, qui a disparu une fois. Prenez le temps de la regarder. Elle le mérite.",
+"photos": [
+{
+"f": "domin-1.jpg",
+"c": "La Vierge au buisson de roses",
+"a": "Gzen92",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:%C3%89glise_des_Dominicains_-_La_Vierge_au_buisson_de_roses.jpg"
+},
+{
+"f": "domin-2.jpg",
+"c": "L'intérieur de l'église des Dominicains",
+"a": "Kent Wang from Barcelona, Spain",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Dominican_Church_%2852169466819%29.jpg"
+}
+],
+"dur": 100
+},
+{
+"id": "martin",
+"n": "Collégiale Saint-Martin",
+"fr": "Collégiale Saint-Martin",
+"lat": 48.077,
+"lon": 7.3579,
+"r": 45,
+"m": 10,
+"tease": "Tout le monde l'appelle la cathédrale, alors qu'elle ne l'a été que quelques années. Et il lui manque une tour.",
+"tip": "Le dimanche, ouverture à 10 h, sauf pendant les offices. Nous n'avons pas trouvé les horaires des messes de ce jour. Si une messe est en cours, faites le tour par l'extérieur.",
+"nxt": "Sortez du côté sud, vers la rue Mercière. La maison peinte, à l'angle, est à une minute.",
+"t": "Les gens d'ici disent « la cathédrale ». En réalité, c'est une collégiale, l'église d'une communauté de chanoines. Un évêque n'y a siégé que pendant la Révolution, jusqu'en 1802. Le titre est parti, l'habitude est restée.\nIl a fallu plus d'un siècle pour la bâtir, à partir de 1234. Sa pierre jaune réchauffe même une journée grise. Regardez la façade : il devait y avoir deux tours. Celle du sud est là, celle du nord n'a jamais été construite. Le rêve était plus grand que les moyens.\nMaintenant, le sommet. Au lieu d'une flèche pointue, un chapeau rond, en forme de bulbe. La tour a brûlé en 1572, et trois ans plus tard, on lui a donné cette coiffe inattendue.\nLe premier bâtisseur s'appelait maître Humbert. La plupart des constructeurs du Moyen Âge sont restés anonymes, mais lui, nous connaissons son nom. C'est une chance assez rare.\nSi la porte est ouverte, entrez. Vous trouverez de hautes voûtes gothiques, des vitraux et la pénombre. Et puis une absence : c'est d'ici que la Vierge de Schongauer a été volée, en 1972.\nEnsuite, placez-vous au milieu de la place et tournez sur vous-mêmes. Les maisons datent de plusieurs siècles, et chacune se penche un peu vers sa voisine, comme pour écouter les ragots. Voilà une ville qui a eu la chance de survivre.",
+"photos": [
+{
+"f": "martin-1.jpg",
+"c": "La collégiale Saint-Martin, côté sud",
+"a": "Eric Gaba ( Sting - fr:Sting )",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Colmar_St_Martin_church_panorama_2011-04.jpg"
+},
+{
+"f": "martin-2.jpg",
+"c": "La nef",
+"a": "Pedro J Pacheco",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Coll%C3%A9giale_Saint-Martin_Nave_01.jpg"
+}
+],
+"dur": 104
+},
+{
+"id": "pfister",
+"n": "Maison Pfister",
+"fr": "Maison Pfister",
+"lat": 48.07675,
+"lon": 7.35815,
+"r": 25,
+"m": 7,
+"tease": "La maison la plus célèbre de la ville. On dit qu'elle a inspiré un film de Miyazaki.",
+"tip": "Placez-vous à l'angle d'en face : vous verrez à la fois l'oriel, la galerie et la tourelle.",
+"nxt": "Prenez la rue des Marchands à droite, vers l'ouest. Le musée Bartholdi, au numéro 30, est à une minute.",
+"t": "Voici le visage de Colmar. On le retrouve sur les cartes postales, les aimants et les boîtes de biscuits.\nLa maison a été bâtie en 1537 pour un chapelier de Besançon, Ludwig Scherer. Les chapeaux, vous le voyez, étaient une affaire sérieuse.\nCommencez par le bas, avec les arcades de pierre. Au-dessus, l'oriel d'angle, sur deux étages. Plus haut, la galerie de bois. Et sur le côté, une tourelle octogonale qui cache un escalier en colimaçon.\nRegardez ensuite les peintures. C'est un livre entier pour ceux qui ne savaient pas lire. On y trouve des empereurs germaniques, des scènes de la Genèse, les évangélistes, et aussi la Foi et la Justice. Le propriétaire annonçait à ses voisins : je suis riche, instruit et pieux.\nPourquoi Pfister, alors ? C'est le nom de la famille qui l'a achetée au XIXe siècle seulement. Le chapelier a construit, eux ont récolté la gloire.\nEt le film ? Les fans en sont sûrs : cette maison apparaît dans Le Château ambulant. On lit que Hayao Miyazaki est venu chercher l'inspiration en Alsace, et la ressemblance est réelle. Mais je n'ai trouvé aucune déclaration du réalisateur sur cette maison précise. Disons que c'est une rumeur très crédible.\nAttendez une minute. Si un château sur pattes traverse la rue, vous serez les premiers prévenus.",
+"photos": [
+{
+"f": "pfister-1.jpg",
+"c": "La maison Pfister",
+"a": "Eric Gaba (Sting)",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Maison_Pfister_Colmar_2011-04.jpg"
+},
+{
+"f": "pfister-2.jpg",
+"c": "L'oriel d'angle et la galerie de bois",
+"a": "Marie-Lan Nguyen",
+"l": "CC BY 2.5",
+"u": "https://commons.wikimedia.org/wiki/File:Bay_window_Maison_Pfister_Colmar.jpg"
+}
+],
+"dur": 105
+},
+{
+"id": "barth",
+"n": "Maison natale de Bartholdi",
+"fr": "Musée Bartholdi",
+"lat": 48.0766,
+"lon": 7.35748,
+"r": 25,
+"m": 5,
+"tease": "Dans cette maison est né l'homme qui a créé la statue de la Liberté.",
+"tip": "En janvier, le musée est généralement fermé. Nous n'avons pas trouvé les dates de 2027 : comptez sur la façade, et sur la cour si le portail est ouvert.",
+"nxt": "Reprenez la rue des Marchands vers l'est, jusqu'à la place de l'Ancienne-Douane. C'est à quatre minutes.",
+"t": "C'est dans cette maison qu'est né Auguste Bartholdi, en 1834. Son père est mort tôt, et sa mère a emmené ses fils à Paris. Mais la famille a gardé la maison de Colmar.\nBartholdi aimait tout ce qui est immense. À Belfort, il a fait un lion de vingt-deux mètres de long. Pour l'Égypte, il avait imaginé une femme-phare au bord du canal de Suez. Le projet n'a pas été retenu. L'idée d'une géante portant la lumière a patienté quelques années, et elle a trouvé New York.\nOn raconte que la statue de la Liberté a le visage de sa mère, Charlotte. C'est une jolie légende, et on cherche encore la ressemblance sur les portraits. Mais il n'y a pas de preuve.\nSi le portail est ouvert, jetez un œil dans la cour. Un groupe de bronze s'y trouve, Les Grands Soutiens du monde. Trois figures portent le globe : le Travail, la Justice et le Patriotisme. Pour le sculpteur, c'est là-dessus que tout repose.\nLe musée existe depuis 1922. Il conserve des maquettes, des esquisses, et la fameuse tête de l'Afrique de la fontaine Bruat. Hélas, en janvier, il se repose.\nDans les rues, en revanche, Bartholdi ne ferme jamais. Vous avez déjà vu l'amiral du parc et le tonnelier de la maison des Têtes. Il en reste deux : un homme qui brandit un pied de vigne, et un garçon qui boit au tonnelet.",
+"photos": [
+{
+"f": "barth-1.jpg",
+"c": "Le passage vers la cour du musée Bartholdi",
+"a": "karlheinz klingbeil",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Colmar_Old_Town_-_France_-_April_2025.jpg"
+},
+{
+"f": "barth-2.jpg",
+"c": "Un médaillon dans la cour du musée",
+"a": "Ji-Elle",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Colmar-Mus%C3%A9e_Bartholdi_%284%29.jpg"
+}
+],
+"dur": 101
+},
+{
+"id": "koif",
+"n": "Koïfhus, l'ancienne douane",
+"fr": "Koïfhus",
+"lat": 48.07586,
+"lon": 7.35925,
+"r": 35,
+"m": 10,
+"tease": "Ici, on percevait les taxes et une alliance de dix villes tenait ses réunions. Sur la fontaine, le héros d'une légende du vin.",
+"tip": "Passez sous l'arche : de l'autre côté, vous découvrirez une autre façade et un grand escalier.",
+"nxt": "Depuis la place, prenez la rue des Tanneurs vers le sud. Elle mène au marché couvert, à trois minutes.",
+"t": "Le plus ancien bâtiment public de Colmar s'appelle le Koïfhus, la maison du commerce. Il date de 1480. Le rez-de-chaussée servait d'entrepôt : on y apportait les marchandises et on y payait les taxes. L'argent en bas, la politique en haut.\nÀ l'étage se réunissait la Décapole. C'était une alliance de dix villes alsaciennes qui ne dépendaient que de l'empereur, et elle a duré plus de trois cents ans. Cherchez l'aigle à deux têtes au-dessus du portail.\nDans l'une des ailes est né Jean Rapp, futur général et aide de camp de Napoléon. Belle carrière pour un enfant de la douane.\nPassons à la fontaine. L'homme en armure qui lève un pied de vigne s'appelle Lazare de Schwendi, un chef de guerre du XVIe siècle. La légende dit qu'il a combattu les Turcs en Hongrie et qu'il en a rapporté le cépage du tokay. Pendant longtemps, on a donc parlé de tokay d'Alsace.\nEn fait, c'est une invention. Le tokay d'Alsace était du pinot gris, et le tokaj hongrois vient d'autres cépages. L'Alsace n'a abandonné ce nom qu'au XXIe siècle. Aujourd'hui, l'étiquette dit simplement pinot gris.\nL'auteur de la statue ? Je vous laisse deviner. Oui, encore Bartholdi. La légende devait lui plaire : son héros tient la vigne comme un flambeau.",
+"photos": [
+{
+"f": "koif-1.jpg",
+"c": "La fontaine Schwendi",
+"a": "--sinava-- from Berlin",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Fontaine_Schwendi_%2828902086487%29.jpg"
+},
+{
+"f": "koif-2.jpg",
+"c": "La place de l'Ancienne-Douane",
+"a": "Sebleouf",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Colmar_-_Place_de_l%27Ancienne_Douane_%28juin_2021%29.jpg"
+}
+],
+"dur": 95
+},
+{
+"id": "halles",
+"n": "Marché couvert",
+"fr": "Marché couvert",
+"lat": 48.07462,
+"lon": 7.3598,
+"r": 28,
+"m": 20,
+"price": "Entrée libre",
+"tease": "Une halle de brique au bord du canal. Autrefois, les barques de légumes arrivaient au pied du bâtiment.",
+"tip": "Le dimanche, 10 h – 14 h, d'après le site du marché. Il ferme les jours fériés, mais le 3 janvier n'en est pas un. Parfait pour grignoter et se réchauffer.",
+"nxt": "Rejoignez l'eau et prenez à droite le long du canal. Le quai de la Poissonnerie commence tout de suite.",
+"t": "Arrêtez-vous et respirez. Du fromage, du pain, de la charcuterie. Vous arrivez au bon moment.\nCe marché a ouvert en 1865. L'architecte Louis-Michel Boltz a choisi la brique et le métal, très modernes pour l'époque. Regardez du côté du canal : les barques accostaient juste là, et les marchandises passaient presque directement au client.\nEnsuite, la halle a longtemps servi à autre chose. En 2010, elle a été restaurée, et on lui a rendu ses fromages, ses saucisses et son brouhaha.\nQue goûter ? Le munster, de la vallée voisine. Son odeur est audacieuse, son goût est tendre. Le kougelhopf, une brioche haute aux amandes et aux raisins secs. Et la tarte à l'oignon. Comme c'est le premier dimanche de janvier, c'est aussi l'Épiphanie : guettez la galette des rois. Vous connaissez la règle, alors mâchez prudemment.\nAvant de partir, faites le tour du bâtiment. Dans une niche, à l'angle, un garçon boit du vin à même le tonnelet. C'est le Petit Vigneron, encore une œuvre de Bartholdi. La statue de la Liberté éclaire le monde. Lui, il a juste soif. C'est le plus humain de tous.",
+"photos": [
+{
+"f": "halles-1.jpg",
+"c": "Le marché couvert au bord du canal",
+"a": "yellow book",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:March%C3%A9_couvert_de_Colmar.jpg"
+},
+{
+"f": "halles-2.jpg",
+"c": "Le marché, côté rue des Écoles",
+"a": "Gzen92",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Rue_des_%C3%89coles%2C_march%C3%A9_couvert_%28Colmar%29.JPG"
+}
+],
+"dur": 89
+},
+{
+"id": "poiss",
+"n": "Quai de la Poissonnerie",
+"fr": "Quai de la Poissonnerie",
+"lat": 48.07405,
+"lon": 7.35905,
+"r": 28,
+"m": 7,
+"tease": "Les maisons à colombages des pêcheurs, en couleurs, au bord d'une eau étroite. L'alignement le plus « carte postale » de la ville.",
+"tip": "Des gens habitent ici. La meilleure vue est depuis le pont.",
+"nxt": "Continuez vers le sud-ouest par la rue Turenne, puis à gauche jusqu'au pont du boulevard Saint-Pierre. Comptez cinq minutes.",
+"t": "C'est aujourd'hui l'un des plus beaux alignements de la ville. Autrefois, cela sentait surtout le poisson.\nSur ce quai vivaient les pêcheurs et les bateliers. Ils pêchaient dans les rivières de la plaine, circulaient sur des barques à fond plat et vendaient leurs prises. Tout près, dans la rue par laquelle vous êtes venus, travaillaient les tanneurs. Ils traitaient les peaux et les faisaient sécher tout en haut, sous les toits. Voilà pourquoi les maisons y sont si hautes. L'odeur devait être inoubliable.\nParlons des maisons. Cette technique, c'est le pan de bois, ou colombage. Les charpentiers montent d'abord une ossature, puis on remplit les vides avec de la terre et de la paille. Une telle maison pouvait se démonter et se remonter ailleurs.\nEt pourquoi ces couleurs ? On vous dira qu'elles indiquaient le métier du propriétaire. L'histoire est belle, mais je n'ai pas trouvé de preuve solide. Alors, profitez-en simplement.\nRegardez l'eau. Cette rivière s'appelle la Lauch. Elle est petite, mais elle a nourri des pêcheurs, des tanneurs et des maraîchers. La moitié de la ville faisait la queue devant ce mince ruban d'eau.\nUn peu plus loin, on a enfin commencé à l'aimer pour elle-même.",
+"photos": [
+{
+"f": "poiss-1.jpg",
+"c": "Les maisons à colombages du quai",
+"a": "Maksym Kozlenko",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:2017-05-02_Colmar_-_05.jpg"
+},
+{
+"f": "poiss-2.jpg",
+"c": "Le quai, le canal et le marché à droite",
+"a": "Maksym Kozlenko",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:2017-05-02_Colmar_-_03.jpg"
+}
+],
+"dur": 92
+},
+{
+"id": "venise",
+"n": "La Petite Venise",
+"fr": "La Petite Venise",
+"lat": 48.07268,
+"lon": 7.35701,
+"r": 35,
+"m": 10,
+"tease": "De l'eau, des jardins et des maisons de travers. La dernière image de la promenade, à un quart d'heure de la gare.",
+"tip": "Les barques partent au pied du pont, 10 € pour 25 minutes, mais leur circulation le 3 janvier n'est pas confirmée. Repartez au plus tard 35 minutes avant votre train.",
+"nxt": "Suivez le boulevard Saint-Pierre vers l'ouest, puis continuez jusqu'à la gare. Repère : la tour de l'horloge. Environ 15 minutes.",
+"t": "Placez-vous sur le pont et regardez le long de l'eau. C'est pour cette vue que beaucoup viennent à Colmar.\nSoyons honnêtes, c'est une toute petite Venise. Une rivière, quelques ponts et pas un seul palais. Mais le nom est resté, et personne ne s'en plaint.\nLe vrai nom du quartier est la Krutenau, la terre des maraîchers. C'était un marécage aux portes sud de la ville, transformé en potagers au Moyen Âge. Les maraîchers vivaient au bord de l'eau et transportaient leurs récoltes en barque à fond plat. Ils ne se croyaient pas à Venise. Ils pensaient à leurs choux.\nRegardez les maisons. Les jardins touchent presque la rivière. En hiver, les arbres sont nus, et l'on voit mieux les façades qu'en été. S'il n'y a pas de vent, la ville se dédouble dans l'eau.\nNotre promenade s'achève. Vous avez vu un retable qui consolait les malades. Vous connaissez l'histoire d'une Madone volée puis retrouvée. Vous avez croisé cent six visages et plusieurs œuvres d'un même sculpteur. Et une ville qui a changé quatre fois de pays en soixante-quinze ans, tout en restant elle-même.\nMaintenant, regardez l'heure. La gare est à un quart d'heure à pied, gardez de la marge. Suivez le boulevard vers l'ouest, et la tour de la gare vous guidera.\nMerci d'avoir marché avec moi. Au revoir !",
+"photos": [
+{
+"f": "venise-1.jpg",
+"c": "La Petite Venise",
+"a": "Gzen92",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Petite_Venise_%283%29.jpg"
+},
+{
+"f": "venise-2.jpg",
+"c": "La Lauch et ses jardins",
+"a": "Sanseiya",
+"l": "GFDL / CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Lauchcolmar.JPG"
+}
+],
+"dur": 99
+}
+],
+"views": [
+{
+"id": "v-sinn",
+"n": "L'eau devant le musée",
+"fr": "Quai de la Sinn",
+"lat": 48.07975,
+"lon": 7.3552,
+"see": "Le vieux couvent au bord du canal et, à côté, le bâtiment de brique contemporain des architectes Herzog & de Meuron.",
+"when": "Le matin, quand la place est vide.",
+"how": "La place devant l'entrée du musée Unterlinden.",
+"photos": [
+{
+"f": "v-sinn-1.jpg",
+"c": "Le couvent d'Unterlinden et le canal",
+"a": "Pedro J Pacheco",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Couvent_des_Unterlinden.jpg"
+}
+]
+},
+{
+"id": "v-march",
+"n": "Rue des Marchands",
+"fr": "Rue des Marchands",
+"lat": 48.07662,
+"lon": 7.35785,
+"see": "Les façades à colombages conduisent le regard vers la maison Pfister.",
+"when": "Le matin, avant la foule.",
+"how": "Entre la maison de Bartholdi et la maison Pfister.",
+"photos": [
+{
+"f": "v-march-1.jpg",
+"c": "La rue des Marchands et la tourelle de la maison Pfister",
+"a": "Zairon",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Colmar_Altstadt_14.jpg"
+}
+]
+},
+{
+"id": "v-tann",
+"n": "Quartier des Tanneurs",
+"fr": "Rue des Tanneurs",
+"lat": 48.07515,
+"lon": 7.35965,
+"see": "De hautes maisons étroites, serrées les unes contre les autres. On séchait les peaux aux derniers étages.",
+"when": "À toute heure. Par temps gris, les couleurs sont même plus profondes.",
+"how": "Depuis l'Ancienne Douane, descendez la rue vers le sud, avant le marché.",
+"photos": [
+{
+"f": "v-tann-1.jpg",
+"c": "La rue des Tanneurs après la pluie",
+"a": "Андрей Романенко",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Rue_des_Tanneurs_%28Colmar%29%2C_2024.jpg"
+}
+]
+},
+{
+"id": "v-ecoles",
+"n": "Le pont près du marché",
+"fr": "Pont de la rue des Écoles",
+"lat": 48.07432,
+"lon": 7.35971,
+"see": "L'alignement coloré du quai, reflété dans le canal.",
+"when": "Sans vent. À midi, le soleil est bas, au sud.",
+"how": "Juste à côté du marché couvert, côté canal.",
+"photos": [
+{
+"f": "v-ecoles-1.jpg",
+"c": "Le canal, le quai et le mur du marché",
+"a": "KimonBerlin",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:09-2024_Colmar_08.jpg"
+}
+]
+}
+],
+"extras": [
+{
+"id": "x-border",
+"n": "L'Alsace entre deux pays",
+"fr": "L'Alsace entre deux pays",
+"t": "Imaginez une personne née à Colmar en 1870. Elle naît en France.\nL'année suivante, la guerre est perdue, et l'Alsace entre dans l'Empire allemand. L'enfant va à l'école allemande. En 1914, les fils de ces familles combattent sous l'uniforme allemand.\nNovembre 1918. La France est de retour. Des drapeaux, des larmes, la fête. Et de nouveaux problèmes : beaucoup parlent mal le français, et une grande partie des Allemands venus s'installer est expulsée.\n1940. L'Allemagne revient, nazie cette fois. Le français est interdit. On germanise les prénoms et les noms de rues. À partir d'août 1942, des Alsaciens sont enrôlés de force dans l'armée allemande. On les a appelés les malgré-nous. Beaucoup ne sont jamais revenus du front de l'Est.\nColmar est libérée au début de février 1945, plus tard que la plupart des villes françaises. De durs combats d'hiver ont eu lieu autour d'elle. Mais la vieille ville a survécu.\nNotre personnage a maintenant soixante-quinze ans. Il a pu ne jamais quitter sa rue, et pourtant il a changé quatre fois de pays.\nC'est pour cela que l'Alsace garde ses particularités. Le Vendredi saint y est généralement férié, alors qu'on travaille dans le reste de la France. Et il existe un droit local, hérité de la période allemande. Ce n'est pas un caprice. C'est une mémoire.",
+"dur": 112
+},
+{
+"id": "x-liberty",
+"n": "Comment un garçon de Colmar a fait la Liberté",
+"fr": "Bartholdi et la Liberté",
+"t": "Tout aurait commencé lors d'un dîner. Nous sommes en 1865, chez le juriste Édouard de Laboulaye. Il rêve d'offrir un cadeau à l'Amérique pour le centenaire de son indépendance. À sa table, un jeune sculpteur. Les historiens doutent que la scène se soit passée exactement ainsi. Mais l'idée venait bien de Laboulaye, et c'est Bartholdi qui l'a réalisée.\nLe plus dur, c'était l'argent. Les Français collectaient pour la statue, les Américains pour le socle. On vendait des souvenirs, et à l'Exposition universelle de Paris, on faisait visiter l'intérieur de la tête. Le bras et son flambeau sont partis seuls à Philadelphie, pour être exposés.\nLa peau de cuivre de la Liberté ne mesure que quelques millimètres. Pour résister au vent, elle cache un squelette de fer, calculé par Gustave Eiffel, avant sa fameuse tour.\nOn a monté la statue à Paris, on l'a démontée, rangée dans plus de deux cents caisses et envoyée de l'autre côté de l'océan. Elle a été inaugurée en octobre 1886.\nColmar, de son côté, a attendu longtemps sa propre Liberté. Une copie de douze mètres a été installée à l'entrée nord de la ville en 2004, pour le centenaire de la mort du sculpteur. Elle se dresse au milieu d'un rond-point. Les voitures dansent la ronde autour d'elle toute la journée. Aujourd'hui, vous n'aurez pas le temps d'y aller à pied, mais maintenant, vous savez qu'elle existe.",
+"dur": 106
+},
+{
+"id": "x-fire",
+"n": "Le feu de saint Antoine",
+"fr": "Le feu de saint Antoine",
+"t": "Cette histoire s'écoute bien en allant au musée Unterlinden. Ou après, si le retable ne vous quitte plus.\nAu Moyen Âge, un mal terrible parcourait l'Europe. Cela commençait par des maux de tête et des visions de monstres. Puis un feu insupportable gagnait les bras et les jambes. La peau noircissait, les doigts mouraient. On parlait du feu sacré.\nOn cherchait la cause dans les péchés. Elle était dans le pain. Les années humides, un champignon pousse sur le seigle : l'ergot. On le broyait avec le grain. Les pauvres étaient les plus touchés, car ils mangeaient la pire farine.\nLes Antonins soignaient ces malades. Ils tenaient des centaines d'hôpitaux dans toute l'Europe. L'un de leurs couvents se trouvait à Issenheim, au sud de Colmar. On donnait aux malades du bon pain, du vin aux herbes, et l'on amputait les membres perdus. Parfois, les gens allaient vraiment mieux. Nous savons maintenant pourquoi : ils ne mangeaient plus de seigle empoisonné. À l'époque, on remerciait le saint.\nC'est pour un tel couvent que Grünewald a peint son retable. Regardez les plantes aux pieds des saints : certaines sont des herbes médicinales.\nQuatre siècles ont passé. En 1943, le chimiste suisse Albert Hofmann a ressenti par accident les effets d'une substance qu'il avait tirée de ce même ergot. C'était le LSD. Cela s'est passé à Bâle, à moins de cent kilomètres d'ici. Les monstres de saint Antoine avaient donc une formule chimique.",
+"dur": 114
+}
+],
+"tips": [
+{
+"h": "Programme",
+"p": "Gare 9 h, fontaine Bruat 9 h 15, musée Unterlinden 9 h 25 – 10 h 30, maison des Têtes et Dominicains 10 h 35, collégiale Saint-Martin 11 h, maison Pfister 11 h 15, Bartholdi 11 h 25, Koïfhus 11 h 35, marché 11 h 50, quai de la Poissonnerie 12 h 10, Petite Venise 12 h 15, départ vers la gare 12 h 25, arrivée 12 h 40. C'est serré. Si le car a du retard ou si le musée ne vous tente pas, sautez Unterlinden : vous gagnez plus d'une heure."
+},
+{
+"h": "Car et train",
+"p": "Il n'y a pas de gare routière à l'autre bout de la ville. FlixBus indique l'arrêt « Place de la Gare / Rue Georges Lasch », donc juste à côté de la gare SNCF. D'après le site de la gare, BlaBlaCar Bus s'arrête aussi à sa droite. Le parcours est donc une boucle. Vérifiez l'adresse exacte sur votre billet.",
+"a": [
+"transports autour de la gare",
+"https://www.garesetconnexions.sncf/en/stations-services/colmar/intermodal-transport"
+]
+},
+{
+"h": "Où laisser sa valise",
+"p": "L'office de tourisme cite trois consignes en ville : Colmar Vélo – Vélodocteurs, Locker Center et La Conciergerie. Nous n'avons pas vérifié si elles sont ouvertes le dimanche à 9 h. L'office de tourisme lui-même est fermé le dimanche 3 janvier.",
+"a": [
+"liste des consignes",
+"https://www.tourisme-colmar.com/fr/pratique/services/consigne-a-bagage"
+]
+},
+{
+"h": "Musées",
+"p": "Unterlinden est ouvert le 3 janvier de 9 h à 19 h, dernière entrée à 18 h 30. Billet 14 €, 17 € avec audioguide, 9 € pour les étudiants de moins de 30 ans. Le site du musée ne mentionne aucune gratuité le premier dimanche du mois. Le musée Bartholdi est généralement fermé en janvier ; dates de 2027 non trouvées.",
+"a": [
+"horaires d'Unterlinden",
+"https://www.musee-unterlinden.com/visites-et-activites/infos-2/horaires/"
+]
+},
+{
+"h": "Les églises le dimanche",
+"p": "Saint-Martin : à partir de 10 h, sauf pendant les offices ; horaires des messes du 3 janvier non trouvés. Dominicains : 10 h – 13 h et 15 h – 18 h, caisse jusqu'à 12 h 45. Pas de confirmation spécifique pour le 3 janvier.",
+"a": [
+"horaires des Dominicains",
+"https://www.tourisme-colmar.com/visiter/presentation/patrimoine/patrimoine-architectural/F235007705_eglise-des-dominicains-colmar"
+]
+},
+{
+"h": "Et les marchés de Noël ?",
+"p": "Les principaux marchés ont fermé le 29 décembre. Le 3 janvier est le dernier jour du marché gourmand et de la grande roue, rue de la Montagne-Verte, mais ils n'ouvrent qu'à 11 h. Les illuminations durent aussi jusqu'au 3 janvier, invisibles le matin. Source : guides locaux ; nous n'avons pas pu consulter le site officiel des marchés."
+},
+{
+"h": "À goûter",
+"p": "Au marché couvert, 10 h – 14 h : munster, kougelhopf, tarte à l'oignon, bretzel. Le 3 janvier, c'est l'Épiphanie : pensez à la galette des rois. Les classiques restent la choucroute et la tarte flambée, mais ce programme ne laisse pas le temps d'un restaurant.",
+"a": [
+"site du marché",
+"https://www.marche-couvert-colmar.fr/"
+]
+},
+{
+"h": "À emporter",
+"p": "Des vêtements chauds et des gants : le soleil se lève vers 8 h 20, et il fait froid au bord de l'eau. Les pavés peuvent glisser. Des écouteurs et une batterie externe : le GPS et l'écran allumé consomment beaucoup."
+},
+{
+"h": "Sources",
+"p": "Site du musée Unterlinden, office de tourisme de Colmar, site du marché couvert, FlixBus, site de la gare, guide JDS, base des monuments du ministère de la Culture, Wikipédia en français. Les sites du marché, de FlixBus, de la gare et du JDS ont été lus via un moteur de recherche. Vérifié le 2 janvier 2027. Carte : contributeurs OpenStreetMap. Photos : Wikimedia Commons, auteurs indiqués sous chaque image. Voix de synthèse."
+}
+]
+}
