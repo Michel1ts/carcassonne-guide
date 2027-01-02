@@ -100,10 +100,26 @@
  "cath": [],
  "jardin": [],
  "arc": [],
- "peyrou": [],
+ "peyrou": [
+  {
+   "f": "peyrou-1.jpg",
+   "c": "Акведук із тераси Пейру",
+   "a": "Henri MOREAU",
+   "l": "GFDL / CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:235_Montpellier_L%27aqueduc_Saint-Cl%C3%A9ment_vu_depuis_la_promenade_du_Peyrou.JPG"
+  }
+ ],
  "fabre": [],
  "comedie": [],
- "v-arceaux": [],
+ "v-arceaux": [
+  {
+   "f": "v-arceaux-1.jpg",
+   "c": "Два яруси арок знизу",
+   "a": "Björn S.",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Aqueduc_de_Saint-Cl%C3%A9ment_-_panoramio_%282%29.jpg"
+  }
+ ],
  "v-terrasse": [],
  "v-foch": [],
  "v-canourgue": [],

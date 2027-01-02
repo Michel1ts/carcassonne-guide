@@ -24,22 +24,86 @@
    "u": "https://commons.wikimedia.org/wiki/File:Marseille_-_M%C3%A9tro_%26_Tramway_-_Noailles_%287537853682%29.jpg"
   }
  ],
- "canebiere": [],
+ "canebiere": [
+  {
+   "f": "canebiere-1.jpg",
+   "c": "Канеб'єр від Старого порту",
+   "a": "Chabe01",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Canebi%C3%A8re_-_Marseille_I_%28FR13%29_-_2023-07-22_-_1.jpg"
+  }
+ ],
  "antique": [],
  "port": [],
  "auffes": [],
  "pharo": [],
  "victor": [],
- "garde": [],
+ "garde": [
+  {
+   "f": "garde-1.jpg",
+   "c": "Нотр-Дам-де-ла-Гард",
+   "a": "Benh LIEU SONG",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Notre_Dame_de_la_Garde.jpg"
+  }
+ ],
  "jean": [],
  "mucem": [],
- "major": [],
- "charite": [],
- "panier": [],
- "mairie": [],
+ "major": [
+  {
+   "f": "major-1.jpg",
+   "c": "Собор Мажор",
+   "a": "Giles Laurent",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:1024_Cath%C3%A9drale_Notre-Dame-de-la-Major_in_Marseille_Photo_by_Giles_Laurent.jpg"
+  }
+ ],
+ "charite": [
+  {
+   "f": "charite-2.jpg",
+   "c": "Три поверхи аркад",
+   "a": "Charliemoon",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Chapelle_et_hospice_de_la_Vieille_Charit%C3%A9%281%29.jpg"
+  }
+ ],
+ "panier": [
+  {
+   "f": "panier-1.jpg",
+   "c": "Розмальовані стіни Паньє",
+   "a": "Holger Uwe Schmitt",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:%22Der_%C3%A4lteste_besiedelte_Ort_in_Marseille%22._05.jpg"
+  }
+ ],
+ "mairie": [
+  {
+   "f": "mairie-2.jpg",
+   "c": "Мерія за щоглами яхт",
+   "a": "Robert Valette",
+   "l": "GFDL / CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_ville_de_Marseille.jpg"
+  }
+ ],
  "v-steps": [],
- "v-rive": [],
+ "v-rive": [
+  {
+   "f": "v-rive-1.jpg",
+   "c": "Набережна Рів-Нев",
+   "a": "Chabe01",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Quai_Rive_Neuve_-_Marseille_VII_%28FR13%29_-_2023-07-22_-_1.jpg"
+  }
+ ],
  "v-pont": [],
- "v-pharo": [],
+ "v-pharo": [
+  {
+   "f": "v-pharo-1.jpg",
+   "c": "Форт Сен-Жан із саду Фаро",
+   "a": "Remontees",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Le_fort_Saint-Jean_vu_depuis_le_parc_du_palais_du_Pharo.jpg"
+  }
+ ],
  "v-laurent": []
 }
