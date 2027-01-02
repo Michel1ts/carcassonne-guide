@@ -1,6 +1,6 @@
 # Аудіогіди містами
 
-Статичний сайт без збірки, GitHub Pages із гілки `main`: https://michel1ts.github.io/carcassonne-guide/
+Статичний сайт без збірки, GitHub Pages із гілки `main`: https://michel1ts.github.io/audioguide/
 Будь-який push у `main` одразу змінює робочий сайт. Тому працюй у гілці й переноси в `main` лише після згоди власника.
 
 ## Хто користується

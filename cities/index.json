@@ -39,8 +39,8 @@
   "stops": 15,
   "hours": 8,
   "cover": "photos/garde-1.jpg",
-  "version": "088ee73736",
-  "bytes": 28199603,
+  "version": "07035dd5b3",
+  "bytes": 28774932,
   "fr": {
    "name": "Marseille",
    "region": "France, Provence-Alpes-Côte d'Azur",
@@ -55,8 +55,8 @@
   "stops": 13,
   "hours": 4,
   "cover": "photos/peyrou-1.jpg",
-  "version": "a595a82dd5",
-  "bytes": 24396252,
+  "version": "20be04e577",
+  "bytes": 25129684,
   "fr": {
    "name": "Montpellier",
    "region": "France, Occitanie",

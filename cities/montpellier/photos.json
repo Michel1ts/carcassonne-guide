@@ -120,6 +120,13 @@
    "a": "Hypercrate",
    "l": "CC BY-SA 4.0",
    "u": "https://commons.wikimedia.org/wiki/File:La_Tour_des_Pins_vue_du_jardin_des_plantes_de_Montpellier.jpg"
+  },
+  {
+   "f": "jardin-2.jpg",
+   "c": "Басейн у Ботанічному саду",
+   "a": "Hypercrate",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Bassin_de_l%27%C3%89cole_de_botanique_au_jardin_des_plantes_de_Montpellier.jpg"
   }
  ],
  "arc": [
@@ -156,6 +163,13 @@
  ],
  "fabre": [
   {
+   "f": "fabre-1.jpg",
+   "c": "Червона зала музею",
+   "a": "Fred Romero",
+   "l": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Montpellier_-_Mus%C3%A9e_Fabre_%2829792538161%29.jpg"
+  },
+  {
    "f": "fabre-2.jpg",
    "c": "Музей Фабра з боку Еспланади",
    "a": "Björn S.",
@@ -188,7 +202,15 @@
    "u": "https://commons.wikimedia.org/wiki/File:Aqueduc_de_Saint-Cl%C3%A9ment_-_panoramio_%282%29.jpg"
   }
  ],
- "v-terrasse": [],
+ "v-terrasse": [
+  {
+   "f": "v-terrasse-1.jpg",
+   "c": "Акведук із тераси",
+   "a": "Wolfgang Staudt",
+   "l": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Aqueduc_du_Peyrou%2C_Montpellier.jpg"
+  }
+ ],
  "v-foch": [
   {
    "f": "v-foch-1.jpg",
@@ -198,7 +220,15 @@
    "u": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_anno_1715_as_honour_of_King_Louis_XIV_from_the_cityside_-_panoramio.jpg"
   }
  ],
- "v-canourgue": [],
+ "v-canourgue": [
+  {
+   "f": "v-canourgue-1.jpg",
+   "c": "Вежі собору з площі Канург",
+   "a": "GFreihalter",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Montpellier_%2834%29_Cath%C3%A9drale_Saint-Pierre_128.jpg"
+  }
+ ],
  "v-graces": [
   {
    "f": "v-graces-1.jpg",

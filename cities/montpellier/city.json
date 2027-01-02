@@ -255,6 +255,13 @@
 "a": "Hypercrate",
 "l": "CC BY-SA 4.0",
 "u": "https://commons.wikimedia.org/wiki/File:La_Tour_des_Pins_vue_du_jardin_des_plantes_de_Montpellier.jpg"
+},
+{
+"f": "jardin-2.jpg",
+"c": "Басейн у Ботанічному саду",
+"a": "Hypercrate",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Bassin_de_l%27%C3%89cole_de_botanique_au_jardin_des_plantes_de_Montpellier.jpg"
 }
 ]
 },
@@ -334,6 +341,13 @@
 "dur": 90,
 "photos": [
 {
+"f": "fabre-1.jpg",
+"c": "Червона зала музею",
+"a": "Fred Romero",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Montpellier_-_Mus%C3%A9e_Fabre_%2829792538161%29.jpg"
+},
+{
 "f": "fabre-2.jpg",
 "c": "Музей Фабра з боку Еспланади",
 "a": "Björn S.",
@@ -402,7 +416,15 @@
 "see": "Акведук по центру кадру, з висоти.",
 "when": "Перед заходом сонця, близько 17:00. Узимку сонце сідає лівіше від акведука, на південному заході.",
 "how": "Обійдіть павільйон у кінці Пейру.",
-"photos": []
+"photos": [
+{
+"f": "v-terrasse-1.jpg",
+"c": "Акведук із тераси",
+"a": "Wolfgang Staudt",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Aqueduc_du_Peyrou%2C_Montpellier.jpg"
+}
+]
 },
 {
 "id": "v-foch",
@@ -432,7 +454,15 @@
 "see": "Вежі собору над дахами старого міста.",
 "when": "Удень: сонце з півдня, собор освітлений.",
 "how": "Північний край площі, біля сходів униз.",
-"photos": []
+"photos": [
+{
+"f": "v-canourgue-1.jpg",
+"c": "Вежі собору з площі Канург",
+"a": "GFreihalter",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Montpellier_%2834%29_Cath%C3%A9drale_Saint-Pierre_128.jpg"
+}
+]
 },
 {
 "id": "v-graces",

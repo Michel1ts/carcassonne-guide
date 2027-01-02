@@ -22,6 +22,13 @@
    "a": "IngolfBLN",
    "l": "CC BY-SA 2.0",
    "u": "https://commons.wikimedia.org/wiki/File:Marseille_-_M%C3%A9tro_%26_Tramway_-_Noailles_%287537853682%29.jpg"
+  },
+  {
+   "f": "noailles-2.jpg",
+   "c": "Табличка площі П'ятого листопада, у пам'ять про загиблих",
+   "a": "Francesca Ubelka",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Plaque_place_du_5-novembre.jpg"
   }
  ],
  "canebiere": [
@@ -66,6 +73,13 @@
   }
  ],
  "auffes": [
+  {
+   "f": "auffes-1.jpg",
+   "c": "Човни й будиночки Валлон-дез-Оф",
+   "a": "Zairon",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Marseille_Vallon_des_Auffes_01.jpg"
+  },
   {
    "f": "auffes-2.jpg",
    "c": "Арки моста над бухтою",
@@ -193,9 +207,23 @@
    "a": "Holger Uwe Schmitt",
    "l": "CC BY-SA 4.0",
    "u": "https://commons.wikimedia.org/wiki/File:%22Der_%C3%A4lteste_besiedelte_Ort_in_Marseille%22._05.jpg"
+  },
+  {
+   "f": "panier-2.jpg",
+   "c": "Вуличка в Паньє",
+   "a": "Georges Seguin ( Okki )",
+   "l": "GFDL / CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Marseille_20131005_14.jpg"
   }
  ],
  "mairie": [
+  {
+   "f": "mairie-1.jpg",
+   "c": "Мерія Марселя",
+   "a": "Velvet",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Marseille_hotel_de_ville.jpg"
+  },
   {
    "f": "mairie-2.jpg",
    "c": "Мерія за щоглами яхт",

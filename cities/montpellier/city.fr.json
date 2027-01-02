@@ -254,6 +254,13 @@
 "a": "Hypercrate",
 "l": "CC BY-SA 4.0",
 "u": "https://commons.wikimedia.org/wiki/File:La_Tour_des_Pins_vue_du_jardin_des_plantes_de_Montpellier.jpg"
+},
+{
+"f": "jardin-2.jpg",
+"c": "Le bassin de l'École de botanique",
+"a": "Hypercrate",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Bassin_de_l%27%C3%89cole_de_botanique_au_jardin_des_plantes_de_Montpellier.jpg"
 }
 ],
 "dur": 100
@@ -333,6 +340,13 @@
 "price": "9 €, jusqu'à 12 € avec l'exposition ; gratuit le dimanche 3 janvier",
 "photos": [
 {
+"f": "fabre-1.jpg",
+"c": "La salle rouge du musée",
+"a": "Fred Romero",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Montpellier_-_Mus%C3%A9e_Fabre_%2829792538161%29.jpg"
+},
+{
 "f": "fabre-2.jpg",
 "c": "Le musée Fabre côté Esplanade",
 "a": "Björn S.",
@@ -402,7 +416,15 @@
 "see": "L'aqueduc en plongée, bien au centre du cadre.",
 "when": "Juste avant le coucher du soleil, vers 17 h. En hiver, le soleil se couche à gauche de l'aqueduc, au sud-ouest.",
 "how": "Contournez le pavillon au bout du Peyrou.",
-"photos": []
+"photos": [
+{
+"f": "v-terrasse-1.jpg",
+"c": "L'aqueduc depuis la terrasse",
+"a": "Wolfgang Staudt",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Aqueduc_du_Peyrou%2C_Montpellier.jpg"
+}
+]
 },
 {
 "id": "v-foch",
@@ -432,7 +454,15 @@
 "see": "Les tours de la cathédrale au-dessus des toits du vieux centre.",
 "when": "En journée : le soleil vient du sud et éclaire la cathédrale.",
 "how": "Au bord nord de la place, près de l'escalier qui descend.",
-"photos": []
+"photos": [
+{
+"f": "v-canourgue-1.jpg",
+"c": "Les tours de la cathédrale depuis la Canourgue",
+"a": "GFreihalter",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Montpellier_%2834%29_Cath%C3%A9drale_Saint-Pierre_128.jpg"
+}
+]
 },
 {
 "id": "v-graces",
