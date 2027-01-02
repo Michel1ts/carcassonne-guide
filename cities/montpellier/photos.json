@@ -99,7 +99,15 @@
  ],
  "cath": [],
  "jardin": [],
- "arc": [],
+ "arc": [
+  {
+   "f": "arc-1.jpg",
+   "c": "Арка з боку Пейру",
+   "a": "Antimuonium",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Arc_de_triomphe_de_Montpellier%2C_Montpellier%2C_2025.jpg"
+  }
+ ],
  "peyrou": [
   {
    "f": "peyrou-1.jpg",
@@ -107,6 +115,13 @@
    "a": "Henri MOREAU",
    "l": "GFDL / CC BY-SA 4.0",
    "u": "https://commons.wikimedia.org/wiki/File:235_Montpellier_L%27aqueduc_Saint-Cl%C3%A9ment_vu_depuis_la_promenade_du_Peyrou.JPG"
+  },
+  {
+   "f": "peyrou-3.jpg",
+   "c": "Статуя короля",
+   "a": "Daniel Villafruela",
+   "l": "GFDL / CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Montpellier-Peyrou-Statue_%C3%A9questre_de_Louis_XIV-2012_07_02.jpg"
   }
  ],
  "fabre": [],

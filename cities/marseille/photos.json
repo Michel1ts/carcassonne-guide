@@ -37,7 +37,22 @@
  "port": [],
  "auffes": [],
  "pharo": [],
- "victor": [],
+ "victor": [
+  {
+   "f": "victor-1.jpg",
+   "c": "Абатство Сен-Віктор",
+   "a": "Bjs",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Marseille-Saint-Victor-bjs180810-01.jpg"
+  },
+  {
+   "f": "victor-2.jpg",
+   "c": "Усередині церкви",
+   "a": "ho visto nina volare from Italy",
+   "l": "CC BY-SA 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:FRANCIA_2010_%284787217972%29.jpg"
+  }
+ ],
  "garde": [
   {
    "f": "garde-1.jpg",
@@ -47,7 +62,15 @@
    "u": "https://commons.wikimedia.org/wiki/File:Notre_Dame_de_la_Garde.jpg"
   }
  ],
- "jean": [],
+ "jean": [
+  {
+   "f": "jean-1.jpg",
+   "c": "Форт Сен-Жан біля входу до порту",
+   "a": "Zairon",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Marseille_Fort_Saint-Jean_Ext%C3%A9rieur_16.jpg"
+  }
+ ],
  "mucem": [],
  "major": [
   {
@@ -85,7 +108,15 @@
    "u": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_ville_de_Marseille.jpg"
   }
  ],
- "v-steps": [],
+ "v-steps": [
+  {
+   "f": "v-steps-1.jpg",
+   "c": "Нотр-Дам-де-ла-Гард від вокзалу",
+   "a": "Mike is Michi",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_la_Garde_seen_from_Gare_Saint-Charles_Marseille_2026.JPG"
+  }
+ ],
  "v-rive": [
   {
    "f": "v-rive-1.jpg",
