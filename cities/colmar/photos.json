@@ -1,0 +1,230 @@
+{
+ "gare": [
+  {
+   "f": "gare-1.jpg",
+   "c": "Вокзал Кольмара з годинниковою вежею",
+   "a": "Rolf Kranz",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Colmar%2C_Bahnhof.jpg"
+  },
+  {
+   "f": "gare-2.jpg",
+   "c": "Платформа під старим накриттям",
+   "a": "sergei.gussev",
+   "l": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Colmar_June_2023_Sergei_Gussev_86.jpg"
+  }
+ ],
+ "bruat": [
+  {
+   "f": "bruat-1.jpg",
+   "c": "Марсове поле взимку, у глибині адмірал Брюа",
+   "a": "Gzen92",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Champ-de-Mars_%28Colmar%29.jpg"
+  },
+  {
+   "f": "bruat-2.jpg",
+   "c": "Голова Африки з першого фонтана, музей Бартольді",
+   "a": "Edelseider",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Bartholdi%2C_T%C3%AAte_de_l%27Afrique_%281%29.jpg"
+  }
+ ],
+ "unter": [
+  {
+   "f": "unter-1.jpg",
+   "c": "Ізенгаймський вівтар",
+   "a": "Matthias Grünewald (1480–1528)",
+   "l": "CC0 / Public domain / PDM",
+   "u": "https://commons.wikimedia.org/wiki/File:Isenheim_Altarpiece_-_In_situ_%28cropped%29.jpg"
+  },
+  {
+   "f": "unter-2.jpg",
+   "c": "Вівтар у каплиці монастиря",
+   "a": "Claude Le Berre from Selestat, France",
+   "l": "CC BY-SA 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Chapel_of_Mus%C3%A9e_d%27Unterlinden_with_Isenheim_altarpiece.jpg"
+  }
+ ],
+ "tetes": [
+  {
+   "f": "tetes-1.jpg",
+   "c": "Фасад Будинку Голів",
+   "a": "francois from Strasbourg, france",
+   "l": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Maison_des_T%C3%AAtes_2.jpg"
+  },
+  {
+   "f": "tetes-2.jpg",
+   "c": "Еркер із гримасами",
+   "a": "Jean-Pol GRANDMONT",
+   "l": "GFDL / CC BY 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:0_Colmar_-_La_Maison_des_T%C3%AAtes_%282%29.jpg"
+  }
+ ],
+ "domin": [
+  {
+   "f": "domin-1.jpg",
+   "c": "Мадонна в кущі троянд",
+   "a": "Gzen92",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:%C3%89glise_des_Dominicains_-_La_Vierge_au_buisson_de_roses.jpg"
+  },
+  {
+   "f": "domin-2.jpg",
+   "c": "Усередині церкви Домініканців",
+   "a": "Kent Wang from Barcelona, Spain",
+   "l": "CC BY-SA 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Dominican_Church_%2852169466819%29.jpg"
+  }
+ ],
+ "martin": [
+  {
+   "f": "martin-1.jpg",
+   "c": "Церква Святого Мартіна з південного боку",
+   "a": "Eric Gaba ( Sting - fr:Sting )",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Colmar_St_Martin_church_panorama_2011-04.jpg"
+  },
+  {
+   "f": "martin-2.jpg",
+   "c": "Головна нава",
+   "a": "Pedro J Pacheco",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Coll%C3%A9giale_Saint-Martin_Nave_01.jpg"
+  }
+ ],
+ "pfister": [
+  {
+   "f": "pfister-1.jpg",
+   "c": "Будинок Пфістера",
+   "a": "Eric Gaba (Sting)",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Maison_Pfister_Colmar_2011-04.jpg"
+  },
+  {
+   "f": "pfister-2.jpg",
+   "c": "Кутовий еркер і дерев'яна галерея",
+   "a": "Marie-Lan Nguyen",
+   "l": "CC BY 2.5",
+   "u": "https://commons.wikimedia.org/wiki/File:Bay_window_Maison_Pfister_Colmar.jpg"
+  }
+ ],
+ "barth": [
+  {
+   "f": "barth-1.jpg",
+   "c": "Прохід у двір музею Бартольді",
+   "a": "karlheinz klingbeil",
+   "l": "CC BY 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Colmar_Old_Town_-_France_-_April_2025.jpg"
+  },
+  {
+   "f": "barth-2.jpg",
+   "c": "Барельєф у дворі музею",
+   "a": "Ji-Elle",
+   "l": "CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Colmar-Mus%C3%A9e_Bartholdi_%284%29.jpg"
+  }
+ ],
+ "koif": [
+  {
+   "f": "koif-1.jpg",
+   "c": "Фонтан Швенді",
+   "a": "--sinava-- from Berlin",
+   "l": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Fontaine_Schwendi_%2828902086487%29.jpg"
+  },
+  {
+   "f": "koif-2.jpg",
+   "c": "Площа Старої митниці",
+   "a": "Sebleouf",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Colmar_-_Place_de_l%27Ancienne_Douane_%28juin_2021%29.jpg"
+  }
+ ],
+ "halles": [
+  {
+   "f": "halles-1.jpg",
+   "c": "Критий ринок над каналом",
+   "a": "yellow book",
+   "l": "CC BY 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:March%C3%A9_couvert_de_Colmar.jpg"
+  },
+  {
+   "f": "halles-2.jpg",
+   "c": "Ринок із боку вулиці Еколь",
+   "a": "Gzen92",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Rue_des_%C3%89coles%2C_march%C3%A9_couvert_%28Colmar%29.JPG"
+  }
+ ],
+ "poiss": [
+  {
+   "f": "poiss-1.jpg",
+   "c": "Фахверкові будинки набережної",
+   "a": "Maksym Kozlenko",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:2017-05-02_Colmar_-_05.jpg"
+  },
+  {
+   "f": "poiss-2.jpg",
+   "c": "Набережна, канал і ринок праворуч",
+   "a": "Maksym Kozlenko",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:2017-05-02_Colmar_-_03.jpg"
+  }
+ ],
+ "venise": [
+  {
+   "f": "venise-1.jpg",
+   "c": "Маленька Венеція",
+   "a": "Gzen92",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Petite_Venise_%283%29.jpg"
+  },
+  {
+   "f": "venise-2.jpg",
+   "c": "Річка Лаух і сади",
+   "a": "Sanseiya",
+   "l": "GFDL / CC BY-SA 3.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Lauchcolmar.JPG"
+  }
+ ],
+ "v-sinn": [
+  {
+   "f": "v-sinn-1.jpg",
+   "c": "Монастир Унтерлінден і канал",
+   "a": "Pedro J Pacheco",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Couvent_des_Unterlinden.jpg"
+  }
+ ],
+ "v-march": [
+  {
+   "f": "v-march-1.jpg",
+   "c": "Вулиця Купців і вежа будинку Пфістера",
+   "a": "Zairon",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Colmar_Altstadt_14.jpg"
+  }
+ ],
+ "v-tann": [
+  {
+   "f": "v-tann-1.jpg",
+   "c": "Вулиця Чинбарів після дощу",
+   "a": "Андрей Романенко",
+   "l": "CC BY-SA 4.0",
+   "u": "https://commons.wikimedia.org/wiki/File:Rue_des_Tanneurs_%28Colmar%29%2C_2024.jpg"
+  }
+ ],
+ "v-ecoles": [
+  {
+   "f": "v-ecoles-1.jpg",
+   "c": "Канал, набережна і стіна ринку",
+   "a": "KimonBerlin",
+   "l": "CC BY-SA 2.0",
+   "u": "https://commons.wikimedia.org/wiki/File:09-2024_Colmar_08.jpg"
+  }
+ ]
+}

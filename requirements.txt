@@ -4,4 +4,5 @@ shapely
 numpy
 onnxruntime
 ukrainian-word-stress
-piper-tts
+supertonic
+num2words

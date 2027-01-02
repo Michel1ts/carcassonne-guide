@@ -1,0 +1,202 @@
+{
+ "gare": [
+  {
+   "file": "Colmar,_Bahnhof.jpg",
+   "c": "Вокзал Кольмара з годинниковою вежею",
+   "a": "Rolf Kranz",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Colmar_June_2023_Sergei_Gussev_86.jpg",
+   "c": "Платформа під старим накриттям",
+   "a": "sergei.gussev",
+   "l": "CC BY 2.0"
+  }
+ ],
+ "bruat": [
+  {
+   "file": "Champ-de-Mars_(Colmar).jpg",
+   "c": "Марсове поле взимку, у глибині адмірал Брюа",
+   "a": "Gzen92",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Bartholdi,_Tête_de_l'Afrique_(1).jpg",
+   "c": "Голова Африки з першого фонтана, музей Бартольді",
+   "a": "Edelseider",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "unter": [
+  {
+   "file": "Isenheim_Altarpiece_-_In_situ_(cropped).jpg",
+   "c": "Ізенгаймський вівтар",
+   "a": "Matthias Grünewald (1480–1528)",
+   "l": "CC0 / Public domain / PDM"
+  },
+  {
+   "file": "Chapel_of_Musée_d'Unterlinden_with_Isenheim_altarpiece.jpg",
+   "c": "Вівтар у каплиці монастиря",
+   "a": "Claude Le Berre from Selestat, France",
+   "l": "CC BY-SA 2.0"
+  }
+ ],
+ "tetes": [
+  {
+   "file": "Maison_des_Têtes_2.jpg",
+   "c": "Фасад Будинку Голів",
+   "a": "francois from Strasbourg, france",
+   "l": "CC BY 2.0"
+  },
+  {
+   "file": "0_Colmar_-_La_Maison_des_Têtes_(2).jpg",
+   "c": "Еркер із гримасами",
+   "a": "Jean-Pol GRANDMONT",
+   "l": "GFDL / CC BY 4.0"
+  }
+ ],
+ "domin": [
+  {
+   "file": "Église_des_Dominicains_-_La_Vierge_au_buisson_de_roses.jpg",
+   "c": "Мадонна в кущі троянд",
+   "a": "Gzen92",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Dominican_Church_(52169466819).jpg",
+   "c": "Усередині церкви Домініканців",
+   "a": "Kent Wang from Barcelona, Spain",
+   "l": "CC BY-SA 2.0"
+  }
+ ],
+ "martin": [
+  {
+   "file": "Colmar_St_Martin_church_panorama_2011-04.jpg",
+   "c": "Церква Святого Мартіна з південного боку",
+   "a": "Eric Gaba ( Sting - fr:Sting )",
+   "l": "CC BY-SA 3.0"
+  },
+  {
+   "file": "Collégiale_Saint-Martin_Nave_01.jpg",
+   "c": "Головна нава",
+   "a": "Pedro J Pacheco",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "pfister": [
+  {
+   "file": "Maison_Pfister_Colmar_2011-04.jpg",
+   "c": "Будинок Пфістера",
+   "a": "Eric Gaba (Sting)",
+   "l": "CC BY-SA 3.0"
+  },
+  {
+   "file": "Bay_window_Maison_Pfister_Colmar.jpg",
+   "c": "Кутовий еркер і дерев'яна галерея",
+   "a": "Marie-Lan Nguyen",
+   "l": "CC BY 2.5"
+  }
+ ],
+ "barth": [
+  {
+   "file": "Colmar_Old_Town_-_France_-_April_2025.jpg",
+   "c": "Прохід у двір музею Бартольді",
+   "a": "karlheinz klingbeil",
+   "l": "CC BY 4.0"
+  },
+  {
+   "file": "Colmar-Musée_Bartholdi_(4).jpg",
+   "c": "Барельєф у дворі музею",
+   "a": "Ji-Elle",
+   "l": "CC BY-SA 3.0"
+  }
+ ],
+ "koif": [
+  {
+   "file": "Fontaine_Schwendi_(28902086487).jpg",
+   "c": "Фонтан Швенді",
+   "a": "--sinava-- from Berlin",
+   "l": "CC BY 2.0"
+  },
+  {
+   "file": "Colmar_-_Place_de_l'Ancienne_Douane_(juin_2021).jpg",
+   "c": "Площа Старої митниці",
+   "a": "Sebleouf",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "halles": [
+  {
+   "file": "Marché_couvert_de_Colmar.jpg",
+   "c": "Критий ринок над каналом",
+   "a": "yellow book",
+   "l": "CC BY 2.0"
+  },
+  {
+   "file": "Rue_des_Écoles,_marché_couvert_(Colmar).JPG",
+   "c": "Ринок із боку вулиці Еколь",
+   "a": "Gzen92",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "poiss": [
+  {
+   "file": "2017-05-02_Colmar_-_05.jpg",
+   "c": "Фахверкові будинки набережної",
+   "a": "Maksym Kozlenko",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "2017-05-02_Colmar_-_03.jpg",
+   "c": "Набережна, канал і ринок праворуч",
+   "a": "Maksym Kozlenko",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "venise": [
+  {
+   "file": "Petite_Venise_(3).jpg",
+   "c": "Маленька Венеція",
+   "a": "Gzen92",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "file": "Lauchcolmar.JPG",
+   "c": "Річка Лаух і сади",
+   "a": "Sanseiya",
+   "l": "GFDL / CC BY-SA 3.0"
+  }
+ ],
+ "v-sinn": [
+  {
+   "file": "Couvent_des_Unterlinden.jpg",
+   "c": "Монастир Унтерлінден і канал",
+   "a": "Pedro J Pacheco",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "v-march": [
+  {
+   "file": "Colmar_Altstadt_14.jpg",
+   "c": "Вулиця Купців і вежа будинку Пфістера",
+   "a": "Zairon",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "v-tann": [
+  {
+   "file": "Rue_des_Tanneurs_(Colmar),_2024.jpg",
+   "c": "Вулиця Чинбарів після дощу",
+   "a": "Андрей Романенко",
+   "l": "CC BY-SA 4.0"
+  }
+ ],
+ "v-ecoles": [
+  {
+   "file": "09-2024_Colmar_08.jpg",
+   "c": "Канал, набережна і стіна ринку",
+   "a": "KimonBerlin",
+   "l": "CC BY-SA 2.0"
+  }
+ ]
+}
